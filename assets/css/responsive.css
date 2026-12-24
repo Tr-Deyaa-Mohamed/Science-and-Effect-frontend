@@ -41,3 +41,16 @@
   .se-footer__brand img { height: 62px; }
   .se-footer__bottom { flex-direction: column; text-align: center; gap: 7px; }
 }
+
+
+/* Logo sizing on smaller screens */
+@media (max-width: 991.98px) {
+  .se-navbar__container { min-height: 76px; }
+  .se-navbar__brand img { height: 66px; max-width: 205px; }
+  .se-footer__brand img { height: 86px; max-width: 225px; }
+}
+@media (max-width: 575.98px) {
+  .se-navbar__container { min-height: 68px; }
+  .se-navbar__brand img { height: 58px; max-width: 180px; }
+  .se-footer__brand img { height: 76px; max-width: 210px; }
+}
