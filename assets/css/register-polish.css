@@ -1,0 +1,60 @@
+/* Professional visual-only redesign for registration */
+.register{--rp-navy:#012d5d;--rp-teal:#10a89b;--rp-gold:#b59233;--rp-ink:#20364b;--rp-muted:#748394;--rp-line:#e5ebf0;min-height:100vh;padding:30px 0 24px;background:linear-gradient(135deg,#f5f8fa,#eef4f6);font-family:'Tajawal',sans-serif!important;direction:rtl;text-align:right}
+.register *{font-family:'Tajawal',sans-serif}
+.register>.container{max-width:1240px}
+.register>.container>.row{display:grid;grid-template-columns:minmax(0,1.04fr) minmax(360px,.96fr);gap:24px;align-items:stretch;margin:0}
+.register>.container>.row>section{display:block;width:auto;min-width:0;margin:0}
+.register .right{padding:0!important}
+.register .right .backpage{display:inline-flex;align-items:center;gap:8px;margin:0 0 14px!important;padding:8px 13px;border:1px solid var(--rp-line);border-radius:9px;background:#fff}
+.register .right .backpage a{font-size:13px;font-weight:700;color:var(--rp-navy)}.register .right .backpage .bi-arrow-right{font-size:15px;margin:0}
+.register .right .style-detelis{margin:0;padding:clamp(22px,3vw,38px);background:#fff;border:1px solid #e7edf1;border-radius:22px;box-shadow:0 16px 48px rgba(1,45,93,.07);text-align:right;transition:none}
+.register .right .style-detelis:hover{box-shadow:0 16px 48px rgba(1,45,93,.07)}
+.register .right .style-detelis .title-form{text-align:right;margin:0 0 22px}
+.register .right .style-detelis .title-form h3{margin:0 0 7px;padding:0;color:var(--rp-navy);font-size:clamp(25px,2.3vw,32px);font-weight:900;line-height:1.45;letter-spacing:-.4px}
+.register .right .style-detelis .title-form h5{margin:0;padding:0;color:var(--rp-muted);font-size:15px;font-weight:500;line-height:1.8}
+.register .right .style-detelis .tab-option-login{display:flex;gap:8px;margin:0 0 22px;padding:5px;list-style:none;background:#f1f5f7;border-radius:13px}
+.register .right .style-detelis .tab-option-login li{flex:1;min-width:0}
+.register .right .style-detelis .tab-option-login li button{width:100%;min-height:48px;margin:0;padding:10px 8px;border:1px solid transparent;border-radius:10px;background:transparent;color:#637387;font-size:14px;font-weight:800;line-height:1.5;transition:.2s}
+.register .right .style-detelis .tab-option-login li button.active{background:#fff;color:var(--rp-navy);border-color:#e7edf1;box-shadow:0 3px 12px rgba(1,45,93,.07)}
+.register .right .style-detelis .tab-pane form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px 13px}
+.register .right .style-detelis .tab-pane form>.mb-3,.register .right .style-detelis .tab-pane form>.md-3{min-width:0;margin:0!important}
+.register .right .style-detelis .tab-pane form>.md-3,.register .right .style-detelis .tab-pane form>.input-group,.register .right .style-detelis .tab-pane form>.mb-3:has(.form-check),.register .right .style-detelis .tab-pane form>.btn-primary{grid-column:1/-1}
+.register .right .style-detelis form label{float:none;display:block;margin:0 0 7px;color:#2b4054;font-size:13px;font-weight:800;line-height:1.6}
+.register .right .style-detelis form input:not([type=checkbox]):not([type=file]),.register .right .style-detelis form select,.register .right .style-detelis form textarea{width:100%;min-height:47px;padding:10px 13px;border:1px solid var(--rp-line);border-radius:10px;background:#fff;color:var(--rp-ink);font-size:14px;font-weight:500;text-align:right;box-shadow:none;transition:.2s}
+.register .right .style-detelis form input::placeholder{color:#a1acb7}
+.register .right .style-detelis form input:focus,.register .right .style-detelis form select:focus,.register .right .style-detelis form textarea:focus{border-color:var(--rp-teal);box-shadow:0 0 0 3px rgba(16,168,155,.11);outline:0}
+.register .right .style-detelis form .input-group{display:flex;flex-wrap:nowrap}.register .right .style-detelis form .input-group .form-control{min-width:0}
+.register .right .style-detelis form .input-group-text{display:flex;align-items:center;justify-content:center;min-width:48px;border:1px solid var(--rp-line);border-radius:10px 0 0 10px;color:var(--rp-teal)}
+.register .right .style-detelis form .form-check{display:flex;align-items:flex-start;gap:8px;padding:0}
+.register .right .style-detelis form .form-check-input{float:none;flex:0 0 auto;width:17px;height:17px;margin:3px 0 0;accent-color:var(--rp-teal)}
+.register .right .style-detelis form .form-check-label{margin:0;color:#657487;font-size:12px;font-weight:600}
+.register .right .style-detelis form .form-check-label a{color:#078f85!important}
+.register .right .style-detelis form .btn-primary{display:flex;align-items:center;justify-content:center;gap:9px;width:100%;min-height:50px;padding:12px 18px;border:0;border-radius:10px;background:var(--rp-teal);color:#fff;font-size:15px;font-weight:900;text-decoration:none;box-shadow:0 8px 18px rgba(16,168,155,.17);transition:.2s}
+.register .right .style-detelis form .btn-primary:hover{background:#078e84;transform:translateY(-1px)}
+.register .right .style-detelis .tools-help-login{text-align:center;margin:20px 0 0}.register .right .style-detelis .tools-help-login p{margin:0 0 12px;color:var(--rp-muted);font-size:13px;font-weight:600}
+.register .right .style-detelis .tools-help-login .icon{display:inline-flex;align-items:center;justify-content:center;width:44px;height:42px;margin:0 4px;padding:0;border:1px solid var(--rp-line);border-radius:10px;font-size:19px;background:#fff}
+.register .right .style-detelis .tools-help-login .btn-primary{width:100%;min-height:45px;border:1px solid var(--rp-navy);border-radius:10px;background:#fff;color:var(--rp-navy);font-size:14px;font-weight:800;text-decoration:none}
+.register .right .style-detelis .tools-help-login .btn-primary:hover{background:var(--rp-navy);color:#fff}
+.register .left{position:relative;min-height:820px;margin:0!important;padding:0;border-radius:24px;overflow:hidden;display:flex;align-items:center;justify-content:center;background-image:linear-gradient(155deg,rgba(1,30,59,.88),rgba(1,45,93,.76) 58%,rgba(16,100,105,.67)),url('../images/img-login.png');background-size:cover;background-position:center}
+.register .left:before{position:absolute;inset:18px;content:"";border:1px solid rgba(255,255,255,.17);border-radius:17px;pointer-events:none}
+.register .left .opicety{position:relative;z-index:1;width:100%;padding:42px clamp(22px,3vw,42px)}
+.register .left .opicety .contact{max-width:430px;margin:0 auto 32px;text-align:center}
+.register .left .opicety .contact img{height:105px;width:auto;max-width:200px;object-fit:contain;margin:0 0 26px}
+.register .left .opicety .contact h3{margin:7px 0;color:#fff;font-size:25px;font-weight:800;line-height:1.5}
+.register .left .opicety .contact .title{color:#e0c36f;font-size:34px;font-weight:900}
+.register .left .opicety .contact p{margin:12px 0 0;padding:0;color:rgba(255,255,255,.82);font-size:15px;line-height:2}
+.register .left .opicety .poster{display:grid;gap:11px;max-width:430px;margin:0 auto}
+.register .left .opicety .poster .po-a{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:13px 15px;border:1px solid rgba(255,255,255,.17);border-radius:13px;background:rgba(255,255,255,.08);backdrop-filter:blur(8px)}
+.register .left .opicety .poster .po-a .text{order:1;display:block;padding:0 7px;color:#fff;text-align:right}
+.register .left .opicety .poster .po-a .text h5{margin:0 0 4px;padding:0;color:#fff;font-size:14px;font-weight:800}
+.register .left .opicety .poster .po-a .text p{margin:0;color:rgba(255,255,255,.72);font-size:12px;line-height:1.7}
+.register .left .opicety .poster .po-a .img-icon i{display:grid;place-items:center;width:46px;height:46px;padding:0;border-radius:12px;background:rgba(16,168,155,.9);color:#fff;font-size:22px}
+.register .footer-register-butoon{overflow:hidden;border:1px solid #e8edf1;border-radius:17px;background:#fff;box-shadow:0 8px 26px rgba(1,45,93,.055)}
+.register .icon-register-footer{margin:0;padding:14px 8px;border:0;border-left:1px solid #edf1f4}
+.register .icon-register-footer .register-footer-right,.register .icon-register-footer .register-footer-left{display:inline-block;vertical-align:middle;padding:7px}
+.register .icon-register-footer .register-footer-right h6{margin:3px 0;color:#43576b;font-size:12px;font-weight:700}
+.register .icon-register-footer .register-footer-left i{font-size:27px;color:var(--rp-teal)}
+.register .footer-register-propriety{margin-top:18px}.register .footer-register-propriety .propriety-register-text h6{color:#43576b;font-size:13px;font-weight:800}
+.register .footer-register-propriety .propriety-register-text span{color:#8a96a2;font-size:12px}
+@media(max-width:991px){.register>.container>.row{grid-template-columns:1fr;gap:18px}.register .left{min-height:620px;order:2}.register .right{order:1}.register .right .style-detelis{max-width:760px;margin:0 auto}}
+@media(max-width:575px){.register{padding:14px 0}.register .right .style-detelis{padding:21px 16px;border-radius:17px}.register .right .style-detelis .title-form h3{font-size:25px}.register .right .style-detelis .tab-option-login li button{font-size:12px;padding:9px 5px}.register .right .style-detelis .tab-pane form{grid-template-columns:1fr;gap:13px}.register .right .style-detelis .tab-pane form>*{grid-column:1/-1!important}.register .left{min-height:590px;border-radius:18px}.register .left .opicety .contact img{height:82px}.register .left .opicety .contact h3{font-size:22px}.register .left .opicety .contact .title{font-size:29px}.register .icon-register-footer{border-bottom:1px solid #edf1f4}}
