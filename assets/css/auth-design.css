@@ -237,3 +237,28 @@
 }
 .login .left .opicety .poster .po-a .text h5{margin:0 0 4px}
 .login .left .opicety .poster .po-a .text p{margin:0;line-height:1.55}
+
+
+/* Align the login feature cards with the visual panel edges; remove excess side whitespace. */
+.login .left .opicety{padding-inline:20px}
+.login .left .opicety .poster{
+  width:100%;
+  max-width:460px;
+  margin-inline:auto;
+}
+.login .left .opicety .poster .po-a{
+  width:100%;
+  box-sizing:border-box;
+  padding-inline:12px;
+  gap:10px;
+}
+.login .left .opicety .poster .po-a .img-icon{
+  margin-inline:0!important;
+}
+.login .left .opicety .poster .po-a .text{
+  margin-inline:0!important;
+}
+@media(max-width:767px){
+  .login .left .opicety{padding-inline:14px}
+  .login .left .opicety .poster{max-width:100%}
+}
