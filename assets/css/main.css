@@ -294,3 +294,89 @@ font-weight: bold;
 
 
 /* end contant-page-home */
+
+/* Homepage refresh — inspired by the reference academy layout */
+.se-home-section { padding: 62px 0; }
+.se-section-heading { text-align: center; max-width: 680px; margin: 0 auto 32px; }
+.se-eyebrow { display: inline-block; margin-bottom: 8px; color: #10a89b; font-size: 13px; font-weight: 800; }
+.se-section-heading h2 { margin: 0 0 10px; color: #012d5d; font-size: clamp(25px, 3vw, 34px); font-weight: 800; }
+.se-section-heading p { margin: 0; color: #6c7784; font-size: 15px; line-height: 1.9; }
+.se-course-grid,.se-trainer-grid,.se-review-grid { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 20px; }
+.se-course-card,.se-trainer-card,.se-review-card { min-width: 0; overflow: hidden; background: #fff; border: 1px solid #e9eef2; border-radius: 16px; box-shadow: 0 8px 24px rgba(1,45,93,.055); transition: transform .2s ease, box-shadow .2s ease; }
+.se-course-card:hover,.se-trainer-card:hover,.se-review-card:hover { transform: translateY(-4px); box-shadow: 0 14px 30px rgba(1,45,93,.1); }
+.se-course-image { height: 178px; overflow: hidden; background: #f1f5f7; }
+.se-course-image img { width: 100%; height: 100%; object-fit: cover; }
+.se-course-body { padding: 18px; text-align: right; }
+.se-course-tag { display: inline-block; padding: 5px 10px; color: #087f77; background: #e8f7f5; border-radius: 20px; font-size: 11px; font-weight: 800; }
+.se-course-body h3 { min-height: 52px; margin: 13px 0; color: #172f48; font-size: 17px; line-height: 1.6; font-weight: 800; }
+.se-course-meta { display: flex; flex-wrap: wrap; gap: 12px; color: #788594; font-size: 12px; }
+.se-course-meta i { color: #10a89b; margin-left: 4px; }
+.se-text-link { display: inline-flex; align-items: center; gap: 7px; margin-top: 17px; color: #012d5d; font-size: 13px; font-weight: 800; text-decoration: none; }
+.se-text-link:hover { color: #10a89b; }
+.se-section-action { margin-top: 28px; text-align: center; }
+.se-outline-link { display: inline-flex; align-items: center; gap: 10px; padding: 11px 22px; color: #012d5d; background: #fff; border: 1px solid #012d5d; border-radius: 9px; font-size: 13px; font-weight: 800; text-decoration: none; transition: .2s ease; }
+.se-outline-link:hover { color: #fff; background: #012d5d; }
+.se-trainers { background: #f7f9fb; border-radius: 22px; padding-right: 26px; padding-left: 26px; }
+.se-trainer-card { padding: 18px 15px; text-align: center; }
+.se-trainer-photo { width: 116px; height: 116px; margin: 0 auto 14px; overflow: hidden; background: #edf2f5; border: 4px solid #e7f5f3; border-radius: 50%; }
+.se-trainer-photo img { width: 100%; height: 100%; object-fit: cover; }
+.se-trainer-info h3 { margin: 0 0 7px; color: #172f48; font-size: 15px; font-weight: 800; }
+.se-trainer-info p { margin: 0 0 12px; color: #788594; font-size: 13px; }
+.se-trainer-rating { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 7px; color: #526273; font-size: 12px; }
+.se-trainer-rating small { width: 100%; color: #8a96a2; }
+.se-stars,.se-review-stars { color: #b59233; letter-spacing: 2px; }
+.se-reviews { padding-bottom: 70px; }
+.se-review-card { position: relative; padding: 22px; }
+.se-review-quote { position: absolute; top: 10px; left: 16px; color: #e8f3f2; font-size: 42px; }
+.se-review-stars { margin-bottom: 12px; font-size: 14px; }
+.se-review-card > p { min-height: 82px; margin: 0 0 20px; color: #566474; font-size: 13px; line-height: 1.9; }
+.se-review-person { display: flex; align-items: center; gap: 10px; padding-top: 14px; border-top: 1px solid #edf1f4; }
+.se-review-avatar { display: inline-flex; width: 42px; height: 42px; align-items: center; justify-content: center; color: #fff; background: #10a89b; border-radius: 50%; font-weight: 800; }
+.se-review-person h3 { margin: 0 0 3px; color: #17324c; font-size: 13px; font-weight: 800; }
+.se-review-person small { color: #87929e; font-size: 11px; }
+.se-partners { padding-top: 45px; padding-bottom: 55px; background: #f7f9fb; border-radius: 22px; }
+.se-partner-logos { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 20px; align-items: center; }
+.se-partner-logos > div { display: flex; min-height: 112px; align-items: center; justify-content: center; padding: 20px; background: #fff; border: 1px solid #e9eef2; border-radius: 14px; }
+.se-partner-logos img { display: block; width: auto; max-width: 100%; height: 62px; object-fit: contain; }
+.se-home-cta { display: grid; grid-template-columns: .8fr 1.5fr .8fr; align-items: center; gap: 24px; margin: 54px 0 15px; padding: 28px 38px; color: #fff; background: #012d5d; border-radius: 20px; overflow: hidden; }
+.se-cta-logo img { display: block; width: auto; max-width: 100%; height: 100px; object-fit: contain; }
+.se-cta-copy { text-align: center; }
+.se-cta-copy > span { color: #b59233; font-size: 13px; font-weight: 800; }
+.se-cta-copy h2 { margin: 8px 0; color: #fff; font-size: 25px; font-weight: 800; }
+.se-cta-copy p { margin: 0 0 16px; color: rgba(255,255,255,.78); font-size: 13px; }
+.se-cta-copy a { display: inline-flex; align-items: center; gap: 8px; padding: 10px 20px; color: #fff; background: #10a89b; border-radius: 8px; font-size: 13px; font-weight: 800; text-decoration: none; }
+.se-cta-art { text-align: left; }
+.se-cta-art img { width: auto; max-width: 100%; height: 112px; object-fit: contain; }
+
+/* Footer: four equal-start columns and a shared heading baseline */
+.se-footer__main { display: grid; grid-template-columns: 1.35fr 1fr 1fr 1.15fr; gap: 30px; align-items: start; }
+.se-footer__brand,.se-footer__column,.se-footer__newsletter { min-width: 0; margin: 0; padding: 0; align-self: start; }
+.se-footer__brand > h2,.se-footer__column > h2,.se-footer__newsletter > h2 { min-height: 30px; margin: 0 0 18px; color: #fff; font-size: 17px; line-height: 1.5; font-weight: 800; }
+.se-footer__brand > h2::after,.se-footer__column > h2::after,.se-footer__newsletter > h2::after { display: block; width: 34px; height: 2px; margin-top: 9px; content: ""; background: #b59233; border-radius: 2px; }
+.se-footer__brand > a { display: inline-flex; align-items: flex-start; min-height: 0; }
+.se-footer__brand img { margin: 0 0 14px; }
+.se-footer__column { gap: 13px; }
+.se-footer__column h2,.se-footer__newsletter h2 { margin-top: 0; }
+@media (max-width: 991.98px) {
+  .se-course-grid,.se-trainer-grid,.se-review-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .se-partner-logos { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .se-home-cta { grid-template-columns: 1fr 2fr; }
+  .se-cta-art { display: none; }
+  .se-footer__main { grid-template-columns: repeat(2,minmax(0,1fr)); row-gap: 32px; }
+}
+@media (max-width: 575.98px) {
+  .se-home-section { padding: 42px 0; }
+  .se-trainers,.se-partners { padding-right: 15px; padding-left: 15px; }
+  .se-course-grid,.se-trainer-grid,.se-review-grid { grid-template-columns: 1fr; gap: 15px; }
+  .se-course-image { height: 195px; }
+  .se-review-card > p { min-height: 0; }
+  .se-partner-logos { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; }
+  .se-partner-logos > div { min-height: 86px; padding: 12px; }
+  .se-partner-logos img { height: 48px; }
+  .se-home-cta { grid-template-columns: 1fr; margin-top: 36px; padding: 24px 18px; }
+  .se-cta-logo { text-align: center; }
+  .se-cta-logo img { height: 75px; margin: auto; }
+  .se-cta-copy h2 { font-size: 21px; }
+  .se-footer__main { grid-template-columns: 1fr; gap: 25px; }
+  .se-footer__brand > h2,.se-footer__column > h2,.se-footer__newsletter > h2 { min-height: 0; }
+}
