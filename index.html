@@ -20,30 +20,54 @@
   <div id="navbar-include"></div>
 
   <main class="se-home" dir="rtl">
-    <section class="se-hero" aria-labelledby="se-hero-title">
-      <div class="se-hero__backdrop"></div>
-      <div class="container se-hero__inner">
-        <div class="se-hero__content">
-          <span class="se-kicker"><i class="bi bi-stars"></i> منصة تعليمية عربية</span>
-          <h1 id="se-hero-title">طوّر مهاراتك،<br><span>وابنِ مستقبلك معنا</span></h1>
-          <p>مسارات تعليمية في التقنية والتصميم والتنمية، بمحتوى عملي يساعدك تتعلم وتحوّل المعرفة لخطوة حقيقية في مستقبلك.</p>
-          <div class="se-hero__actions">
-            <a class="se-btn se-btn--primary" href="/pages/courses.html">استكشف الكورسات <i class="bi bi-arrow-left"></i></a>
-            <a class="se-btn se-btn--light" href="/pages/register.html">سجّل مجاناً</a>
+        <section class="se-slider" aria-label="مقدمة الأكاديمية" data-se-slider>
+      <div class="se-slider__slides">
+        <article class="se-slide is-active" style="--slide-image:url('assets/images/scrol1.jpg')" aria-hidden="false">
+          <div class="se-slide__shade"></div>
+          <div class="container se-slide__inner">
+            <div class="se-slide__content">
+              <span class="se-slide__eyebrow"><i class="bi bi-stars"></i> علماً وأثر | مساحة للتعلّم والتطوّر</span>
+              <h1>كل مهارة جديدة<br><span>بتفتح لك باب جديد</span></h1>
+              <p>ابدأ رحلتك في البرمجة والتصميم والمهارات العملية، واتعلّم بخطوات واضحة تساعدك تتقدّم بثقة.</p>
+              <div class="se-slide__actions"><a class="se-btn se-btn--primary" href="/pages/courses.html">اكتشف الكورسات <i class="bi bi-arrow-left"></i></a><a class="se-btn se-btn--light" href="/pages/register.html">انضم لينا</a></div>
+            </div>
           </div>
-          <div class="se-hero__trust">
-            <span><i class="bi bi-patch-check"></i> تعلّم بخطوات واضحة</span>
-            <span><i class="bi bi-laptop"></i> محتوى متنوع</span>
-            <span><i class="bi bi-people"></i> مجتمع تعلّم</span>
+        </article>
+        <article class="se-slide" style="--slide-image:url('assets/images/scrol2.jpg')" aria-hidden="true">
+          <div class="se-slide__shade"></div>
+          <div class="container se-slide__inner">
+            <div class="se-slide__content">
+              <span class="se-slide__eyebrow"><i class="bi bi-laptop"></i> تعلّم مهارات المستقبل</span>
+              <h2>من أول خطوة<br><span>لحد ما تحقق هدفك</span></h2>
+              <p>اختار المجال اللي يناسبك، وابدأ تبني معرفة تقدر تستخدمها في دراستك وشغلك وحياتك.</p>
+              <div class="se-slide__actions"><a class="se-btn se-btn--primary" href="/pages/courses.html">شوف مسارات التعلّم <i class="bi bi-arrow-left"></i></a><a class="se-btn se-btn--light" href="/pages/about-academy.html">عن الأكاديمية</a></div>
+            </div>
           </div>
+        </article>
+        <article class="se-slide" style="--slide-image:url('assets/images/thisacdm.jpg')" aria-hidden="true">
+          <div class="se-slide__shade"></div>
+          <div class="container se-slide__inner">
+            <div class="se-slide__content">
+              <span class="se-slide__eyebrow"><i class="bi bi-lightbulb"></i> المعرفة بداية الأثر</span>
+              <h2>اتعلّم النهارده<br><span>واصنع أثر بكرة</span></h2>
+              <p>في علماً وأثر بنؤمن إن كل خطوة تعلّم ممكن تكون بداية لتغيير حقيقي وفرصة جديدة.</p>
+              <div class="se-slide__actions"><a class="se-btn se-btn--primary" href="/pages/register.html">ابدأ رحلتك الآن <i class="bi bi-arrow-left"></i></a><a class="se-btn se-btn--light" href="/pages/courses.html">تصفّح الكورسات</a></div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="se-slider__controls container">
+        <div class="se-slider__dots" role="group" aria-label="اختيار الشريحة">
+          <button class="is-active" type="button" aria-label="الشريحة الأولى" aria-current="true"></button>
+          <button type="button" aria-label="الشريحة الثانية" aria-current="false"></button>
+          <button type="button" aria-label="الشريحة الثالثة" aria-current="false"></button>
         </div>
-        <div class="se-hero__visual" aria-hidden="true">
-          <div class="se-hero__image-frame"><img src="assets/images/scrol1.jpg" alt=""></div>
-          <div class="se-hero__floating se-hero__floating--top"><i class="bi bi-lightbulb"></i><span>المعرفة بداية الأثر</span></div>
-          <div class="se-hero__floating se-hero__floating--bottom"><strong>تعلّم</strong><span>طبّق · تطوّر · انطلق</span></div>
+        <div class="se-slider__arrows">
+          <button type="button" class="se-slider__arrow" data-slider-prev aria-label="الشريحة السابقة"><i class="bi bi-arrow-right"></i></button>
+          <button type="button" class="se-slider__arrow" data-slider-next aria-label="الشريحة التالية"><i class="bi bi-arrow-left"></i></button>
         </div>
       </div>
-      <div class="se-hero__curve"></div>
+      <div class="se-slider__progress" aria-hidden="true"><span></span></div>
     </section>
 
     <section class="se-intro container" aria-labelledby="se-intro-title">
@@ -138,5 +162,6 @@
   <script src="assets/js/bootstrap.bundle.min.js"></script>
   <script src="assets/js/include.js"></script>
   <script src="assets/js/main.js"></script>
+  <script src="assets/js/homepage-slider.js"></script>
 </body>
 </html>
