@@ -1,294 +1,49 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Science-and-Effect-register  </title>
-    
-    <!-- استدعاء بوتستراب أولاً ثم ملفاتك -->
-    <link rel="stylesheet" href="../assets/css/bootstrap.rtl.min.css">
-    <link rel="stylesheet" href="../assets/css/bootstrap-icons.min.css">
-    <link rel="stylesheet" href="../assets/css/animate.min.css">
-
-    <!-- استدعاء ملفاتك -->
-    <link rel="stylesheet" href="assets/css/components.css">
-    <link rel="stylesheet" href="assets/css/responsive.css">
-    <link rel="stylesheet" href="assets/css/main.css">
-    <link rel="stylesheet" href="../assets/css/pages.css">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#012d5d"><title>إنشاء حساب | علماً وأثر</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/bootstrap.rtl.min.css"><link rel="stylesheet" href="../assets/css/bootstrap-icons.min.css"><link rel="stylesheet" href="../assets/css/auth.css">
 </head>
-<body>
-    
-<div class="register">
-    <div class="container">
-        <div class="row">
-            <section class="right">
-                <!-- Example split danger button -->
-                <div class="backpage btn-group" >
-                    <i class="bi bi-arrow-right"></i>
-                    <a href="login.html">  العودة لتسجيل الدخول</a>
-                </div>
-                <div class="btn-group " style="display:none;">
-                    <button type="button" class="btn btn-danger"><i class="bi bi-globe-americas"></i> اللغة </button>
-                    <button type="button" class="btn btn-danger dropdown-toggle dropdown-toggle-split" data-bs-toggle="dropdown" aria-expanded="false">
-                        <span class="visually-hidden">Toggle Dropdown</span>
-                    </button>
-                    <ul class="dropdown-menu">
-                        <li><a class="dropdown-item" href="#">العربية</a></li>
-                        <li><a class="dropdown-item" href="#">الانجليزية</a></li>
-                    </ul>
-                </div>
-                <div class="style-detelis">
-                    <div class="title-form">
-                        <h3> انشاء حساب جديد</h3>
-                        <h5> سجل الان وابدء رحلتك التعليمية معنا </h5>
-                    </div>
-                    <ul class="nav nav-pills mb-3  tab-option-login" id="pills-tab" role="tablist">
-                        <li class="nav-item" role="presentation">
-                            <button class="nav-link active" id="pills-home-tab" data-bs-toggle="pill" data-bs-target="#pills-home" type="button" role="tab" aria-controls="pills-home" aria-selected="true"> <i class="bi bi-person"></i> طلب الانضمام كطالب</button>
-                        </li>
-                        <li class="nav-item" role="presentation">
-                            <button class="nav-link" id="pills-profile-tab" data-bs-toggle="pill" data-bs-target="#pills-profile" type="button" role="tab" aria-controls="pills-profile" aria-selected="false"><i class="bi bi-mortarboard"></i> طلب الانضمام كمدرب  </button>
-                        </li>
-                    </ul>
-                    <div class="tab-content" id="pills-tabContent">
-                        <div class="tab-pane fade show active" id="pills-home" role="tabpanel" aria-labelledby="pills-home-tab" tabindex="0">
-                            <form>
-                                <div class="mb-3">
-                                    <label for="exampleInputEmail1" class="form-label fw-bold text-dark">الاسم بالكامل </label>
-                                    <input type="email" class="form-control" placeholder=" اكتب اسمك بالكامل " id="exampleInputEmail1" aria-describedby="emailHelp">
-                                </div>
-                                <div class="mb-3">
-                                    <label for="exampleInputEmail1" class="form-label fw-bold text-dark">البريد الالكترونى</label>
-                                    <input type="email" class="form-control" placeholder="ادخل البريد الالكترونى" id="exampleInputEmail1" aria-describedby="emailHelp">
-                                </div>
-                                <div class="mb-3">
-                                    <label class="form-label fw-bold text-dark">رقم الهاتف</label>
-                                    <div class="input-group">
-                                        <input type="tel" class="form-control border-end-0 " placeholder="05xxxxxxxx">
-                                        <span class="input-group-text bg-white border-end-0 text-muted"><i class="bi bi-telephone"></i></span>
-                                    </div>
-                                </div>
-                                <div class="mb-3">
-                                    <label for="exampleInputPassword1" class="form-label fw-bold text-dark"> كلمة المرور</label>
-                                    <input type="password" class="form-control" placeholder="ادخل كلمة المرور "  id="exampleInputPassword1">
-                                </div>
-                                <div class="mb-3">
-                                    <label for="exampleInputPassword1" class="form-label fw-bold text-dark"> تاكيد كلمة المرور </label>
-                                    <input type="password" class="form-control" placeholder=" أعد ادخال كلمة المرور"  id="exampleInputPassword1">
-                                </div>
-                                <div class="mb-3">
-                                    <label class="form-label fw-bold text-dark">تاريخ الميلاد (اختياري)</label>
-                                    <div class="input-group">
-                                        <!-- استخدام type="date" يفتح التقويم تلقائياً -->
-                                        <input type="date" class="form-control border-end-0  text-muted" placeholder="اختر تاريخ الميلاد">
-                                        <span class="input-group-text bg-white border-end-0 text-muted"><i class="bi bi-calendar3"></i></span>
-                                    </div>
-                                </div>
-                                <div class="mb-3">
-                                    <div class="form-check">
-                                    <input class="form-check-input" type="checkbox" id="gridCheck">
-                                    <label class="form-check-label" for="gridCheck">
-                                            أوافق على <a href="#" class="text-success text-decoration-none fw-bold">الشروط والأحكام</a> و <a href="#" class="text-success text-decoration-none fw-bold">سياسة الخصوصية</a>
-                                    </label>
-                                    </div>
-                                </div>
-
-                                <a href="#" class="btn btn-primary"> <i class="bi bi-person-plus-fill"></i> انشاء حساب</a>
-                            </form>
-                        </div>
-                        <div class="tab-pane fade" id="pills-profile" role="tabpanel" aria-labelledby="pills-profile-tab" tabindex="0">
-                            <form>
-                                <div class="mb-3">
-                                    <label for="exampleInputEmail1" class="form-label fw-bold text-dark">الاسم بالكامل </label>
-                                    <input type="email" class="form-control" placeholder=" اكتب اسمك بالكامل " id="exampleInputEmail1" aria-describedby="emailHelp">
-                                </div>
-                                <div class="mb-3">
-                                    <label for="exampleInputEmail1" class="form-label fw-bold text-dark">البريد الالكترونى</label>
-                                    <input type="email" class="form-control" placeholder="ادخل البريد الالكترونى" id="exampleInputEmail1" aria-describedby="emailHelp">
-                                </div>
-                                <div class="mb-3">
-                                    <label for="exampleInputPassword1" class="form-label fw-bold text-dark"> كلمة المرور</label>
-                                    <input type="password" class="form-control" placeholder="ادخل كلمة المرور "  id="exampleInputPassword1">
-                                </div>
-                                <div class="mb-3">
-                                    <label for="exampleInputPassword1" class="form-label fw-bold text-dark"> تاكيد كلمة المرور </label>
-                                    <input type="password" class="form-control" placeholder=" أعد ادخال كلمة المرور"  id="exampleInputPassword1">
-                                </div>
-                                <div class="mb-3">
-                                    <label class="form-label fw-bold text-dark">رقم الهاتف</label>
-                                    <div class="input-group">
-                                        <input type="tel" class="form-control border-end-0 " placeholder="05xxxxxxxx">
-                                        <span class="input-group-text bg-white border-end-0 text-muted"><i class="bi bi-telephone"></i></span>
-                                    </div>
-                                </div>
-                                <div class="md-3">
-                                    <label for="inputState" class="form-label fw-bold text-dark"> المؤهلات والشهادات  </label>
-                                    <select id="inputState" class="form-select">
-                                        <option selected>  اختار </option>
-                                        <option> مؤهل عالى </option>
-                                        <option>  ماجستير </option>
-                                        <option>  دكتورة </option>
-                                        <option>  غير ذلك   </option>
-                                    </select>
-                                </div>
-                                <div class="md-3">
-                                    <label for="inputState" class="form-label fw-bold text-dark">التخصص / مجال التدريب</label>
-                                    <select id="inputState" class="form-select">
-                                        <option selected> اختار  </option>
-                                        <option>  برمجة </option>
-                                        <option>  جرافيك </option>
-                                        <option>  تسويق رقمى </option>
-                                        <option>  تنمية  بشرية </option>
-                                        <option>  لغة انجليزية </option>
-                                    </select>
-                                </div>
-                                <div class="md-3">
-                                    <label for="inputState" class="form-label fw-bold text-dark"> المجالات التي يستطيع التدريب فيها </label>
-                                    <select id="inputState" class="form-select">
-                                        <option selected> اختار  </option>
-                                        <option>  برمجة </option>
-                                        <option>  جرافيك </option>
-                                        <option>  تسويق رقمى </option>
-                                        <option>  تنمية  بشرية </option>
-                                        <option>  لغة انجليزية </option>
-                                    </select>
-                                </div>
-                                <div class="input-group mb-3">
-                                    <label class="input-group-text" for="inputGroupFile01">CV</label>
-                                    <input type="file" class="form-control" id="inputGroupFile01">
-                                </div>
-
-                                <div class="mb-3">
-                                    <label for="exampleFormControlTextarea1" class="form-label">نبذة مختصرة عن المدرب</label>
-                                    <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"></textarea>
-                                </div>
-                                <div class="mb-3">
-                                    <div class="form-check">
-                                    <input class="form-check-input" type="checkbox" id="gridCheck">
-                                    <label class="form-check-label" for="gridCheck">
-                                            أوافق على <a href="#" class="text-success text-decoration-none fw-bold">الشروط والأحكام</a> و <a href="#" class="text-success text-decoration-none fw-bold">سياسة الخصوصية</a>
-                                    </label>
-                                    </div>
-                                </div>
-
-                                <a href="#" class="btn btn-primary">  <i class="bi bi-person-plus-fill"></i> انشاء حساب</a>
-                            </form>
-                        </div>
-                    </div> 
-                    <section class="tools-help-login">
-                        <p><span>ــــــــــ</span>  او تابع باستخدام  <span>ــــــــــ</span></p>
-                        <!-- <a  href="" class="icon"><i class="bi bi-apple"></i></a> -->
-                        <a  href="https://www.facebook.com/scienceandeffect" class="icon"><i class="bi bi-facebook"></i></a>
-                        <a  href="https://accounts.google.com/signin/v2/usernamerecovery?hl=ar&flowName=GlifWebSignIn&flowEntry=ServiceLogin" class="icon"><i class="bi bi-google"></i></a>
-                    </section>
-                    <section class="tools-help-login">
-                        <p> لديك حساب  بالفعل ؟</p>
-                        <a href="login.html" class="btn btn-primary"><i class="bi bi-box-arrow-in-right"></i> تسجيل الدخول</a>
-                    </section>
-                </div>
-            </section>
-            <section class="left">
-                <div class="opicety">
-                    <div class="overflow-color">
-                        <section class="contact">
-                            <img src="../assets/images/logo2.png">
-                            <h3>  ابدا رحلتك التعليمية </h3>
-                            <h3 class="title"> مع علماً وأثر </h3>
-                            <p>انضم الى الاف من المتعلمين  واكتسب مهارات جديدة تساعدك على تطوير مستقبلك المهنى والشخصى</p>
-                        </section>
-                        <div class="poster">
-                            <section class="po-a">
-                                <div class="text">
-                                    <h5>كورسات احترافية</h5>
-                                    <p>  محتوى تعليمى عالى الجودة  <br> من خبراء المجال </p>
-                                </div>
-                                <div class="img-icon">
-                                    <i class="bi bi-mortarboard"></i>
-                                </div>
-                            </section>
-                            <section class="po-a">
-                                <div class="text">
-                                    <h5> تعلم فى اى وقت </h5>
-                                    <p>  تعلم بالسرعة التى تناسبك <br>   ومن اى  مكان </p>
-                                </div>
-                                <div class="img-icon">
-                                    <i class="bi bi-person-workspace"></i>
-                                </div>
-                            </section>
-                            <section class="po-a">
-                                <div class="text">
-                                    <h5> شهادات معتمدة </h5>
-                                    <p> احصل على شهادات معتمدة <br>  تعزز مسارك المهني </p>
-                                </div>
-                                <div class="img-icon">
-                                    <i class="bi bi-award"></i>
-                                </div>
-                            </section>
-                            <section class="po-a">
-                                <div class="text">
-                                    <h5> مجتمع داعم </h5>
-                                    <p> انضم الى مجتمع من المتعلمين <br> وتبادل الخبرات </p>
-                                </div>
-                                <div class="img-icon">
-                                    <i class="bi bi-people-fill"></i>
-                                </div>
-                            </section>
-                        </div>
-                    </div>
-                </div>
-            </section>
-        </div>    
-    </div>
+<body class="auth-page" data-auth-page="register">
+<div class="auth-loader" aria-live="polite"><div class="auth-loader__brand"><img src="../assets/images/logo2.png" alt="علماً وأثر"></div><span class="auth-loader__spinner"></span><p>بنجهّز لك بداية جديدة...</p></div>
+<main class="auth-shell auth-shell--register">
+<section class="auth-form-side">
+<a class="auth-back" href="../index.html"><i class="bi bi-arrow-right"></i> العودة للرئيسية</a>
+<div class="auth-card">
+<a class="auth-mobile-logo" href="../index.html"><img src="../assets/images/logo2.png" alt="علماً وأثر"></a>
+<div class="auth-heading"><span class="auth-kicker">خطوتك الأولى</span><h1>أنشئ حسابك</h1><p>اختار نوع الحساب وابدأ رحلتك معانا</p></div>
+<div class="auth-tabs" role="tablist" aria-label="نوع الحساب">
+<button class="is-active" type="button" data-role-tab="student" aria-selected="true"><i class="bi bi-person"></i> حساب طالب</button>
+<button type="button" data-role-tab="trainer" aria-selected="false"><i class="bi bi-mortarboard"></i> طلب انضمام كمدرب</button>
 </div>
-
-<div class="footer-register">
-    <div class="container">
-        <div class="footer-register-butoon row g-4 text-center">
-            <div class="icon-register-footer col-lg-3">
-                <div class="register-footer-right">
-                    <h6> مجتمع نشط</h6>
-                    <h6> انضم الى مجتمع من المتعلمين </h6>
-                </div>
-                <div class="register-footer-left"><i class="bi bi-people-fill"></i></div>
-            </div>
-            <div class="icon-register-footer col-lg-3">
-                <div class="register-footer-right">
-                    <h6> شهادات معتمدة </h6>
-                    <h6> احصل على شهادات معتمدة </h6>
-                </div>
-                <div class="register-footer-left"> <i class="bi bi-trophy"></i> </div>
-            </div>
-            <div class="icon-register-footer col-lg-3">
-                <div class="register-footer-right">
-                    <h6>تعلم مرن</h6>
-                    <h6> تعلم فى اى وقت ومن اى مكان </h6>
-                </div>
-                <div class="register-footer-left"><i class="bi bi-alarm"></i></div>
-            </div>
-            <div class="icon-register-footer col-lg-3">
-                <div class="register-footer-right">
-                    <h6>امن موثوق</h6>
-                    <h6> نحمى بيانتك  ونضمن خصوصيتك</h6>
-                </div>
-                <div class="register-footer-left"><i class="bi bi-shield-check"></i></div>
-            </div>
-        </div>
-        <div class="footer-register-propriety row g-12 text-center">
-            <div class="propriety-register-text col-12">
-                <h6>جمبع الحقوق محفوظة @ علما واثر أكاديمية تعليمية</h6>
-                <span>سياسة الخصوصية  | </span>
-                <span> شروط الخدمة  |</span>
-                <span> الدعم الفنى  </span>
-            </div>
-        </div>
-    </div>
+<form class="auth-form" data-auth-form novalidate>
+<input type="hidden" name="role" value="student">
+<div class="auth-field"><label for="reg-name">الاسم بالكامل</label><div class="auth-input"><i class="bi bi-person"></i><input id="reg-name" name="name" type="text" placeholder="اكتب اسمك بالكامل" autocomplete="name" required></div><small class="field-error"></small></div>
+<div class="auth-field"><label for="reg-email">البريد الإلكتروني</label><div class="auth-input"><i class="bi bi-envelope"></i><input id="reg-email" name="email" type="email" placeholder="name@example.com" autocomplete="email" required></div><small class="field-error"></small></div>
+<div class="auth-field"><label for="reg-phone">رقم الهاتف</label><div class="auth-input"><i class="bi bi-telephone"></i><input id="reg-phone" name="phone" type="tel" placeholder="01xxxxxxxxx" autocomplete="tel" inputmode="tel" required></div><small class="field-error"></small></div>
+<div class="auth-field"><label for="reg-password">كلمة المرور</label><div class="auth-input"><i class="bi bi-lock"></i><input id="reg-password" name="password" type="password" placeholder="8 أحرف على الأقل" autocomplete="new-password" minlength="8" required><button class="password-toggle" type="button" aria-label="إظهار كلمة المرور"><i class="bi bi-eye"></i></button></div><small class="field-error"></small></div>
+<div class="auth-field"><label for="reg-confirm">تأكيد كلمة المرور</label><div class="auth-input"><i class="bi bi-shield-lock"></i><input id="reg-confirm" name="confirm" type="password" placeholder="أعد كتابة كلمة المرور" autocomplete="new-password" required><button class="password-toggle" type="button" aria-label="إظهار كلمة المرور"><i class="bi bi-eye"></i></button></div><small class="field-error"></small></div>
+<div class="auth-extra" data-trainer-fields hidden>
+<div class="auth-field"><label for="reg-qualification">المؤهل العلمي</label><div class="auth-input"><i class="bi bi-mortarboard"></i><select id="reg-qualification" name="qualification"><option value="">اختر المؤهل</option><option>مؤهل عالٍ</option><option>ماجستير</option><option>دكتوراه</option><option>مؤهل متوسط</option><option>أخرى</option></select></div><small class="field-error"></small></div>
+<div class="auth-field"><label for="reg-specialty">مجال التدريب</label><div class="auth-input"><i class="bi bi-book"></i><select id="reg-specialty" name="specialty"><option value="">اختر المجال</option><option>البرمجة</option><option>التصميم والجرافيك</option><option>التسويق الرقمي</option><option>التنمية البشرية</option><option>اللغات</option><option>مجال آخر</option></select></div><small class="field-error"></small></div>
+<div class="auth-field"><label for="reg-cv">السيرة الذاتية (PDF أو Word)</label><input class="auth-file" id="reg-cv" name="cv" type="file" accept=".pdf,.doc,.docx"></div>
+<div class="auth-field"><label for="reg-bio">نبذة مختصرة عنك</label><textarea id="reg-bio" name="bio" rows="3" placeholder="اكتب نبذة عن خبرتك ومجالات التدريب"></textarea></div>
 </div>
-
-
-
-    <!-- استدعاء جافاسكريبت بوتستراب (Bundle تشمل Popper.js تلقائياً) -->
-    <script src="../assets/js/bootstrap.bundle.min.js"></script>
-    <!-- ملفات الجافاسكريبت الخاصة بك -->
-    <script src="../assets/js/main.js"></script>
-</body>
-</html>
+<div class="auth-field auth-birth"><label for="reg-birth">تاريخ الميلاد <span>(اختياري)</span></label><div class="auth-input"><i class="bi bi-calendar3"></i><input id="reg-birth" name="birth" type="date"></div></div>
+<label class="auth-check auth-terms"><input type="checkbox" name="terms" required><span>أوافق على <a href="#">الشروط والأحكام</a> و<a href="#">سياسة الخصوصية</a></span></label>
+<button class="auth-submit" type="submit"><span>إنشاء الحساب</span><i class="bi bi-arrow-left"></i></button>
+<div class="auth-feedback" role="status" aria-live="polite"></div>
+</form>
+<div class="auth-switch"><span>عندك حساب بالفعل؟</span><a href="login.html">تسجيل الدخول</a></div>
+<p class="auth-note">الطلب حاليًا تجريبي؛ حفظ الحسابات ورفع الملفات يتطلب Backend.</p>
+</div>
+</section>
+<aside class="auth-visual auth-visual--register"><div class="auth-visual-content"><img src="../assets/images/logo2.png" alt="علماً وأثر"><span class="auth-visual-tag">من المعرفة إلى التطبيق</span><h2>ابدأ رحلتك<br><em>واصنع أثرك</em></h2><p>مكان واحد تتعلّم فيه مهارات جديدة، وتطوّر إمكانياتك، وتفتح لنفسك فرص أكتر.</p>
+<div class="auth-benefits"><div><i class="bi bi-journal-code"></i><span><b>مجالات متنوعة</b><small>تقنية وتصميم وتنمية</small></span></div><div><i class="bi bi-person-video3"></i><span><b>خبرات تعليمية</b><small>تعلّم من أصحاب الخبرة</small></span></div><div><i class="bi bi-graph-up-arrow"></i><span><b>تطوّر مستمر</b><small>كل مهارة تقرّبك لهدفك</small></span></div></div>
+</div></aside>
+</main>
+<script src="../assets/js/auth.js"></script>
+</body></html>
