@@ -1,225 +1,141 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Science-and-Effect-Home  </title>
-    
-    <!-- استدعاء بوتستراب أولاً ثم ملفاتك -->
-    <link rel="stylesheet" href="assets/css/bootstrap.rtl.min.css">
-    <link rel="stylesheet" href="assets/css/bootstrap-icons.min.css">
-
-    <!-- استدعاء ملفاتك -->
-    <link rel="stylesheet" href="assets/css/components.css">
-    <link rel="stylesheet" href="assets/css/responsive.css">
-    <link rel="stylesheet" href="assets/css/main.css">
-    
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#012d5d">
+  <meta name="description" content="أكاديمية علماً وأثر - تعلّم المهارات التقنية والتصميم والتنمية مع مسارات تعليمية ومدربين متخصصين.">
+  <title>أكاديمية علماً وأثر | تعلّم يصنع فرقاً</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/bootstrap.rtl.min.css">
+  <link rel="stylesheet" href="assets/css/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+  <link rel="stylesheet" href="assets/css/main.css">
 </head>
 <body>
+  <div id="navbar-include"></div>
 
-<div id="navbar-include"></div>
-
-<div id="carouselExampleIndicators" class="carousel slide container-fluid  container-size">
-  <div class="carousel-indicators ">
-    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
-    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
-    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
-  </div>
-  <div class="carousel-inner">
-    <div class="carousel-item active">
-      <img src="assets/images/scrol1.jpg" class="d-block w-100" alt="...">
-      <div class="text-carousel float-end">
-        <h3> طور مهاراتك<br><span>وابنى مستقبلك معنا</span></h3>
-        <button type="button" class="btn btn-outline-secondary"><i class="bi bi-book"></i> استكشاف الكورسات</button>
-        <button type="button" class="btn btn-outline-secondary">سجل الان مجانا <i class="bi bi-arrow-left"></i></button>
+  <main class="se-home" dir="rtl">
+    <section class="se-hero" aria-labelledby="se-hero-title">
+      <div class="se-hero__backdrop"></div>
+      <div class="container se-hero__inner">
+        <div class="se-hero__content">
+          <span class="se-kicker"><i class="bi bi-stars"></i> منصة تعليمية عربية</span>
+          <h1 id="se-hero-title">طوّر مهاراتك،<br><span>وابنِ مستقبلك معنا</span></h1>
+          <p>مسارات تعليمية في التقنية والتصميم والتنمية، بمحتوى عملي يساعدك تتعلم وتحوّل المعرفة لخطوة حقيقية في مستقبلك.</p>
+          <div class="se-hero__actions">
+            <a class="se-btn se-btn--primary" href="/pages/courses.html">استكشف الكورسات <i class="bi bi-arrow-left"></i></a>
+            <a class="se-btn se-btn--light" href="/pages/register.html">سجّل مجاناً</a>
+          </div>
+          <div class="se-hero__trust">
+            <span><i class="bi bi-patch-check"></i> تعلّم بخطوات واضحة</span>
+            <span><i class="bi bi-laptop"></i> محتوى متنوع</span>
+            <span><i class="bi bi-people"></i> مجتمع تعلّم</span>
+          </div>
+        </div>
+        <div class="se-hero__visual" aria-hidden="true">
+          <div class="se-hero__image-frame"><img src="assets/images/scrol1.jpg" alt=""></div>
+          <div class="se-hero__floating se-hero__floating--top"><i class="bi bi-lightbulb"></i><span>المعرفة بداية الأثر</span></div>
+          <div class="se-hero__floating se-hero__floating--bottom"><strong>تعلّم</strong><span>طبّق · تطوّر · انطلق</span></div>
+        </div>
       </div>
-    </div>
-    <div class="carousel-item">
-      <img src="assets/images/scrol2.jpg" class="d-block w-100" alt="...">
-    </div>
-    <div class="carousel-item">
-      <img src="assets/images/scrol2.jpg" class="d-block w-100" alt="...">
-    </div>
-  </div>
-  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
-    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-    <span class="visually-hidden">Previous</span>
-  </button>
-  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
-    <span class="carousel-control-next-icon" aria-hidden="true"></span>
-    <span class="visually-hidden">Next</span>
-  </button>
-</div>
+      <div class="se-hero__curve"></div>
+    </section>
 
+    <section class="se-intro container" aria-labelledby="se-intro-title">
+      <div class="se-intro__copy">
+        <span class="se-kicker se-kicker--dark">من نحن</span>
+        <h2 id="se-intro-title">التعلّم مش مجرد كورس…<br><span>دي بداية أثر جديد</span></h2>
+        <p>أكاديمية علماً وأثر منصة تعليمية عربية بتجمع بين مجالات التقنية والتصميم والأعمال والتنمية، وتهدف لتقديم تجربة تعلم مرنة وعملية تساعد كل متعلم يطوّر من نفسه.</p>
+        <a class="se-inline-link" href="/pages/about-academy.html">اعرف أكتر عن الأكاديمية <i class="bi bi-arrow-left"></i></a>
+      </div>
+      <div class="se-intro__features">
+        <article><span class="se-feature-icon"><i class="bi bi-signpost-split"></i></span><div><h3>مسارات واضحة</h3><p>اختيارات تعليمية تساعدك تحدد خطوتك الجاية.</p></div></article>
+        <article><span class="se-feature-icon"><i class="bi bi-person-video3"></i></span><div><h3>مدربون متخصصون</h3><p>خبرات متنوعة في مجالات مختلفة.</p></div></article>
+        <article><span class="se-feature-icon"><i class="bi bi-lightning-charge"></i></span><div><h3>تعلّم عملي</h3><p>معرفة تقدر تستفيد منها وتطبّقها.</p></div></article>
+        <article><span class="se-feature-icon"><i class="bi bi-headset"></i></span><div><h3>دعم ومتابعة</h3><p>تجربة تعلم فيها تواصل ومساندة.</p></div></article>
+      </div>
+    </section>
 
-<section class="contant-page-home">
-    <div class="container-fluid container-size">
+    <section class="se-benefits" aria-labelledby="se-benefits-title">
       <div class="container">
-        <div class="parta">
-          <div class="parta-right">
-            <div class="text-parta">
-              <h3>تعريف بالاكاديمية</h3>
-              <p>اكاديمية علما واثر منصة تعليمية  عربية تهدف الى تقديم تجربة تعلم متاكملة ومرنة فى مجالات التقنية  والتصميم والاعمال والتنمية من خلال محتوى عالي الجودة ومدربين خبراء</p>
-            </div>
-            <div class="icon-parta">
-              <div class="icon-option">
-                <i class="bi bi-headset"></i>
-                <h4>دعم فنى<br> على مدار الساعة</h4>
-              </div>
-              <div class="icon-option">
-                <i class="bi bi-reception-4"></i>
-                <h4>مسارات تعليمية<br> متكاملة</h4>
-              </div>
-              <div class="icon-option">
-                <i class="bi bi-people"></i>
-                <h4>مدربون<br> ذو خبرة</h4>
-              </div>
-              <div class="icon-option">
-                <i class="bi bi-mortarboard"></i>
-                <h4>محتوى<br> محدث باستمرار</h4>
-              </div>
-            </div>
-          </div>
-          <div class="parta-left">
-            <img src="assets/images/thisacdm.jpg">
-          </div>
+        <div class="se-section-head">
+          <span class="se-kicker">ليه علماً وأثر؟</span>
+          <h2 id="se-benefits-title">تجربة تعليمية معمولة علشان تتقدّم</h2>
+          <p>كل تفصيلة في رحلتك هدفها تقرّبك من المهارة اللي بتدور عليها.</p>
         </div>
-        <div class="partb">
-          <div class="partb-right">
-            <div class="icon-partb">
-              <div class="icon-option">
-                <i class="bi bi-globe2"></i>
-                <h4> 35+ <br> شريك تعليمي </h4>
-              </div>
-              <div class="icon-option">
-                <i class="bi bi-person"></i>
-                <h4> 150+  <br> مدرب محترف </h4>
-              </div>
-              <div class="icon-option">
-                <i class="bi bi-book"></i>
-                <h4> 250+ <br>    كورس متنوع </h4>
-              </div>
-              <div class="icon-option">
-                <i class="bi bi-emoji-smile"></i>
-                <h4> 10K  <br> طالب مسجل </h4>
-              </div>
-            </div>
-          </div>
-          <div class="partb-left">
-            <section><h3>لماذا تختارنا ؟ </h3></section>
-            <section class="features">
-              <div class="part-features-1">
-                <i class="bi bi-shield"></i>
-                <span class="title">جودة عالية</span><br>
-                <span>محتوى احترافى<br>ومراجعة موثوقة</span>
-              </div>
-              <div class="part-features-2">
-                <i class="bi bi-tv"></i>
-                <span class="title">تعليم تفاعلي</span><br>
-                <span>باساليب حديثة <br>وتجربة ممتعة</span>
-              </div>
-              <div class="part-features-3">
-                <i class="bi bi-cash"></i>
-                <span class="title">  اسعار مناسبة </span><br>
-                <span>خطط مرنة تناسب<br>جميع الطلاب</span>
-              </div>
-              <div class="part-features-4">
-                <i class="bi bi-award"></i>
-                <span class="title">شهادات معتمدة </span><br>
-                <span>تعزز مسيرتك<br>المهنية</span>
-              </div>
-            </section>
-          </div>
+        <div class="se-benefit-grid">
+          <article><i class="bi bi-award"></i><h3>جودة المحتوى</h3><p>محتوى منظم يركّز على الفهم والتطبيق.</p></article>
+          <article><i class="bi bi-chat-square-text"></i><h3>تفاعل ومشاركة</h3><p>مساحة للتعلّم وطرح الأسئلة وتبادل الخبرات.</p></article>
+          <article><i class="bi bi-wallet2"></i><h3>اختيارات مرنة</h3><p>برامج متنوعة تناسب احتياجات ومستويات مختلفة.</p></article>
+          <article><i class="bi bi-graph-up-arrow"></i><h3>تطوير مستمر</h3><p>خطوات تساعدك تبني مهاراتك بالتدريج.</p></article>
         </div>
-        
-        <section class="se-home-section se-courses" aria-labelledby="se-courses-title">
-          <div class="se-section-heading">
-            <span class="se-eyebrow">تعلّم الآن</span>
-            <h2 id="se-courses-title">أحدث الكورسات</h2>
-            <p>اختار المسار اللي يناسب هدفك وابدأ تطوّر مهاراتك خطوة بخطوة.</p>
-          </div>
-          <div class="se-course-grid">
-            <article class="se-course-card">
-              <div class="se-course-image"><img src="assets/images/card/1.jpg" alt="كورس تصميم الجرافيك باستخدام فوتوشوب"></div>
-              <div class="se-course-body"><span class="se-course-tag">تصميم وجرافيك</span><h3>تصميم الجرافيك باستخدام Photoshop</h3><div class="se-course-meta"><span><i class="bi bi-clock"></i> 18 ساعة</span><span><i class="bi bi-person"></i> م. أحمد</span></div><a href="/pages/courses.html" class="se-text-link">عرض التفاصيل <i class="bi bi-arrow-left"></i></a></div>
-            </article>
-            <article class="se-course-card">
-              <div class="se-course-image"><img src="assets/images/card/2.jpg" alt="كورس Excel من الأساسيات للاحتراف"></div>
-              <div class="se-course-body"><span class="se-course-tag">مهارات الحاسب</span><h3>Excel من الأساسيات للاحتراف</h3><div class="se-course-meta"><span><i class="bi bi-clock"></i> 18 ساعة</span><span><i class="bi bi-person"></i> م. أحمد</span></div><a href="/pages/courses.html" class="se-text-link">عرض التفاصيل <i class="bi bi-arrow-left"></i></a></div>
-            </article>
-            <article class="se-course-card">
-              <div class="se-course-image"><img src="assets/images/card/3.png" alt="كورس تعلم البرمجة بلغة بايثون"></div>
-              <div class="se-course-body"><span class="se-course-tag">برمجة</span><h3>تعلم البرمجة بـ Python للمبتدئين</h3><div class="se-course-meta"><span><i class="bi bi-clock"></i> 18 ساعة</span><span><i class="bi bi-person"></i> م. أحمد</span></div><a href="/pages/courses.html" class="se-text-link">عرض التفاصيل <i class="bi bi-arrow-left"></i></a></div>
-            </article>
-            <article class="se-course-card">
-              <div class="se-course-image"><img src="assets/images/card/4.png" alt="كورس الذكاء الاصطناعي من الصفر للاحتراف"></div>
-              <div class="se-course-body"><span class="se-course-tag">ذكاء اصطناعي</span><h3>الذكاء الاصطناعي من الصفر للاحتراف</h3><div class="se-course-meta"><span><i class="bi bi-clock"></i> 18 ساعة</span><span><i class="bi bi-person"></i> م. أحمد</span></div><a href="/pages/courses.html" class="se-text-link">عرض التفاصيل <i class="bi bi-arrow-left"></i></a></div>
-            </article>
-          </div>
-          <div class="se-section-action"><a href="/pages/courses.html" class="se-outline-link">عرض كل الكورسات <i class="bi bi-arrow-left"></i></a></div>
-        </section>
+      </div>
+    </section>
 
-        <section class="se-home-section se-trainers" aria-labelledby="se-trainers-title">
-          <div class="se-section-heading">
-            <span class="se-eyebrow">فريقنا</span>
-            <h2 id="se-trainers-title">تعلّم على إيد مدربين خبراء</h2>
-            <p>خبرات متنوعة تساعدك توصل لهدفك وتطبّق اللي بتتعلمه.</p>
-          </div>
-          <div class="se-trainer-grid">
-            <article class="se-trainer-card"><div class="se-trainer-photo"><img src="assets/images/instractor/2.png" alt="المدرب ضياء محمد"></div><div class="se-trainer-info"><h3>المهندس | ضياء محمد</h3><p>برمجة وتنمية مهارات</p><div class="se-trainer-rating"><span>4.8</span><span class="se-stars">★★★★★</span><small>10 كورسات</small></div></div></article>
-            <article class="se-trainer-card"><div class="se-trainer-photo"><img src="assets/images/instractor/2.jpg" alt="المدربة رانيا إبراهيم"></div><div class="se-trainer-info"><h3>أستاذة | رانيا إبراهيم</h3><p>التسويق الإلكتروني</p><div class="se-trainer-rating"><span>4.8</span><span class="se-stars">★★★★★</span><small>25 كورس</small></div></div></article>
-            <article class="se-trainer-card"><div class="se-trainer-photo"><img src="assets/images/instractor/4.jpg" alt="المدربة منال سويف"></div><div class="se-trainer-info"><h3>أستاذة | منال سويف</h3><p>تصميم الجرافيك</p><div class="se-trainer-rating"><span>4.8</span><span class="se-stars">★★★★★</span><small>20 كورس</small></div></div></article>
-            <article class="se-trainer-card"><div class="se-trainer-photo"><img src="assets/images/instractor/5.jpg" alt="المدرب إبراهيم ناجي"></div><div class="se-trainer-info"><h3>المهندس | إبراهيم ناجي</h3><p>الذكاء الاصطناعي</p><div class="se-trainer-rating"><span>4.8</span><span class="se-stars">★★★★★</span><small>15 كورس</small></div></div></article>
-          </div>
-          <div class="se-section-action"><a href="/pages/instructor.html" class="se-outline-link">عرض جميع المدربين <i class="bi bi-arrow-left"></i></a></div>
-        </section>
+    <section class="se-section container" aria-labelledby="se-courses-title">
+      <div class="se-section-head se-section-head--row">
+        <div><span class="se-kicker">ابدأ من هنا</span><h2 id="se-courses-title">اكتشف أحدث الكورسات</h2><p>اختار المجال الأقرب لهدفك، وخلي أول خطوة النهارده.</p></div>
+        <a class="se-inline-link" href="/pages/courses.html">كل الكورسات <i class="bi bi-arrow-left"></i></a>
+      </div>
+      <div class="se-course-grid">
+        <article class="se-course-card"><a class="se-course-card__media" href="/pages/courses.html"><img src="assets/images/card/1.jpg" alt="تصميم الجرافيك باستخدام Photoshop"><span>تصميم وجرافيك</span></a><div class="se-course-card__body"><h3>تصميم الجرافيك باستخدام Photoshop</h3><div class="se-course-card__meta"><span><i class="bi bi-clock"></i> 18 ساعة</span><span><i class="bi bi-person"></i> م. أحمد</span></div><a class="se-course-card__link" href="/pages/courses.html">تفاصيل الكورس <i class="bi bi-arrow-left"></i></a></div></article>
+        <article class="se-course-card"><a class="se-course-card__media" href="/pages/courses.html"><img src="assets/images/card/2.jpg" alt="Excel من الأساسيات للاحتراف"><span>مهارات الحاسب</span></a><div class="se-course-card__body"><h3>Excel من الأساسيات للاحتراف</h3><div class="se-course-card__meta"><span><i class="bi bi-clock"></i> 18 ساعة</span><span><i class="bi bi-person"></i> م. أحمد</span></div><a class="se-course-card__link" href="/pages/courses.html">تفاصيل الكورس <i class="bi bi-arrow-left"></i></a></div></article>
+        <article class="se-course-card"><a class="se-course-card__media" href="/pages/courses.html"><img src="assets/images/card/3.png" alt="تعلم البرمجة بلغة Python"><span>برمجة</span></a><div class="se-course-card__body"><h3>تعلّم البرمجة بـ Python للمبتدئين</h3><div class="se-course-card__meta"><span><i class="bi bi-clock"></i> 20 ساعة</span><span><i class="bi bi-person"></i> م. أحمد</span></div><a class="se-course-card__link" href="/pages/courses.html">تفاصيل الكورس <i class="bi bi-arrow-left"></i></a></div></article>
+        <article class="se-course-card"><a class="se-course-card__media" href="/pages/courses.html"><img src="assets/images/card/4.png" alt="الذكاء الاصطناعي من الصفر للاحتراف"><span>ذكاء اصطناعي</span></a><div class="se-course-card__body"><h3>الذكاء الاصطناعي من الصفر للاحتراف</h3><div class="se-course-card__meta"><span><i class="bi bi-clock"></i> 24 ساعة</span><span><i class="bi bi-person"></i> م. إبراهيم</span></div><a class="se-course-card__link" href="/pages/courses.html">تفاصيل الكورس <i class="bi bi-arrow-left"></i></a></div></article>
+      </div>
+    </section>
 
-        <section class="se-home-section se-reviews" aria-labelledby="se-reviews-title">
-          <div class="se-section-heading">
-            <span class="se-eyebrow">آراء طلابنا</span>
-            <h2 id="se-reviews-title">تجارب حقيقية… وأثر مستمر</h2>
-            <p>النجاح الحقيقي بنشوفه في أثر التعلم على حياة طلابنا.</p>
-          </div>
-          <div class="se-review-grid">
-            <article class="se-review-card"><div class="se-review-quote"><i class="bi bi-quote"></i></div><div class="se-review-stars">★★★★★</div><p>منصة رائعة ومحتوى مميز جداً، ساعدني على تطوير مهاراتي والحصول على فرصة عمل.</p><div class="se-review-person"><span class="se-review-avatar">ح</span><div><h3>حنان سامي</h3><small>طالبة جامعية</small></div></div></article>
-            <article class="se-review-card"><div class="se-review-quote"><i class="bi bi-quote"></i></div><div class="se-review-stars">★★★★★</div><p>منصة رائعة ومحتوى مميز جداً، ساعدني على تطوير مهاراتي والحصول على فرصة عمل.</p><div class="se-review-person"><span class="se-review-avatar">د</span><div><h3>دعاء عادل</h3><small>طالبة جامعية</small></div></div></article>
-            <article class="se-review-card"><div class="se-review-quote"><i class="bi bi-quote"></i></div><div class="se-review-stars">★★★★★</div><p>منصة رائعة ومحتوى مميز جداً، ساعدني على تطوير مهاراتي والحصول على فرصة عمل.</p><div class="se-review-person"><span class="se-review-avatar">د</span><div><h3>دعاء ناصر</h3><small>طالبة جامعية</small></div></div></article>
-            <article class="se-review-card"><div class="se-review-quote"><i class="bi bi-quote"></i></div><div class="se-review-stars">★★★★★</div><p>منصة رائعة ومحتوى مميز جداً، ساعدني على تطوير مهاراتي والحصول على فرصة عمل.</p><div class="se-review-person"><span class="se-review-avatar">ف</span><div><h3>فاطمة صبري</h3><small>طالبة جامعية</small></div></div></article>
-          </div>
-        </section>
+    <section class="se-trainers-band" aria-labelledby="se-trainers-title">
+      <div class="container se-section">
+        <div class="se-section-head">
+          <span class="se-kicker">الخبرة بتفرق</span>
+          <h2 id="se-trainers-title">اتعلّم مع مدربين يشاركوك الخبرة</h2>
+          <p>تعرّف على بعض المدربين ومجالاتهم التعليمية.</p>
+        </div>
+        <div class="se-trainer-grid">
+          <article class="se-trainer-card"><div class="se-trainer-card__photo"><img src="assets/images/instractor/2.png" alt="المدرب ضياء محمد"></div><div class="se-trainer-card__body"><h3>م. ضياء محمد</h3><p>برمجة وتنمية مهارات</p><a href="/pages/instructor.html">الملف التعريفي <i class="bi bi-arrow-left"></i></a></div></article>
+          <article class="se-trainer-card"><div class="se-trainer-card__photo"><img src="assets/images/instractor/2.jpg" alt="المدربة رانيا إبراهيم"></div><div class="se-trainer-card__body"><h3>أ. رانيا إبراهيم</h3><p>التسويق الإلكتروني</p><a href="/pages/instructor.html">الملف التعريفي <i class="bi bi-arrow-left"></i></a></div></article>
+          <article class="se-trainer-card"><div class="se-trainer-card__photo"><img src="assets/images/instractor/4.jpg" alt="المدربة منال سويف"></div><div class="se-trainer-card__body"><h3>أ. منال سويف</h3><p>تصميم الجرافيك</p><a href="/pages/instructor.html">الملف التعريفي <i class="bi bi-arrow-left"></i></a></div></article>
+          <article class="se-trainer-card"><div class="se-trainer-card__photo"><img src="assets/images/instractor/5.jpg" alt="المدرب إبراهيم ناجي"></div><div class="se-trainer-card__body"><h3>م. إبراهيم ناجي</h3><p>الذكاء الاصطناعي</p><a href="/pages/instructor.html">الملف التعريفي <i class="bi bi-arrow-left"></i></a></div></article>
+        </div>
+        <div class="se-centered-action"><a class="se-btn se-btn--navy" href="/pages/instructor.html">تعرّف على كل المدربين <i class="bi bi-arrow-left"></i></a></div>
+      </div>
+    </section>
 
-        <section class="se-home-section se-partners" aria-labelledby="se-partners-title">
-          <div class="se-section-heading">
-            <span class="se-eyebrow">شركاؤنا</span>
-            <h2 id="se-partners-title">الجهات والشركات المتعاونة</h2>
-            <p>نعتز بكل جهة بتساهم في دعم المعرفة وتوسيع فرص التعلم.</p>
-          </div>
-          <div class="se-partner-logos">
-            <div><img src="assets/images/company/microsoft.png" alt="Microsoft"></div>
-            <div><img src="assets/images/company/Oracle.png" alt="Oracle"></div>
-            <div><img src="assets/images/company/udemy.png" alt="Udemy"></div>
-            <div><img src="assets/images/company/ibm.png" alt="IBM"></div>
-          </div>
-        </section>
+    <section class="se-section container" aria-labelledby="se-reviews-title">
+      <div class="se-section-head">
+        <span class="se-kicker">من تجارب المتعلمين</span>
+        <h2 id="se-reviews-title">آراء طلابنا</h2>
+        <p>كل تجربة تعلّم ناجحة هي أثر بنعتز بيه.</p>
+      </div>
+      <div class="se-review-grid">
+        <article class="se-review-card"><div class="se-review-card__top"><i class="bi bi-quote"></i><span>★★★★★</span></div><p>منصة رائعة ومحتوى مميز جداً، ساعدني على تطوير مهاراتي والحصول على فرصة عمل.</p><div class="se-review-card__person"><span>ح</span><div><h3>حنان سامي</h3><small>طالبة جامعية</small></div></div></article>
+        <article class="se-review-card"><div class="se-review-card__top"><i class="bi bi-quote"></i><span>★★★★★</span></div><p>أفضل منصة تعليمية عربية، الشرح واضح والمدربون محترفون جداً.</p><div class="se-review-card__person"><span>د</span><div><h3>دعاء عادل</h3><small>مصممة جرافيك</small></div></div></article>
+        <article class="se-review-card"><div class="se-review-card__top"><i class="bi bi-quote"></i><span>★★★★★</span></div><p>استفدت كثيراً من كورسات البرمجة وحصلت على شهادة بمستوى مميز.</p><div class="se-review-card__person"><span>ف</span><div><h3>فاطمة صبري</h3><small>مهندسة برمجيات</small></div></div></article>
+      </div>
+    </section>
 
-        <section class="se-home-cta">
-          <div class="se-cta-logo"><img src="assets/images/logo2.png" alt="علماً وأثر"></div>
-          <div class="se-cta-copy"><span>خطوتك الجاية تبدأ هنا</span><h2>ابدأ رحلتك التعليمية الآن</h2><p>سجّل وانضم لرحلة تعلم تساعدك تطوّر مهاراتك وتبني مستقبلك.</p><a href="/pages/register.html">سجّل مجاناً <i class="bi bi-arrow-left"></i></a></div>
-          <div class="se-cta-art"><img src="assets/images/graduate.png" alt=""></div>
-        </section>
+    <section class="se-partners-section" aria-labelledby="se-partners-title">
+      <div class="container se-section">
+        <div class="se-section-head"><span class="se-kicker">معاً نوسّع فرص التعلّم</span><h2 id="se-partners-title">الجهات والشركات المتعاونة</h2><p>نعتز بكل جهة تساهم في دعم المعرفة وتوسيع فرص التعلم.</p></div>
+        <div class="se-partner-logos"><div><img src="assets/images/company/microsoft.png" alt="Microsoft"></div><div><img src="assets/images/company/Oracle.png" alt="Oracle"></div><div><img src="assets/images/company/udemy.png" alt="Udemy"></div><div><img src="assets/images/company/ibm.png" alt="IBM"></div></div>
+      </div>
+    </section>
 
-    </div>
-</section>
+    <section class="se-final-cta container">
+      <div class="se-final-cta__mark"><img src="assets/images/logo2.png" alt="علماً وأثر"></div>
+      <div class="se-final-cta__copy"><span>خطوتك الجاية تبدأ هنا</span><h2>جاهز تبدأ رحلة تعلّم جديدة؟</h2><p>انضم لعلماً وأثر، واختار المجال اللي يساعدك تصنع فرق.</p></div>
+      <a class="se-btn se-btn--primary" href="/pages/register.html">أنشئ حسابك الآن <i class="bi bi-arrow-left"></i></a>
+    </section>
+  </main>
 
-
-
-<div id="footer-include"></div>
-
-
-    <!-- استدعاء جافاسكريبت بوتستراب (Bundle تشمل Popper.js تلقائياً) -->
-    <script src="assets/js/bootstrap.bundle.min.js"></script>
-    <!-- ملفات الجافاسكريبت الخاصة بك -->
-    <script src="assets/js/include.js"></script>
-    <script src="assets/js/main.js"></script>
+  <div id="footer-include"></div>
+  <script src="assets/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/include.js"></script>
+  <script src="assets/js/main.js"></script>
 </body>
 </html>
