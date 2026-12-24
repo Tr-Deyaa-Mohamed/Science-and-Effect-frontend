@@ -398,3 +398,22 @@ font-size: 20px;
   border-top: 1px solid rgba(255,255,255,.14);
   font-size: 12px;
 }
+
+
+/* Logo visibility refinement */
+.se-navbar__brand img {
+  height: 82px;
+  max-width: 230px;
+}
+.se-navbar__container {
+  min-height: 94px;
+}
+.se-footer__brand img {
+  height: 100px;
+  max-width: 250px;
+}
+.se-footer__social a {
+  width: 40px;
+  height: 40px;
+  font-size: 18px;
+}
