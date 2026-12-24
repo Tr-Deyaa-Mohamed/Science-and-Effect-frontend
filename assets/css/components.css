@@ -1,0 +1,263 @@
+/* =========== BUTTON COMPONENTS =========== */
+/* Primary Button  */
+.one {
+    background-color: #012148;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 15px;
+    border-color: #012148;
+}
+.two {
+    background-color: #02ab92;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 15px;
+    margin-right: 5px;
+}
+
+/* Secondary Button */
+.btn-Secondary {
+    margin: 20px 0px;
+    font-weight: bold;
+    color: #fff;
+    background-color: #012148;
+}
+.form-control:focus{
+    color: var(--bs-body-color) #212529;
+    background-color: var(--bs-body-bg);
+    border-color: #b29136;
+    outline: 0;
+    box-shadow: 0 0 0 .25rem rgb(255 245 219) !important;
+}
+.form-select:focus{
+    color: var(--bs-body-color) #212529;
+    background-color: var(--bs-body-bg);
+    border-color: #b29136;
+    outline: 0;
+    box-shadow: 0 0 0 .25rem rgb(255 245 219) !important;
+}
+
+.btn {
+    color: #fff;
+    border-color: #fff;
+    padding: 10px 15px;
+    margin-left: 14px;
+    font-weight: bold;
+    transition: all 0.2s;
+}
+
+/* =========== Global Cards Shared card styles used across the website ===========*/
+/*  Course Card */
+.course-card {
+    margin: 0px 15px;
+    display: inline-block;
+    text-align: center;
+}
+.course-card img{
+    height: 150px;
+}
+/*  Instructor Card */
+.instructor-Card{
+    display: inline-block;
+    /* text-align: center; */
+    
+}
+.instructor-Card img{
+    width: auto;
+    margin: 48px 0px;
+    height: auto;
+}
+
+/* start navbar */
+.navbar{
+    background-color: #f3f3f5 !important;
+}
+.container-size{
+    border-radius: 5px;
+    background-color: #fefefe !important;
+    width: 90%;
+    margin-top: 5px;
+}
+.navbar-brand{
+    margin-right: 30px;
+}
+img{
+    height: 100px;
+}
+.collapse{
+    justify-content: left !important;
+}
+.navbar-nav .nav-link{
+    position: relative;
+    padding-bottom: 12px; 
+    color: #333;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+.navbar-nav .link-border-button::after {
+    content: "";
+    position: absolute;
+    top: 77px;
+    bottom: 0; 
+    right: 0; 
+    width: 0;  
+    height: 1px;
+    background-color: #b29136; 
+    transition: width 0.3s ease; 
+}
+.navbar-nav .link-border-button:hover::after,
+.navbar-nav .link-border-button.active::after {
+    width: 100%; 
+}
+.navbar-nav .link-border-button:hover,
+.navbar-nav .link-border-button.active {
+    color: #b29136 !important;
+}
+.navbar-nav .nav-item .dropdown-menu .dropdown-item:hover{
+    /* border-bottom: 3px solid #b29136; */
+    color: #ffffff;
+    background-color: #b4943b;
+
+}
+
+.item-icon{
+    margin: 4px 10px;
+    /* display: none;  */
+}
+.item-icon a{
+    text-decoration: none;
+    color: #012148;
+}
+
+.item-icon i{
+    font-size: 26px;
+    border: 1px solid #dddddd;
+    border-radius: 5px;
+    padding: 5px 10px;
+}
+.item-icon i:hover{
+    color:#bca24c;
+    border-color: #bca24c;
+}
+
+
+
+.item-button{
+    margin: 0px 30px 0px 30px;
+
+}
+.item-button button{
+    margin-left: 15px;
+    border-radius: 15px;
+    padding:10px 20px 10px 20px;
+    font-weight: bold;
+}
+.item-button .one:hover{
+    background-color:#01214800;
+    color: #012148;
+    border-color: #012148;
+}
+.item-button .one:active{
+    color: #012148;
+    background-color: #0a58ca00;
+    border-color: #bca24c;
+}
+.item-button .two:hover{
+    background-color:#02ab9200;
+    color: #012148;
+    border-color: #02ab92;
+}
+.item-button .two:active{
+    color: #012148;
+    background-color: #02ab9200;
+    border-color: #bca24c;
+}
+/* end navbar */
+/* start footer  */
+.footer{
+    width: 100%;
+    height: auto;
+    margin-bottom: 20px;
+}
+.footer .row{
+    background-color: #012148;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+
+}
+.footer .foot-part1,.foot-part2,.foot-part4{
+    text-align: center;
+    padding: 25px 0px;
+    border-left: 1px solid #ffffff1c;
+}
+.footer .foot-part1 p{
+font-size: 20px;
+    font-weight: 300;
+    color: #fff;
+    margin: 14px 0px;
+}
+.footer .foot-part1 .footer-Contact{
+    text-align: left;
+    margin-left: 20px;
+    color: #fff;
+    
+}
+.footer .foot-part1 .footer-Contact a{
+    font-size: 17px;
+}
+.footer .foot-part2 h5{
+    color: #fff;
+}
+.footer .foot-part2 ul{
+    color: aqua;
+    list-style-type: none;
+}
+.footer .foot-part2 ul li{
+    padding: 10px 0px;
+}
+.footer .foot-part2 ul li a{
+    text-decoration: none;
+    color: #fff;
+}
+.footer .foot-part4 .partition-title{
+    color: #fff;
+}
+.footer .foot-part4 .our-newsletter-email{
+    margin: 60px 0px;
+}
+.footer .foot-part4 .our-newsletter-email form{
+    width: 100%;
+}
+.footer .foot-part4 .our-newsletter-email form input{
+    width: 80%;
+    padding: 15px;
+    margin-right: 80px;
+}
+
+.footer .foot-part4 .our-newsletter-contact-icon i{
+    font-size: 30px;
+    color: #fff;
+    margin: 0px 10px;
+}
+.footer .foot-part4 .our-newsletter-contact-icon button{
+    background-color: #02ab92;
+    margin-top: -10px;
+    font-size: 20px;
+}
+.footer .foot-part4 .our-newsletter-contact-icon button:hover{
+    background-color: #b39135;
+}
+.footer .foot-part4 .our-newsletter-contact-icon button .bi-send{
+    font-size: 20px;
+    margin: 0px 5px;
+}
+.footer .Copyright{
+    color: #fff;
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+    border-top: 1px solid #ffffff1c;
+}
+/* end footer  */ 
+
+

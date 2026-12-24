@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Science-and-Effect-login  </title>
+    
+    <!-- استدعاء بوتستراب أولاً ثم ملفاتك -->
+    <link rel="stylesheet" href="../assets/css/bootstrap.rtl.min.css">
+    <link rel="stylesheet" href="../assets/css/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="../assets/css/animate.min.css">
+
+    <!-- استدعاء ملفاتك -->
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="../assets/css/pages.css">
+</head>
+<body>
+    
+<div class="login">
+    <div class="container">
+        <div class="row">
+            <section class="right  col-md-6">
+                <!-- Example split danger button -->
+                <div class="btn-group">
+                    <button type="button" class="btn btn-danger"><i class="bi bi-globe-americas"></i> اللغة </button>
+                    <button type="button" class="btn btn-danger dropdown-toggle dropdown-toggle-split" data-bs-toggle="dropdown" aria-expanded="false">
+                        <span class="visually-hidden">Toggle Dropdown</span>
+                    </button>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#">العربية</a></li>
+                        <li><a class="dropdown-item" href="#">الانجليزية</a></li>
+                    </ul>
+                </div>
+                <div class="style-detelis">
+                    <div class="title-form">
+                        <h3> مرحباً بك مجدداً </h3>
+                        <h5>سجل الدخول لمتابعة رحلتك التعليمية</h5>
+                    </div>
+                    <ul class="nav nav-pills mb-3  tab-option-login" id="pills-tab" role="tablist">
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link active" id="pills-home-tab" data-bs-toggle="pill" data-bs-target="#pills-home" type="button" role="tab" aria-controls="pills-home" aria-selected="true"> <i class="bi bi-person"></i> طالب </button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="pills-profile-tab" data-bs-toggle="pill" data-bs-target="#pills-profile" type="button" role="tab" aria-controls="pills-profile" aria-selected="false"><i class="bi bi-mortarboard"></i> مدرب   </button>
+                        </li>
+                    </ul>
+                    <div class="tab-content" id="pills-tabContent">
+                        <div class="tab-pane fade show active" id="pills-home" role="tabpanel" aria-labelledby="pills-home-tab" tabindex="0">
+                            <form>
+                                <div class="mb-3">
+                                    <label for="exampleInputEmail1" class="form-label">البريد الالكترونى</label>
+                                    <input type="email" class="form-control" placeholder="ادخل البريد الالكترونى" id="exampleInputEmail1" aria-describedby="emailHelp">
+                                </div>
+                                <div class="mb-3">
+                                    <label for="exampleInputPassword1" class="form-label"> كلمة المرور</label>
+                                    <input type="password" class="form-control" placeholder="ادخل كلمة المرور "  id="exampleInputPassword1">
+                                    <div id="emailHelp" class="form-text"><a href="forgot-password.html"> هل نسيت كلمة السر ؟</a></div>
+                                </div>
+                                <a href="../index.html" class="btn btn-primary"> <i class="bi bi-box-arrow-in-right"></i>  تسجيل الدخول</a>
+                            </form>
+                        </div>
+                        <div class="tab-pane fade" id="pills-profile" role="tabpanel" aria-labelledby="pills-profile-tab" tabindex="0">
+                            <form>
+                                <div class="mb-3">
+                                    <label for="exampleInputEmail1" class="form-label">البريد الالكترونى</label>
+                                    <input type="email" class="form-control" placeholder="ادخل البريد الالكترونى" id="exampleInputEmail1" aria-describedby="emailHelp">
+                                </div>
+                                <div class="mb-3">
+                                    <label for="exampleInputPassword1" class="form-label"> كلمة المرور</label>
+                                    <input type="password" class="form-control" placeholder="ادخل كلمة المرور "  id="exampleInputPassword1">
+                                    <div id="emailHelp" class="form-text"><a href="forgot-password.html"> هل نسيت كلمة السر ؟</a></div>
+                                </div>
+                                <a href="../index.html" class="btn btn-primary"> <i class="bi bi-box-arrow-in-right"></i>  تسجيل الدخول</a>
+                            </form>
+                        </div>
+                    </div> 
+                    <section class="tools-help-login">
+                        <p><span>ــــــــــ</span> او تابع باستخدام <span>ــــــــــ</span></p>
+                        <!-- <a class="icon"><i class="bi bi-apple"></i></a> -->
+                        <a  href="https://www.facebook.com/scienceandeffect" class="icon"><i class="bi bi-facebook"></i></a>
+                        <a  href="https://accounts.google.com/signin/v2/usernamerecovery?hl=ar&flowName=GlifWebSignIn&flowEntry=ServiceLogin" class="icon"><i class="bi bi-google"></i></a>
+                    </section>
+                    <section class="tools-help-login">
+                        <p> ليس لديك حساب ؟ </p>
+                        <a href="register.html" class="btn btn-primary"><i class="bi bi-person-plus-fill"></i> انشاء حساب جديد </a>
+                    </section>
+                </div>
+            </section>
+            <section class="left  col-md-6">
+                <div class="opicety">
+                    <div class="overflow-color">
+                        <section class="contact">
+                            <img src="../assets/images/logo2.png">
+                            <h3> رحلتك نحو التعلم</h3>
+                            <h3 class="title">  تبدا من هنا    </h3>
+                            <p>منصة تعليمية متكاملة  تساعدك  على تطوير مهاراتك  واكتساب معرفة جديدة فى اى وقت ومن اى مكان</p>
+                        </section>
+                        <div class="poster">
+                            <section class="po-a">
+                                <div class="text">
+                                    <h5>كورسات احترافية</h5>
+                                    <p>  محتوى تعليمى عالى الجودة  <br> من خبراء المجال </p>
+                                </div>
+                                <div class="img-icon">
+                                    <i class="bi bi-mortarboard"></i>
+                                </div>
+                            </section>
+                            <section class="po-a">
+                                <div class="text">
+                                    <h5> تعلم مرن</h5>
+                                    <p>تعلم فى اى  وقت ومن اى  <br> مكان وبالسرعة التى تناسبك</p>
+                                </div>
+                                <div class="img-icon">
+                                    <i class="bi bi-person-workspace"></i>
+                                </div>
+                            </section>
+                            <section class="po-a">
+                                <div class="text">
+                                    <h5> شهادات معتمدة </h5>
+                                    <p> احصل على شهادات معتمدة <br>  تعزز مسارك المهني </p>
+                                </div>
+                                <div class="img-icon">
+                                    <i class="bi bi-award"></i>
+                                </div>
+                            </section>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+</div>
+<div class="footer-login">
+    <div class="container">
+        <div class="footer-login-butoon row g-4 text-center">
+            <div class="icon-login-footer col-lg-3">
+                <div class="login-footer-right">
+                    <h6>98%+</h6>
+                    <h6>رضا الطلاب</h6>
+                </div>
+                <div class="login-footer-left"><i class="bi bi-emoji-smile"></i></div>
+            </div>
+            <div class="icon-login-footer col-lg-3">
+                <div class="login-footer-right">
+                    <h6>15%+</h6>
+                    <h6> سنوات خبرة</h6>
+                </div>
+                <div class="login-footer-left"> <i class="bi bi-trophy-fill"></i> </div>
+            </div>
+            <div class="icon-login-footer col-lg-3">
+                <div class="login-footer-right">
+                    <h6>250%+</h6>
+                    <h6> كورس تعليمى </h6>
+                </div>
+                <div class="login-footer-left"><i class="bi bi-journals"></i></div>
+            </div>
+            <div class="icon-login-footer col-lg-3">
+                <div class="login-footer-right">
+                    <h6>25,000+</h6>
+                    <h6> طالب نشط </h6>
+                </div>
+                <div class="login-footer-left"><i class="bi bi-people-fill"></i></div>
+            </div>
+        </div>
+        <div class="footer-login-propriety row g-12 text-center">
+            <div class="propriety-login-text col-12">
+                <h6>جمبع الحقوق محفوظة @ علما واثر أكاديمية تعليمية</h6>
+                <span>سياسة الخصوصية  | </span>
+                <span> شروط الخدمة  |</span>
+                <span> الدعم الفنى  </span>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+    <!-- استدعاء جافاسكريبت بوتستراب (Bundle تشمل Popper.js تلقائياً) -->
+    <script src="../assets/js/bootstrap.bundle.min.js"></script>
+    <!-- ملفات الجافاسكريبت الخاصة بك -->
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>

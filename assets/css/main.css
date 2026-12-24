@@ -1,0 +1,296 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    background-color: #f3f3f5;
+}
+
+
+/* start header */
+.slide{
+    height: 500px;
+}
+.d-block{
+    height: 500px;
+}
+.text-carousel{
+    position: relative;
+    display: inline-block;
+    top: -382px;
+    left: 10%;
+    z-index: 5
+}
+.text-carousel h3{
+    color: #fff;
+    font-size: 50px;
+    margin: 20px 0px;
+    padding: 20px 0px;
+    text-align: center;
+}
+.text-carousel h3 span{
+    color: #02ab92;
+    font-size: 60px; 
+}
+.text-carousel .btn{
+    color: #fff;
+    border-color: #fff;
+    padding: 15px 30px;
+    margin-left: 14px;
+    font-weight: bold;
+}
+.text-carousel .btn:hover{
+    background-color: #02ab92;
+}
+.text-carousel .btn i{
+    font-size: 20px;
+    margin: 0px 10px;
+}
+/* end header */
+/* start contant-page-home */
+    /* start parta  */
+.contant-page-home .parta .parta-right{
+    width: 54%;
+    display: inline-block;
+    text-align: center;
+    padding: 20px;
+}
+.contant-page-home .parta .parta-right .text-parta h3{
+    font-family: system-ui;
+    margin:0px 0px 15px 0px;
+}
+.contant-page-home .parta .parta-right .text-parta p{
+    font-weight: 600;
+    margin: 0px 10px;
+}
+.contant-page-home .parta .parta-right .icon-parta{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4%;
+    padding: 15px 0px;
+}
+.contant-page-home .parta .parta-right .icon-parta .icon-option{
+    width: 20%;
+    background-color: #ebebeb;
+    border-radius: 15px;
+    margin: 0px 5px;
+    padding: 5px 0px;
+}
+.contant-page-home .parta .parta-right .icon-parta .icon-option i{
+    font-size: 35px;
+    color: #02ab92;
+
+}
+.contant-page-home .parta .parta-right .icon-parta .icon-option h4{
+    font-size: 15px;
+    padding: 7px 0px;
+}
+
+.contant-page-home .parta .parta-left{
+    width: 45%;
+    display: inline-block;
+    text-align: center;
+    padding: 15px;
+    height: 295px;
+}
+.contant-page-home .parta .parta-left img{
+    height: auto;
+    width: 100%;
+}
+    /* end parta  */
+    /* start partb  */
+.contant-page-home .partb{
+    width: 100%;
+    margin: 40px 0px 0px 0px;
+}
+.contant-page-home .partb .partb-right{
+    width: 54%;
+    display: inline-block;
+    text-align: center;
+    padding: 20px;
+    background-color: #012148;
+    border-radius: 10px;
+}
+.contant-page-home .partb .partb-right .text-partb h3{
+    font-family: system-ui;
+    margin:0px 0px 15px 0px;
+}
+.contant-page-home .partb .partb-right .text-partb p{
+    font-weight: 600;
+    margin: 0px 10px;
+}
+.contant-page-home .partb .partb-right .icon-partb{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4%;
+}
+.contant-page-home .partb .partb-right .icon-partb .icon-option{
+    background-color: #ebebeb;
+    border-radius: 15px;
+    margin: 15px 0px;
+    padding: 0px 18px;
+}
+.contant-page-home .partb .partb-right .icon-partb .icon-option i{
+    font-size: 50px;
+    color: #02ab92;
+
+}
+.contant-page-home .partb .partb-right .icon-partb .icon-option h4{
+    font-size: 20px;
+    padding: 7px 0px;
+}
+.contant-page-home .partb .partb-left{
+    width: 45%;
+    display: inline-block;
+    text-align: center;
+    padding: 15px;
+    height: 295px;
+}
+.contant-page-home .partb .partb-left section h3{
+    text-align: center;
+}
+.contant-page-home .partb .partb-left .features{
+    background-color: #fefefe;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4%;
+}
+.contant-page-home .partb .partb-left .features .part-features-1,.part-features-2,.part-features-3,.part-features-4{
+    width: 48%;
+    padding: 10px 30px;
+}
+.contant-page-home .partb .partb-left .features i{
+    font-size: 40px;
+    color: #02ab92;
+    float: left;
+    margin: 0px 10px;
+}
+.contant-page-home .partb .partb-left .features .title{
+font-weight: bold;
+}
+    /* end partb  */
+
+    /* start partc  */
+.contant-page-home .partc{
+    padding: 0px 0px;
+}
+.contant-page-home .partc .title-courses{
+    text-align: center;
+    padding: 20px;
+}
+.contant-page-home .partc .body-courses{
+    text-align: center;
+}
+.contant-page-home .partc .body-courses .course-card img{
+    height: 150px;
+}
+.contant-page-home .partc .body-courses .btn-Secondary:hover{
+    background-color:#02ab92;
+}
+    /* end partc  */
+
+    /* start partd  */
+.contant-page-home .partd{
+    padding: 30px 0px;
+    text-align: center;
+}
+.contant-page-home .partd .title-Coaches{
+    text-align: center;
+    padding: 20px;
+}
+.contant-page-home .partd .body-Coaches{
+    text-align: center;
+}
+.contant-page-home .partd .body-Coaches .card .card-body h5{
+    font-size: 16px;
+}
+.contant-page-home .partd .body-Coaches .card .card-body .card-text{
+    margin: 10px 0px;
+}
+
+.contant-page-home .partd .btn-Secondary:hover{
+    background-color:#02ab92;
+}
+    /* end partd  */
+    /* start parte  */
+.contant-page-home .parte{
+    padding: 30px 0px;
+}
+.contant-page-home .parte .title-Coaches{
+    text-align: center;
+    padding: 20px;
+}
+.contant-page-home .parte .body-Coaches{
+    text-align: center;
+}
+.contant-page-home .parte .body-Coaches .card{
+    display: inline-block;
+    text-align: center;
+    width: 315px;
+}
+.contant-page-home .parte .body-Coaches .card img{
+    width: auto;
+    margin: 35px 0px;
+    height: auto;
+}
+.contant-page-home .parte .body-Coaches .card .card-body h5{
+    font-size: 16px;
+}
+.contant-page-home .parte .body-Coaches .card .card-body .card-text{
+    margin: 10px 0px;
+    font-size: 14px;
+}
+.contant-page-home .parte .body-Coaches .btn{
+    margin: 20px 0px;
+    font-weight: bold;
+    color: #fff;
+    background-color:#012148;
+}
+.contant-page-home .parte .body-Coaches .btn:hover{
+    background-color:#02ab92;
+}
+    /* end parte  */
+    /* start partf  */
+.contant-page-home .partf{
+    padding: 30px 0px;
+}
+.contant-page-home .partf .title-company{
+    text-align: center;
+    padding: 20px;
+}
+.contant-page-home .partf .body-company{
+    text-align: center;
+}
+.contant-page-home .partf .body-company .img-company img{
+    height: 100px;
+    width: auto;
+    margin: 0px 20px;
+}
+
+    /* end partf  */
+.contant-page-home .poster{
+    background-color: #012148;
+    text-align: center;
+    padding: 15px 15px;
+    border-radius: 15px;
+}
+.contant-page-home .poster img{
+    height: 120px;
+}
+.contant-page-home .poster .content-poster{
+    color: #fff;
+}
+.contant-page-home .poster .content-poster button{
+    background-color: #02ab92;
+    border-color:#02ab92;
+    font-size: 18px;
+}
+.contant-page-home .poster .content-poster button:hover{
+    border-color:#012c5b;
+    background-color: #00305b00;
+}
+
+
+
+
+/* end contant-page-home */

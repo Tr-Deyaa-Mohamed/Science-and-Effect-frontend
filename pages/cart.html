@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Science-and-Effect-contact-us  </title>
+    
+    <!-- استدعاء بوتستراب أولاً ثم ملفاتك -->
+    <link rel="stylesheet" href="/assets/css/bootstrap.rtl.min.css">
+    <link rel="stylesheet" href="/assets/css/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="../assets/css/animate.min.css">
+    <!-- استدعاء ملفاتك -->
+    <link rel="stylesheet" href="/assets/css/components.css">
+    <link rel="stylesheet" href="/assets/css/responsive.css">
+    <link rel="stylesheet" href="/assets/css/main.css">
+    <link rel="stylesheet" href="../assets/css/pages.css">
+    
+</head>
+<body>
+
+<div id="navbar-include"></div>
+
+<div class="cart">
+    <div class=" container-fluid  container-size " dir="rtl" font-family="Cairo">
+        <!-- عنوان الصفحة والمسار -->
+        <div class="title-cart shadow-sm d-flex  align-items-center mb-4">
+            <div class="icon-cart bg-light p-3 rounded-circle text-success fs-3">
+                <i class="bi bi-cart"></i>
+            </div>
+            <div>
+                <h2 class="fw-bold  mb-1" >  سلة المشتريات </h2>
+            </div>
+
+        </div>
+
+        <div class="row g-4">
+            <!-- الجانب الأيمن: ملخص الطلب والكوبون (المساحة: 4 من 12) -->
+            <div class="col-lg-4">
+                <div class="card border-0 shadow-sm p-4 rounded-3 bg-white">
+                    <h5 class="fw-bold text-center mb-4 text-dark">ملخص الطلب</h5>
+                    
+                    <!-- حقل الكوبون -->
+                    <div class="input-group mb-4">
+                        <button class="btn btn-success px-3 fw-bold" type="button">تطبيق</button>
+                        <input type="text" class="form-control text-end fs-6" placeholder="لديك كوبون خصم؟">
+                    </div>
+
+                    <!-- تفاصيل الفاتورة -->
+                    <div class="d-flex justify-content-between mb-3 text-muted">
+                        <span>إجمالي الكورسات (3)</span>
+                        <span id="subtotalPrice" class="fw-bold text-dark">4780 ج.م</span>
+                    </div>
+                    <div class="d-flex justify-content-between mb-3 text-danger">
+                        <span>خصم</span>
+                        <span id="discountPrice" class="fw-bold">-570 ج.م</span>
+                    </div>
+                    <div class="d-flex justify-content-between mb-4 text-muted pb-3 border-bottom">
+                        <span>ضريبة القيمة المضافة (14%)</span>
+                        <span id="vatPrice" class="fw-bold text-dark">420 ج.م</span>
+                    </div>
+
+                    <!-- الإجمالي الكلي -->
+                    <div class="d-flex justify-content-between align-items-center mb-4">
+                        <span class="fw-bold text-dark fs-5">الإجمالي الكلي</span>
+                        <span id="finalTotalPrice" class="fw-bold text-success fs-4">3,420 ج.م</span>
+                    </div>
+
+                    <!-- أزرار الإجراءات والامان -->
+                    <button class="btn btn-teal py-3 fw-bold text-white mb-3 rounded-2 shadow-sm ">
+                        <i class="bi bi-lock me-2"></i> إتمام الشراء
+                    </button>
+                    
+                    <p class="text-center text-success small mb-4">
+                        <i class="bi bi-check-circle me-1"></i> عملية دفع آمنة 100%
+                    </p>
+
+                    <!-- مميزات إضافية مع شارات الصح -->
+                    <div class="bg-light p-3 rounded-3">
+                        <h6 class="fw-bold text-muted small mb-3">اشترك الآن واحصل على:</h6>
+                        <ul class="list-unstyled mb-0 small text-secondary">
+                            <li class="mb-2"><i class="bi bi-check text-success me-2"></i> شهادة معتمدة</li>
+                            <li class="mb-2"><i class="bi bi-check text-success me-2"></i> دعم فني مدى الحياة</li>
+                            <li><i class="bi bi-check text-success me-2"></i> إمكانية الوصول مدى الحياة</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+
+
+
+            <!-- الجانب الأيسر: قائمة الكورسات (المساحة: 8 من 12) -->
+            <div class="col-lg-8">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                    <h5 class="fw-bold mb-0">الكورسات في سلتك (3)</h5>
+                    <button class="btn btn-link text-danger text-decoration-none p-0 fs-6">
+                        <i class="bi bi-trash"></i> إفراغ السلة
+                    </button>
+                </div>
+
+                <!-- الكورس الأول بعد إضافة الخصائص البرمجية -->
+                <div class="card border-0 shadow-sm p-3 mb-3 rounded-3 course-cart-item" data-base-price="1490">
+                    <div class="row align-items-center g-3">
+                        <div class="col-md-3 text-center">
+                            <img src="/assets/images/card/1.jpg" class="img-fluid rounded" alt="HTML CSS">
+                        </div>
+
+                        <div class="col-md-4 ">
+                            <h6 class="fw-bold text-dark mb-2">تطوير المواقع باستخدام HTML & CSS</h6>
+                            <p class="text-muted small mb-0">
+                                <span class="me-3"><i class="bi bi-reception-4 me-1"></i> المستوى: مبتدئ</span>
+                                <span><i class="bi bi-clock me-1"></i> 30 محاضرة • 10 ساعات</span>
+                            </p>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="input-group input-group-sm justify-content-center justify-content-md-start">
+                                <button class="btn plus-btn btn-outline-secondary px-3 plus-btn" type="button">+</button>
+                                <input type="text" class="form-control text-center bg-white quantity-input" value="1" readonly style="max-width: 50px;">
+                                <button class="btn minus-btn btn-outline-secondary px-3 minus-btn" type="button">-</button>
+                            </div>
+                        </div>
+                        <!-- سعر الكورس المرتبط بالعداد -->
+                        <div class="col-md-1 text-center text-md-start fw-bold text-dark fs-5 item-total-price">1490</div>
+                        <!-- زر الحذف المطور -->
+                        <div class="col-auto text-muted cursor-pointer fs-5 remove-item-btn">×</div>
+                    </div>
+                </div>
+
+                <!-- الكورس الثاني بعد إضافة الخصائص البرمجية -->
+                <div class="card border-0 shadow-sm p-3 mb-3 rounded-3 course-cart-item" data-base-price="1290">
+                    <div class="row align-items-center g-3">
+                        <div class="col-md-3 text-center">
+                            <img src="/assets/images/card/1.jpg" class="img-fluid rounded" alt="JS">
+                        </div>
+
+                        <div class="col-md-4 ">
+                            <h6 class="fw-bold text-dark mb-2">  اساسيات تصميم الجرافيك </h6>
+                            <p class="text-muted small mb-0">
+                                <span class="me-3"><i class="bi bi-reception-4 me-1"></i> المستوى: متوسط</span>
+                                <span><i class="bi bi-clock me-1"></i> 25 محاضرة • 8 ساعات</span>
+                            </p>
+                        </div>
+
+                        <div class="col-md-3">
+                            <div class="input-group input-group-sm justify-content-center justify-content-md-start">
+                                <button class="btn btn-outline-secondary px-3 plus-btn" type="button">+</button>
+                                <input type="text" class="form-control text-center bg-white quantity-input" value="1" readonly style="max-width: 50px;">
+                                <button class="btn btn-outline-secondary px-3 minus-btn" type="button">-</button>
+                            </div>
+                        </div>
+                        <div class="col-md-1 text-center text-md-start fw-bold text-dark fs-5 item-total-price">1290</div>
+                        <div class="col-auto text-muted cursor-pointer fs-5 remove-item-btn">×</div>
+                    </div>
+                </div>
+                <!-- الكورس الثالث بعد إضافة الخصائص البرمجية -->
+                <div class="card border-0 shadow-sm p-3 mb-3 rounded-3 course-cart-item" data-base-price="2000">
+                    <div class="row align-items-center g-3">
+                        <div class="col-md-3 text-center">
+                            <img src="/assets/images/card/1.jpg" class="img-fluid rounded" alt="JS">
+                        </div>
+
+                        <div class="col-md-4 ">
+                            <h6 class="fw-bold text-dark mb-2">  اساسيات AI  </h6>
+                            <p class="text-muted small mb-0">
+                                <span class="me-3"><i class="bi bi-reception-4 me-1"></i> المستوى: متوسط</span>
+                                <span><i class="bi bi-clock me-1"></i> 25 محاضرة • 8 ساعات</span>
+                            </p>
+                        </div>
+
+                        <div class="col-md-3">
+                            <div class="input-group input-group-sm justify-content-center justify-content-md-start">
+                                <button class="btn btn-outline-secondary px-3 plus-btn" type="button">+</button>
+                                <input type="text" class="form-control text-center bg-white quantity-input" value="1" readonly style="max-width: 50px;">
+                                <button class="btn btn-outline-secondary px-3 minus-btn" type="button">-</button>
+                            </div>
+                        </div>
+                        <div class="col-md-1 text-center text-md-start fw-bold text-dark fs-5 item-total-price">2000</div>
+                        <div class="col-auto text-muted cursor-pointer fs-5 remove-item-btn">×</div>
+                    </div>
+                </div>
+
+                <!-- شريط الضمانات السفلي الممتد -->
+                <div class="row text-center mt-4 g-2 bg-white py-3 rounded-3 shadow-sm border border-light mx-0">
+                    <div class="col-md-3 col-6 border-end-md">
+                        <div class="text-success fs-4 mb-1"><i class="bi bi-shield-check"></i></div>
+                        <h6 class="fw-bold small mb-1">دفع آمن 100%</h6>
+                        <p class="text-muted x-small mb-0">نستخدم أحدث تقنيات الأمان</p>
+                    </div>
+                    <div class="col-md-3 col-6 border-end-md">
+                        <div class="text-success fs-4 mb-1"><i class="bi bi-arrow-counterclockwise"></i></div>
+                        <h6 class="fw-bold small mb-1">استرجاع سهل</h6>
+                        <p class="text-muted x-small mb-0">ضمان استرجاع خلال 14 يوم</p>
+                    </div>
+                    <div class="col-md-3 col-6 border-end-md">
+                        <div class="text-success fs-4 mb-1"><i class="bi bi-headset"></i></div>
+                        <h6 class="fw-bold small mb-1">دعم فني</h6>
+                        <p class="text-muted x-small mb-0">نحن هنا لمساعدتك دائماً</p>
+                    </div>
+                    <div class="col-md-3 col-6">
+                        <div class="text-success fs-4 mb-1"><i class="bi bi-award"></i></div>
+                        <h6 class="fw-bold small mb-1">شهادة معتمدة</h6>
+                        <p class="text-muted x-small mb-0">احصل على شهادة إتمام</p>
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+    </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div id="footer-include"></div>
+
+    <!-- استدعاء جافاسكريبت بوتستراب (Bundle تشمل Popper.js تلقائياً) -->
+    <script src="/assets/js/bootstrap.bundle.min.js"></script>
+    <!-- ملفات الجافاسكريبت الخاصة بك -->
+    <script src="/assets/js/include.js"></script>
+    <script src="/assets/js/main.js"></script>
+</body>
+</html>

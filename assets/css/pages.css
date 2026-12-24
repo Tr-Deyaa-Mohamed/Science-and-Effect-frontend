@@ -1,0 +1,2804 @@
+/*========start page login style css========*/
+.login .right,.left{
+    width: 48%;
+    margin: 0px 0px;
+    display: inline-block;
+}
+.login .right {
+    /* background-color: #fafafc; */
+    padding: 20px;
+    margin: 27px 10px;
+}
+.login .right .btn-group{
+    margin-top: 10px;
+}
+.login .right .btn-danger{
+    background-color: #10a89b00;
+    border-color: #00808000;
+    color: black;
+}
+.login .right .style-detelis{
+    margin: 20px 0px;
+    padding: 35px;
+    background-color: #fefefe;
+    border-radius: 18px;
+    text-align: center;
+    border:1px solid #dbdbdd
+
+}
+.login .right .style-detelis:hover{
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+.login .right .style-detelis .title-form{
+    text-align: center;
+}
+.login .right .style-detelis .title-form h3,h5{
+    padding: 5px 0px;
+}
+.login .right .style-detelis .tab-option-login{
+    margin: 25px 0px 0px 0px;
+}
+.login .right .style-detelis .tab-option-login li button{
+    padding: 10px 18px;
+    background-color: #fbfbfb;
+    border: 1px solid #ebebeb;
+    margin: 0px 4px;
+    color: #022d5b;
+}
+.login .right .style-detelis .tab-option-login li button:focus{
+    color: #ffffff;
+    background-color: #b29136;
+}
+.login .right .style-detelis form label{
+    float: right;
+}
+.login .right .style-detelis form input{
+    text-align: right;
+}
+.login .right .style-detelis form input:focus{
+    color: var(--bs-body-color)#212529;
+    background-color: var(--bs-body-bg);
+    border-color: #b29136;
+    outline: 0;
+    box-shadow: 0 0 0 .25rem rgb(255 245 219);
+}
+.login .right .style-detelis form .form-text a{
+    color: #019587;
+}
+.login .right .style-detelis form .form-text a:hover{
+    color: #097268;
+}
+.login .right .style-detelis form .form-text{
+    text-align: right;
+    display: block;
+}
+.login .right .style-detelis form .btn-primary{
+    width: 100%;
+    background-color: #12a79a00;
+    font-weight: bold;
+    color: black;
+    border: 1px solid #02315b;
+} 
+.login .right .style-detelis form .btn-primary:focus{
+    background-color: #19c1b2;
+    color: #fff;
+    border:0px;
+}
+.login .right .style-detelis .tools-help-login p{
+    margin: 20px 0px;
+}
+.login .right .style-detelis .tools-help-login .icon{
+    border: 1px solid #e4e7ed;
+    border-radius: 5px;
+    padding: 10px 20px;
+    font-size: 25px;
+}
+.login .right .style-detelis .tools-help-login .icon:hover{
+    border-color: #b3933a;
+}
+.login .right .style-detelis .tools-help-login a .bi-facebook{
+    color:#235af9;
+}
+.login .right .style-detelis .tools-help-login a .bi-google{
+    color:#ee463e;
+}
+.login .right .style-detelis .tools-help-login .btn-primary {
+    width: 100%;
+    background-color: #12a79a00;
+    color: #02315b;
+    border-color: #02315b;
+    font-weight: bold;
+}
+.login .right .style-detelis .tools-help-login .btn-primary:focus{
+    background-color: #105291;
+    color: #fff;
+}
+
+.login .left{
+    min-height: 765px;
+    text-align: center;
+    margin: 27px 10px;
+    background-image: linear-gradient(to bottom, rgb(9 147 139 / 47%), rgb(4 30 55)), url(../images/img-login2.jpg);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    border-top-right-radius:24%;
+    border-bottom-left-radius: 24%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.login .left .opicety .contact{
+    margin: 20px 60px;
+}
+.login .left .opicety .contact img{
+    height: 150px;
+    margin: 14px 0px;
+}
+.login .left .opicety .contact h3{
+    color: azure;
+    margin: 20px 0px 10px 0px;
+}
+.login .left .opicety .contact .title{
+    color: #b3933a;
+    font-size: 43px;
+    font-weight: bold;
+}
+
+.login .left .opicety .contact p{
+    color: azure;
+    padding: 15px 18px;
+}
+.login .left .opicety .poster .po-a{
+    padding-bottom: 10px;
+}
+.login .left .opicety .poster .po-a .text,.img-icon{
+    display: inline-block;
+}
+.login .left .opicety .poster .po-a .text{
+    text-align: left;
+    /* background-color: #235af9; */
+    padding: 0px 8px;
+    color: white;
+}
+.login .left .opicety .poster .po-a .text h5{
+    padding: 0px;
+}
+.login .left .opicety .poster .po-a .text p{
+    font-size: 15px;
+}
+.login .left .opicety .poster .po-a .img-icon i{
+    background-color: #b3933a;
+    padding: 7px 25px;
+    font-size: 50px;
+    color: white;
+    border-radius: 15px;
+}
+/*========End page login style css========*/
+
+.footer-login .icon-login-footer{
+    background-color: #fefefe;
+    /* border-radius: 10px; */
+    margin: 20px 0px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+.footer-login .icon-login-footer .login-footer-right,.login-footer-left{
+    display: inline-block;
+    padding: 20px;
+}
+.footer-login .icon-login-footer .login-footer-right h6{
+    font-size: 15px;
+    font-weight: 800;
+    color:#000;
+}
+.footer-login .icon-login-footer .login-footer-left i{
+    font-size: 40px;
+    color:#019587;
+    text-align: left;
+} 
+.footer-login-propriety .propriety-login-text h6{
+    font-weight: bold;
+    font-size: 18px;
+}
+.footer-login-propriety .propriety-login-text{
+    text-align: center;
+    padding-bottom: 20px;
+}
+.footer-login-propriety .propriety-login-text span{
+    margin: 0px 5px;
+}
+.footer-login-propriety .propriety-login-text h6,span{
+    color:#53627d;
+}
+/*========End page login style css========*/
+/*========start page register style css========*/
+.register .right,.left{
+    width: 48%;
+    margin: 0px 0px;
+    display: inline-block;
+}
+.register .right {
+    /* background-color: #fafafc; */
+    margin: 27px 10px;
+}
+.register .right .btn-group{
+    margin-top: 10px;
+}
+.register .right .backpage{
+    margin-left: 40px;
+}
+.register .right .btn-group a{
+    text-decoration: none;
+    color: #022d5b;
+    font-weight: bold;
+    font-size: 17px;
+}
+.register .right .btn-group .bi-arrow-right{
+    color: #022d5b;
+    font-size: 20px;
+    margin-left: 15px;
+}
+.register .right .btn-danger{
+    background-color: #10a89b00;
+    border-color: #00808000;
+    color: black;
+}
+.register .right .style-detelis{
+    margin: 20px 0px;
+    padding: 35px;
+    background-color: #fefefe;
+    border-radius: 18px;
+    text-align: center;
+    border:1px solid #dbdbdd
+
+}
+.register .right .style-detelis:hover{
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+.register .right .style-detelis .title-form{
+    text-align: center;
+}
+.register .right .style-detelis .title-form h3,h5{
+    padding: 5px 0px;
+}
+.register .right .style-detelis .tab-option-login{
+    margin: 25px 0px 0px 0px;
+}
+.register .right .style-detelis .tab-option-login li button{
+    padding: 10px 18px;
+    background-color: #fbfbfb;
+    border: 1px solid #ebebeb;
+    margin: 0px 4px;
+    color: #022d5b;
+}
+.register .right .style-detelis .tab-option-login li button:focus{
+    color: #ffffff;
+    background-color: #b29136;
+}
+.register .right .style-detelis form label{
+    float: right;
+}
+.register .right .style-detelis form input{
+    text-align: right;
+}
+.register .right .style-detelis form input:focus{
+    color: var(--bs-body-color)#212529;
+    background-color: var(--bs-body-bg);
+    border-color: #b29136;
+    outline: 0;
+    box-shadow: 0 0 0 .25rem rgb(255 245 219);
+}
+.register .right .style-detelis form .form-text a{
+    color: #019587;
+}
+.register .right .style-detelis form .form-text a:hover{
+    color: #097268;
+}
+.register .right .style-detelis form .form-text{
+    text-align: right;
+    display: block;
+}
+.register .right .style-detelis form .btn-primary{
+    width: 100%;
+    background-color: #12a79a00;
+    font-weight: bold;
+    color: black;
+    border: 1px solid #02315b;
+} 
+.register .right .style-detelis form .btn-primary:focus{
+    background-color: #19c1b2;
+    color: #fff;
+    border:0px;
+}
+.register .right .style-detelis .tools-help-login p{
+    margin: 20px 0px;
+}
+.register .right .style-detelis .tools-help-login .icon{
+    border: 1px solid #e4e7ed;
+    border-radius: 5px;
+    padding: 10px 20px;
+    font-size: 25px;
+}
+.register .right .style-detelis .tools-help-login .icon:hover{
+    border-color: #b3933a;
+}
+.register .right .style-detelis .tools-help-login a .bi-facebook{
+    color:#235af9;
+}
+.register .right .style-detelis .tools-help-login a .bi-google{
+    color:#ee463e;
+}
+.register .right .style-detelis .tools-help-login .btn-primary {
+    width: 100%;
+    background-color: #12a79a00;
+    color: #02315b;
+    border-color: #02315b;
+    font-weight: bold;
+}
+.register .right .style-detelis .tools-help-login .btn-primary:focus{
+    background-color: #105291;
+    color: #fff;
+}
+.register .left{
+    min-height: 765px;
+    text-align: center;
+    margin: 27px 10px;
+    background-image: linear-gradient(to bottom, rgb(1 40 68 / 64%), rgb(1 38 67 / 37%)), url(../images/img-login.png);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    /* border-top-right-radius:20%;
+    border-bottom-left-radius: 20%; */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 60px;
+
+}
+.register .left .opicety .contact{
+    margin: 20px 60px;
+}
+.register .left .opicety .contact img{
+    height: 150px;
+    margin: 14px 0px;
+}
+.register .left .opicety .contact h3{
+    color: azure;
+    margin: 20px 0px 10px 0px;
+}
+.register .left .opicety .contact .title{
+    color: #b3933a;
+    font-size: 43px;
+    font-weight: bold;
+}
+
+.register .left .opicety .contact p{
+    color: azure;
+    padding: 15px 18px;
+}
+.register .left .opicety .poster .po-a{
+    padding-bottom: 10px;
+}
+.register .left .opicety .poster .po-a .text,.img-icon{
+    display: inline-block;
+}
+.register .left .opicety .poster .po-a .text{
+    text-align: left;
+    /* background-color: #235af9; */
+    padding: 0px 8px;
+    color: white;
+}
+.register .left .opicety .poster .po-a .text h5{
+    padding: 0px;
+}
+.login .left .opicety .poster .po-a .text p{
+    font-size: 15px;
+}
+.register .left .opicety .poster .po-a .img-icon i{
+    background-color: #019587;
+    padding: 7px 25px;
+    font-size: 50px;
+    color: white;
+    border-radius: 15px;
+}
+.footer-register .footer-register-butoon{
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    margin: 20px 0px;
+    border-radius: 19px;
+}
+.footer-register .icon-register-footer{
+    background-color: #fefefe;
+    margin: 20px 0px;
+    border-left: 3px solid #002d5d0a;
+}
+.footer-register .icon-register-footer .register-footer-right,.register-footer-left{
+    display: inline-block;
+    padding: 20px;
+}
+.footer-register .icon-register-footer .register-footer-right h6{
+    font-size: 15px;
+    font-weight: 800;
+    color:#000;
+}
+.footer-register .icon-register-footer .register-footer-left i{
+    font-size: 40px;
+    color:#019587;
+    text-align: left;
+} 
+.footer-register-propriety .propriety-register-text h6{
+    font-weight: bold;
+    font-size: 18px;
+}
+.footer-register-propriety .propriety-register-text{
+    text-align: center;
+    padding-bottom: 20px;
+}
+.footer-register-propriety .propriety-register-text span{
+    margin: 0px 5px;
+}
+.footer-register-propriety .propriety-register-text h6,span{
+    color:#53627d;
+}
+/*========End page register style css========*/
+/*========start page forgot-password  style css========*/
+.forgot-password .right,.left{
+    width: 48%;
+    margin: 0px 0px;
+    display: inline-block;
+}
+.forgot-password .right {
+    /* background-color: #fafafc; */
+    margin: 27px 10px;
+}
+.forgot-password .right .btn-group{
+    margin-top: 10px;
+}
+.forgot-password .right .backpage{
+    margin-left: 40px;
+}
+.forgot-password .right .btn-group a{
+    text-decoration: none;
+    color: #022d5b;
+    font-weight: bold;
+    font-size: 17px;
+}
+.forgot-password .right .btn-group .bi-arrow-right{
+    color: #022d5b;
+    font-size: 20px;
+    margin-left: 15px;
+}
+.forgot-password .right .btn-danger{
+    background-color: #10a89b00;
+    border-color: #00808000;
+    color: black;
+}
+.forgot-password .right .style-detelis{
+    margin: 20px 0px;
+    padding: 35px;
+    background-color: #fefefe;
+    border-radius: 18px;
+    text-align: center;
+    border:1px solid #dbdbdd
+
+}
+.forgot-password .right .style-detelis:hover{
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+.forgot-password .right .style-detelis .title-form{
+    text-align: center;
+}
+.forgot-password .right .style-detelis .title-form .unlock{
+    margin: 10px 41%;
+    width: 100px;
+    height: 100px;
+    background-color: #eff7f6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+}
+.forgot-password .right .style-detelis .title-form .unlock i{
+    font-size: 35px;
+    color: #019587;
+}
+.forgot-password .right .style-detelis .title-form h3,h5{
+    padding: 5px 0px;
+}
+.forgot-password .right .style-detelis .tab-option-login{
+    margin: 25px 0px 0px 0px;
+}
+.forgot-password .right .style-detelis .tab-option-login li button{
+    padding: 10px 18px;
+    background-color: #fbfbfb;
+    border: 1px solid #ebebeb;
+    margin: 0px 4px;
+    color: #022d5b;
+}
+.forgot-password .right .style-detelis .tab-option-login li button:focus{
+    color: #ffffff;
+    background-color: #b29136;
+}
+.forgot-password .right .style-detelis form label{
+    float: right;
+}
+.forgot-password .right .style-detelis form input{
+    text-align: right;
+}
+.forgot-password .right .style-detelis form input:focus{
+    color: var(--bs-body-color)#212529;
+    background-color: var(--bs-body-bg);
+    border-color: #b29136;
+    outline: 0;
+    box-shadow: 0 0 0 .25rem rgb(255 245 219);
+}
+.forgot-password .right .style-detelis form .form-text a{
+    color: #019587;
+}
+.forgot-password .right .style-detelis form .form-text a:hover{
+    color: #097268;
+}
+.forgot-password .right .style-detelis form .form-text{
+    text-align: right;
+    display: block;
+}
+.forgot-password .right .style-detelis form .btn-primary{
+    width: 100%;
+    background-color: #12a79a00;
+    font-weight: bold;
+    color: black;
+    border: 1px solid #02315b;
+} 
+.forgot-password .right .style-detelis form .btn-primary:focus{
+    background-color: #19c1b2;
+    color: #fff;
+    border:0px;
+}
+.forgot-password .right .style-detelis .tools-help-forgot p{
+    margin: 20px 0px;
+}
+.forgot-password .right .style-detelis .tools-help-forgot .icon{
+    border: 1px solid #e4e7ed;
+    border-radius: 5px;
+    padding: 15px 15px;
+    background-color: #eff7f6;
+    margin: 10px 20px;
+    width: 20%;
+    display: inline-block;
+}
+.forgot-password .right .style-detelis .tools-help-forgot .icon i{
+    font-size: 40px;
+    color: #019587;
+}
+
+.forgot-password .right .style-detelis .tools-help-forgot .text-icon{
+    text-align: right;
+    width: 70%;
+    display: inline-block;
+}
+
+.forgot-password .right .style-detelis .tools-help-forgot .btn-primary {
+    width: 100%;
+    background-color: #12a79a00;
+    color: #02315b;
+    border-color: #02315b;
+    font-weight: bold;
+}
+.forgot-password .right .style-detelis .tools-help-forgot .btn-primary:focus{
+    background-color: #105291;
+    color: #fff;
+}
+.forgot-password .left{
+    min-height: 765px;
+    text-align: center;
+    margin: 27px 10px;
+    background-image: linear-gradient(to bottom, rgb(5 23 46), rgb(179 146 55 / 17%)), url(../images/Forgot.jpg);
+    background-size: 100% 100%;
+    /* border-top-right-radius:20%;
+    border-bottom-left-radius: 20%; */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 60px;
+
+}
+.forgot-password .left .opicety .contact{
+    margin: 20px 60px;
+}
+.forgot-password .left .opicety .contact img{
+    height: 150px;
+    margin: 14px 0px;
+}
+.forgot-password .left .opicety .contact h3{
+    color: azure;
+    margin: 20px 0px 10px 0px;
+}
+.forgot-password .left .opicety .contact .title{
+    color: #b3933a;
+    font-size: 43px;
+    font-weight: bold;
+}
+
+.forgot-password .left .opicety .contact p{
+    color: azure;
+    padding: 15px 18px;
+}
+.forgot-password .left .opicety .poster .protection{
+    background-color: #c7c7c71a;
+    border: 1px solid #454d54;
+    border-radius: 30px;
+    margin: 80px;
+    padding: 15px;
+}
+.forgot-password .left .opicety .poster .protection h5{
+    color: #fff;
+    margin: 0px;
+}
+.forgot-password .left .opicety .poster .protection p{
+    color: #fff;
+    display: inline-block;
+    text-align: left;
+}
+.forgot-password .left .opicety .poster .protection i{
+    font-size: 68px;
+    color: #2fc5b7;
+    margin-right: 25px;
+    position: relative;
+    top: -6px;
+}
+.forgot-password .icon-forgot-footer{
+    background-color: #fefefe;
+    /* border-radius: 10px; */
+    margin: 20px 0px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+.forgot-password .icon-register-footer .forgot-footer-right,.forgot-footer-left{
+    display: inline-block;
+    padding: 20px;
+}
+.forgot-password .icon-register-footer .forgot-footer-right h6{
+    font-size: 15px;
+    font-weight: 800;
+    color:#000;
+}
+.forgot-password .icon-register-footer .forgot-footer-left i{
+    font-size: 40px;
+    color:#019587;
+    text-align: left;
+} 
+.forgot-password-propriety .propriety-forgot-text h6{
+    font-weight: bold;
+    font-size: 18px;
+}
+.forgot-password-propriety .propriety-forgot-text{
+    text-align: center;
+    padding-bottom: 20px;
+}
+.forgot-password-propriety .propriety-forgot-text span{
+    margin: 0px 5px;
+}
+.forgot-password-propriety .propriety-forgot-text h6,span{
+    color:#53627d;
+}
+
+.footer-forgot-password .footer-forgot-password-butoon {
+    background-color: #fffefe;
+    border-radius: 25px;
+    margin: 10px 0px;
+    box-shadow: 0px 1px 8px 0 rgb(0 0 0 / 0%), -1px -1px 20px 0 rgba(0, 0, 0, 0.19);
+}
+.footer-forgot-password .footer-forgot-password-butoon .icon-forgot-password-footer{
+    border-left: 3px solid #002d5d0a;
+}
+.footer-forgot-password .footer-forgot-password-butoon .icon-forgot-password-footer img{
+    height: 100px;
+    margin-bottom: 5px;
+}
+.footer-forgot-password .footer-forgot-password-butoon .icon-forgot-password-footer p{
+    font-weight: 500;
+    color: #022f5a;
+}
+.footer-forgot-password .footer-forgot-password-butoon .icon-forgot-password-footer h5{
+    color: #01315a;
+    font-weight: bold;
+}
+.footer-forgot-password .footer-forgot-password-butoon .icon-forgot-password-footer ul{
+    padding: 0px;
+}
+.footer-forgot-password .footer-forgot-password-butoon .icon-forgot-password-footer ul li{
+    list-style: none;
+    margin: 10px 0px;
+}
+.footer-forgot-password .footer-forgot-password-butoon .icon-forgot-password-footer ul li a{
+    text-decoration: none;
+    color: #01315a;
+    font-weight: 700;
+}
+
+.footer-forgot-password .footer-forgot-password-butoon .icon-forgot-password-footer .background-icon{
+    width: 50px;
+    height: 50px;
+    background-color: #f2f3f7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    float: right;
+    margin: 25px 10px;
+}
+.footer-forgot-password .footer-forgot-password-butoon .icon-forgot-password-footer .background-icon i{
+    font-size: 30px;
+    color: #022c5d;
+}
+.footer-forgot-password .footer-forgot-password-propriety .propriety-forgot-password-text{
+    text-align: center;
+    padding-bottom: 20px;
+}
+.footer-forgot-password .footer-forgot-password-propriety .propriety-forgot-password-text h6{
+    color: #53627d;
+}
+.footer-forgot-password .footer-forgot-password-propriety .propriety-forgot-password-text span{
+    margin: 0px 5px;
+    color: #53627d;
+}
+/*========End page forgot-password  style css========*/
+
+/*======== start page about style css ========*/
+.about .head-about{
+    padding: 0px 0px;
+}
+
+.about nav .breadcrumb li a{
+    text-decoration: none;
+    color: #002d5d;
+    font-weight: 500;
+}
+.about .head-about .head-about-right-top span{
+    color: #019587;
+    font-weight: 500;
+}
+.about .head-about .head-about-right-top span i{
+    font-size: 20px;
+}
+.about .head-about .head-about-right-top .h3-head-a{
+    color: #001936;
+    font-size:40px;
+}
+.about .head-about .head-about-right-top .h3-head-b{
+    color: #019587;
+    font-size:40px;
+}
+
+.about .head-about .head-about-right-top p{
+    font-size: 20px;
+    font-weight: 600;
+    margin: 0px 0px 20px 50px;
+}
+.about .head-about .head-about-right-button a{
+    background-color: #028f7e;
+}
+
+.about  .head-about .head-about-left{
+    background-image: url(../images/backdddd.png);
+    background-size: 100%;
+    background-repeat: no-repeat;
+    min-height: 500px;
+}
+/* .about  .head-about .head-about-left .main-container{
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    position: relative;
+    width: 100%;
+    height: 500px;
+    background-color: #0b1a30;
+    overflow: hidden;
+} */
+
+.our-message .contant-our-message-right{
+    margin: 20px;
+    border-radius: 10px;
+    border: 1px solid #f1e6d6;
+    background-color: #fcfaf8;
+    padding: 25px;
+}
+.our-message .contant-our-message-left{
+    margin: 20px;
+    border-radius: 10px;
+    border: 1px solid #d3e7e5;
+    background-color: #f8f9fb;
+    padding: 25px;
+}
+.our-message .contant-our-message-right .text-right{
+    text-align: center;
+    color: #dc9b27;
+}
+.our-message .contant-our-message-left .text-left{
+    text-align: center;
+    color: #019587;
+}
+.our-message .contant-our-message-right p{
+    text-align: justify;
+    font-size: 18px;
+    font-weight: 400;
+    margin: 10px 40px;
+}
+.our-message .contant-our-message-left p{
+    text-align: justify;
+    font-size: 18px;
+    font-weight: 400;
+    margin: 10px 40px;
+}
+
+.our-values .title-our-values{
+    text-align: center;
+}
+.our-values .title-our-values h3{
+    color: #001936;
+}
+.our-values .prat-our-values{
+    text-align: center;
+}
+.our-values .prat-our-values .top{
+    margin: 15px;
+}
+.our-values .prat-our-values i{
+    font-size: 40px;
+    color: #019587;
+    border: 1px solid #019587;
+    padding: 15px 25px;
+    border-radius: 55px;
+    transition: all 0.2s;
+}
+.our-values .prat-our-values i:hover{
+    color: #bb942c;
+    border: 1px solid #bb942c;
+}
+
+.our-values .prat-our-values .button p{
+    margin: 0px 10px;
+}
+
+
+/* .features .img-features{
+
+    background-image: url(../images/about2.jpg);
+    background-size: 100%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 580px;
+} */
+.features .img-features img{
+    width: 100%;
+    height: auto;
+}
+.features .contant-features{
+    padding: 80px 15px;
+}
+.features .contant-features span{
+    color: #019587;
+    font-weight: bold;
+}
+.features .contant-features h3{
+    margin: 24px 0px;
+}
+.features .contant-features ul{
+    list-style-type: none;
+}
+.features .contant-features ul li{
+    font-size: 18px;
+    font-weight: bold;
+}
+.features .contant-features ul li i{
+    margin-left:10px;
+    font-size: 22px;
+    color: #019587;
+}
+.features .contant-features .btn-primary{
+    background-color: #012e5d;
+    color: #fff;
+    border: none;
+    transition: all 0.2s;
+}
+.features .contant-features .btn-primary:hover{
+    background-color: #b39135;
+}
+
+.team-work{
+    text-align: center;
+}
+.team-work .card{
+    margin: 20px 20px;
+    border-radius: 50px;
+}
+.team-work .card:hover{
+    border: 1px solid #019587;
+}
+.team-work .card .img-card{
+    height: 300px;
+    width: 100%;
+    padding: 25px;
+}
+.team-work .card img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.team-work .card .card-body i{
+    font-size: 25px;
+    margin-left: 10px;
+}
+
+.about .poster .row{
+    background-color: #022a4e;
+    border-radius: 25px;
+}
+.about .poster .content-poster,.img-poster{
+    text-align: center;
+    padding: 10px 0px;
+}
+.about .poster .content-poster h3 {
+    color: #fff;
+    margin: 15px 0px;
+}
+.about .poster .content-poster p {
+    color: #fff;
+}
+.about .poster .content-poster .btn-primary{
+    border:none;
+}
+.about .poster .content-poster .btn-primary:hover{
+    background-color: #b39135;
+}
+.about .poster .img-poster img{
+height: 155px;
+}
+/*======== End  page about style css ========*/
+
+/*========start page courses  style css========*/
+
+.courses .head-courses{
+    background-image: url(../images/head-courses.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 435px;
+    background-size: 100% 100%;
+}
+.courses .head-courses .contant-courses{
+    padding: 51px;
+}
+.courses .head-courses .contant-courses .top-contant-courses{
+    text-align: center;
+    margin: 35px 0px;
+}
+.courses .head-courses .contant-courses .top-contant-courses h3{
+    color: #fff;
+    font-size: 44px;
+    font-weight: bold;
+}
+.courses .head-courses .contant-courses .top-contant-courses h3 span{
+    color: #019587;
+}
+.courses .head-courses .contant-courses .top-contant-courses p{
+    color: #fff;
+    font-size: 20px;
+    font-weight: 400;
+    margin: 15px 18%;
+}
+.courses .head-courses .contant-courses .center-contant-courses form .btn-outline-success{
+    position: relative;
+    left: -110px;
+    background-color: #039480;
+    padding: 10px 20px;
+    border: none;
+}
+.courses .head-courses .contant-courses .center-contant-courses form .btn-outline-success:hover{
+    background-color: #bb952f;
+}
+.courses .head-courses .contant-courses .center-contant-courses form input{
+    padding-right: 70px;
+    width: 75%;
+    margin-right: 2.5rem !important;
+}
+
+.courses .head-courses .contant-courses .button-contant-courses .icon-contant-courses{
+    color: #fff;
+    display: inline-block;
+    width: 25%;
+    margin: 30px 0px;
+}
+.courses .head-courses .contant-courses .button-contant-courses{
+    text-align: center;
+}
+.courses .head-courses .contant-courses .button-contant-courses .icon-contant-courses i{
+    font-size: 20px;
+    color: #fff;
+    margin: 10px;
+}
+.courses .head-courses .contant-courses .button-contant-courses .icon-contant-courses span{
+    font-size: 20px;
+    color: #fff;
+}
+
+.Categories{
+    box-shadow: 0 4px 8px 0 rgb(0 0 0 / 7%), 1px 1px 20px 0 rgb(0 0 0 / 8%);
+    margin: 20px 20px;
+    border-radius: 20px;
+}
+/* الشريطة الرئيسية بالكامل */
+.Categories .filter-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ffffff;
+    padding: 15px 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05); /* ظل خفيف جداً نفس الصورة */
+    border: 1px solid #f0f0f0;
+    /* font-family: 'Cairo', sans-serif; */
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* حاوية الفلاتر الخمسة لترتيبهم بجوار بعضهم */
+.Categories .filters-group {
+    display: flex;
+    gap: 15px; /* المسافة بين كل فلتر والآخر */
+    flex-wrap: wrap; /* لجعل الفلاتر تنزل سطر جديد في الشاشات الصغيرة */
+}
+
+/* العنصر الواحد (العنوان + القائمة) */
+.Categories .filter-item {
+    /* display: flex; */
+    flex-direction: column; /* لجعل العنوان يظهر فوق القائمة */
+    gap: 10px; /* المسافة بين العنوان والقائمة */
+    text-align: center;
+    margin-right: 30px;
+}
+
+/* العناوين الصغيرة فوق القوائم */
+.Categories .filter-item label {
+    font-size: 16px;
+    font-weight: bold;
+    color: #031732;
+    margin-left: 15px;
+}
+
+/* صناديق الاختيار (Dropdowns) */
+.Categories .filter-item select {
+    padding: 10px 15px;
+    font-size: 14px;
+    color: #6c757d;
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    width: 160px; /* عرض تقريبي لكل قائمة */
+    outline: none;
+    cursor: pointer;
+    transition: border-color 0.2s;
+}
+.Categories .filter-item select option span i{
+    color: #febc12;
+}
+/* تأثير عند الوقوف أو الضغط على القائمة */
+.Categories  .filter-item select:focus {
+    border-color: #a0aec0;
+}
+
+/* زر مسح الفلاتر */
+.Categories  .clear-filters-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: none;
+    border: none;
+    color: #2b6cb0; /* اللون الأزرق للزر */
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    white-space: nowrap; /* يمنع النص من الانقسام لسطرين */
+}
+
+.Categories  .clear-filters-btn i {
+    font-size: 20px;
+}
+
+.Browse-Category  .title-Browse-Category{
+    padding: 15px 30px;
+}
+.Browse-Category  .title-Browse-Category span{
+    font-size: 20px;
+    color: #001936;
+    font-weight: bold;
+    float: right;
+}
+.Browse-Category  .title-Browse-Category a{
+    text-decoration: none;
+    color: #001936;
+    font-weight: bold;
+    float: left;
+}
+.Browse-Category  .title-Browse-Category a i{
+    color: #019587;
+}
+.Browse-Category .contant-Browse-Category{
+    text-align: center;
+}
+.Browse-Category .contant-Browse-Category .part-contant-Browse-Category{
+    text-align: center;
+    border: 1px solid #dedede;
+    margin: 0px 10px;
+    padding: 15px;
+    border-radius: 15px;
+
+}
+.Browse-Category .contant-Browse-Category .part-contant-Browse-Category i{
+    font-size: 40px;
+    color: #019587;
+}
+.Browse-Category .contant-Browse-Category .part-contant-Browse-Category h5{
+    font-size: 15px;
+}
+
+
+.all-coursess .all-coursess-right{
+    margin: 18px 0px;
+}
+/* الحاوية الكلية لقسم الكورسات */
+.all-coursess .all-coursess-right .courses-section {
+    padding: 20px;
+    font-family: 'Cairo', sans-serif;
+    background-color: #fcfcfc;
+}
+/* 1. تنسيق الشريط العلوي */
+.all-coursess .all-coursess-right .courses-section .courses-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+.all-coursess .all-coursess-right .courses-section .courses-header .results-count {
+    color: #4a5568;
+    font-size: 14px;
+}
+.all-coursess .all-coursess-right .courses-section .courses-header .view-buttons {
+    display: flex;
+    gap: 10px;
+}
+.all-coursess .all-coursess-right .courses-section .courses-header .view-buttons .view-btn {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    padding: 8px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    color: #4a5568;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.2s;
+}
+.all-coursess .all-coursess-right .courses-section .courses-header .view-buttons .view-btn.active {
+    border-color: #00a884;
+    color: #00a884;
+    background-color: #f0fdfa;
+}
+/* 2. تنسيق توزيع الكروت بالـ Grid */
+.all-coursess .all-coursess-right .courses-section .courses-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 كروت في السطر */
+    gap: 25px; /* المسافة بين الكروت */
+}
+/* 3. تنسيق الكارد الواحد */
+.all-coursess .all-coursess-right .courses-section .courses-grid .course-card {
+    background: #ffffff;
+    border: 1px solid #01214826;
+    border-radius: 16px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.01);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+.all-coursess .all-coursess-right .courses-section .courses-grid .course-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+}
+/* غلاف الصورة وعناصرها العائمة */
+.all-coursess .all-coursess-right .courses-section .courses-grid .course-card .card-image-wrapper {
+    position: relative;
+    width: 100%;
+    height: 180px;
+    overflow: hidden;
+}
+.all-coursess .all-coursess-right .courses-section .courses-grid .course-card .card-image-wrapper .course-img {
+    width: 100%;
+    height: 100% !important;
+    object-fit: cover;
+}
+.all-coursess .all-coursess-right .courses-section .courses-grid .course-card .card-image-wrapper .discount-badge {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: #febc12; /* اللون الأصفر للخصم */
+    color: #000;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: bold;
+}
+.all-coursess .all-coursess-right .courses-section .courses-grid .course-card .card-image-wrapper .wishlist-btn {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(4px);
+    border: none;
+    color: #ffffff;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 16px;
+}
+/* محتويات بيانات الكارد */
+.all-coursess .all-coursess-right .courses-section .courses-grid .course-card .card-content {
+    padding: 20px;
+    flex-grow: 1;
+}
+.all-coursess .all-coursess-right .courses-section .courses-grid .course-card .card-content .course-category {
+    color: #00a884; /* اللون الأخضر للتصنيف */
+    font-size: 13px;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 8px;
+}
+.all-coursess .all-coursess-right .courses-section .courses-grid .course-card .card-content .course-title {
+    font-size: 16px;
+    color: #0d233a;
+    margin: 0 0 15px 0;
+    font-weight: bold;
+    line-height: 1.5;
+}
+/* المحاضر */
+.all-coursess .all-coursess-right .courses-section .courses-grid .course-card .card-content .instructor-info {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 15px;
+}
+.all-coursess .all-coursess-right .courses-section .courses-grid .course-card .card-content .instructor-avatar {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.all-coursess .all-coursess-right .courses-section .courses-grid .course-card .card-content .instructor-info span {
+    font-size: 13px;
+    color: #718096;
+}
+/* البيانات الفرعية */
+.course-meta {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #f1f5f9;
+    padding-bottom: 15px;
+    margin-bottom: 15px;
+    font-size: 13px;
+    color: #718096;
+}
+.meta-item {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.meta-item.rating i {
+    color: #febc12;
+}
+.meta-item.rating {
+    font-weight: bold;
+    color: #4a5568;
+}
+/* الأسعار */
+.price-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.current-price {
+    font-size: 18px;
+    font-weight: bold;
+    color: #0d233a;
+}
+.old-price {
+    font-size: 14px;
+    color: #a0aec0;
+    text-decoration: line-through; /* خط شطب السعر القديم */
+}
+/* زر عرض التفاصيل السفلي */
+.all-coursess .all-coursess-right .courses-section .courses-grid .course-card .details-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 15px;
+    background-color: #12998c;
+    text-decoration: none;
+    color: #fff;
+    font-size: 14px;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+.all-coursess .all-coursess-right .courses-section .courses-grid .course-card .details-btn:hover {
+    background-color: #012148;
+    color: #fff;
+}
+
+.all-coursess .all-coursess-left{
+    margin: 18px 0px;
+    padding: 0px 50px;
+}
+/* الحاوية الخارجية للقائمة الجانبية */
+.all-coursess .all-coursess-left .sidebar-filter {
+    width: 300px;
+    background-color: #ffffff;
+    border: 1px solid #eef2f5;
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02);
+}
+/* الترويسة العلوية */
+.all-coursess .all-coursess-left .sidebar-filter .sidebar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #eff2f7;
+    margin-bottom: 20px;
+}
+.all-coursess .all-coursess-left .sidebar-filter .sidebar-header h3 {
+    font-size: 18px;
+    color: #0d233a;
+    margin: 0;
+    font-weight: bold;
+}
+.all-coursess .all-coursess-left .sidebar-filter .sidebar-header i {
+    color: #0d233a;
+    font-size: 18px;
+}
+/* الأقسام المنفصلة للفلاتر */
+.all-coursess .all-coursess-left .sidebar-filter .filter-section {
+    padding-bottom: 20px;
+    border-bottom: 1px solid #eff2f7;
+    margin-bottom: 20px;
+}
+.all-coursess .all-coursess-left .sidebar-filter .filter-section .no-border {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+.all-coursess .all-coursess-left .sidebar-filter .filter-section h4 {
+    font-size: 15px;
+    color: #0d233a;
+    margin: 0 0 15px 0;
+    font-weight: bold;
+}
+/* أسطر خيارات الاختيار والأرقام */
+.all-coursess .all-coursess-left .sidebar-filter .filter-section .checkbox-group {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+.all-coursess .all-coursess-left .sidebar-filter .filter-section .checkbox-group label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    color: #4a5568;
+    cursor: pointer;
+}
+.all-coursess .all-coursess-left .sidebar-filter .filter-section .checkbox-group input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    accent-color: #00a884; /* لون علامة الصح عند التفعيل */
+    cursor: pointer;
+}
+/* أرقام إحصاء النتائج (بين القوسين) */
+.all-coursess .all-coursess-left .sidebar-filter .filter-section .checkbox-group .count {
+    font-size: 13px;
+    color: #718096;
+}
+/* شريط السعر المتغير */
+.all-coursess .all-coursess-left .sidebar-filter .filter-section .price-slider-container {
+    margin-top: 20px;
+    padding: 0 5px;
+}
+.all-coursess .all-coursess-left .sidebar-filter .filter-section .price-slider {
+    width: 100%;
+    height: 6px;
+    background: #e2e8f0;
+    border-radius: 5px;
+    outline: none;
+    accent-color: #012148;
+    /* -webkit-appearance: none;*/
+}
+.all-coursess .all-coursess-left .sidebar-filter .filter-section .slider-labels {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+    font-size: 12px;
+    color: #718096;
+}
+.courses .poster{
+    text-align: center;
+}
+.courses .poster .row{
+    background-color: #001936;
+    border-radius: 25px;
+}
+.courses .poster .btn-primary{
+    border: none;
+    background-color: #12998c;
+    color: #fff;
+    margin: 53px 0px;
+    padding: 10px 35px;
+}
+.courses .poster .btn-primary:hover{
+    background-color: #b39135;
+}
+.courses .poster .content-poster,.img-poster{
+    text-align: center;
+    padding: 10px 0px;
+}
+.courses .poster .content-poster h3 {
+    color: #fff;
+    margin: 20px 0px;
+}
+.courses .poster .content-poster p {
+    color: #fff;
+}
+
+.courses .poster .graduate{
+    height: 150px;
+}
+
+/*======== End  page courses style css ========*/
+
+/*======== start  page course-details style css ========*/
+
+/* الحاوية الكلية للمجموعة الجانبية */
+.course-details .course-details-right .course-sidebar {
+    width: 360px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    font-family: 'Cairo', sans-serif;
+    background-color: #f8fafc;
+    padding: 10px;
+}
+
+/* التنسيق المشترك لكل الصناديق */
+.course-details .course-details-right .course-sidebar .sidebar-widget {
+    background: #ffffff;
+    border: 1px solid #edf2f7;
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.01);
+}
+
+.course-details .course-details-right .course-sidebar .sidebar-widget .widget-title {
+    font-size: 16px;
+    color: #0f172a;
+    font-weight: bold;
+    margin: 0 0 20px 0;
+}
+
+/* .text-center { text-align: center; } */
+
+/* 1. تنسيق صندوق الشراء */
+.course-details .course-details-right .course-sidebar .sidebar-widget .pricing-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.course-details .course-details-right .course-sidebar .sidebar-widget .pricing-header .discount-badge {
+    background: #febc12;
+    color: #000000;
+    padding: 4px 12px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.course-details .course-details-right .course-sidebar .sidebar-widget .pricing-header .price-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.course-details .course-details-right .course-sidebar .sidebar-widget .pricing-header .price-box .current-price {
+    font-size: 26px;
+    font-weight: bold;
+    color: #0f172a;
+}
+
+.course-details .course-details-right .course-sidebar .sidebar-widget .pricing-header .price-box .current-price.current-price small {
+    font-size: 14px;
+}
+
+.course-details .course-details-right .course-sidebar .sidebar-widget .pricing-header .price-box .old-price {
+    font-size: 15px;
+    color: #94a3b8;
+    text-decoration: line-through;
+}
+
+/* تنسيقات الأزرار المتنوعة */
+.course-details .course-details-right .course-sidebar .sidebar-widget .btn {
+    width: 100%;
+    padding: 12px;
+    font-size: 15px;
+    font-weight: bold;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 12px;
+    transition: all 0.2s;
+}
+
+.course-details .course-details-right .course-sidebar .sidebar-widget .btn-primary {
+    background-color: #00a884; /* اللون الأخضر المميز بالصورة */
+    color: #ffffff;
+}
+
+.course-details .course-details-right .course-sidebar .sidebar-widget .btn-primary:hover {
+    background-color: #b39135; 
+}
+
+.course-details .course-details-right .course-sidebar .sidebar-widget .btn-secondary {
+    background-color: #ffffff;
+    border: 1px solid #02315a;
+    color: #022d59;
+}
+.course-details .course-details-right .course-sidebar .sidebar-widget .btn-secondary:hover{
+    background-color: #02315a;
+    color: #fff;
+}
+
+.course-details .course-details-right .course-sidebar .sidebar-widget .guarantee-text {
+    font-size: 13px;
+    color: #00a884;
+    text-align: center;
+    margin: 15px 0 0 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+}
+
+/* 2. تنسيق صندوق المدرب */
+.course-details .course-details-right .course-sidebar .sidebar-widget .instructor-profile {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.course-details .course-details-right .course-sidebar .sidebar-widget .instructor-profile .instructor-img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+
+.course-details .course-details-right .course-sidebar .sidebar-widget .instructor-profile .instructor-details h5 {
+    font-size: 15px;
+    color: #0f172a;
+    margin: 0 0 5px 0;
+    font-weight: bold;
+}
+
+.course-details .course-details-right .course-sidebar .sidebar-widget .instructor-profile .instructor-details .verified-icon {
+    color: #1e3a8a;
+    font-size: 13px;
+}
+
+.course-details .course-details-right .course-sidebar .sidebar-widget .instructor-profile .instructor-details p {
+    font-size: 12px;
+    color: #64748b;
+    margin: 0;
+}
+
+.course-details .course-details-right .course-sidebar .sidebar-widget .instructor-stats {
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    background-color: #f8fafc;
+    padding: 12px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+.course-details .course-details-right .course-sidebar .sidebar-widget .instructor-stats .stat-item {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.course-details .course-details-right .course-sidebar .sidebar-widget .instructor-stats .stat-item .stat-val {
+    font-size: 16px;
+    font-weight: bold;
+    color: #0f172a;
+}
+
+.course-details .course-details-right .course-sidebar .sidebar-widget .instructor-stats .stat-item .stat-lbl {
+    font-size: 11px;
+    color: #64748b;
+    margin-top: 4px;
+}
+
+.course-details .course-details-right .course-sidebar .sidebar-widget .btn-profile {
+    background-color: #012c5c;
+    border: 1px solid #012c5c;
+    color: #2f363f;
+    font-size: 15px;
+    margin-bottom: 0;
+    font-weight: bold;
+}
+.course-details .course-details-right .course-sidebar .sidebar-widget .btn-profile:hover{
+    background-color: #00a884;
+    color: #fff;
+    border: 1px solid #00a884;
+}
+.course-details .course-details-right .course-sidebar .sidebar-widget .btn-profile a{
+    color: white;
+    text-decoration: none;
+}
+
+/* 3. صندوق المميزات */
+.course-details .course-details-right .course-sidebar .features-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.course-details .course-details-right .course-sidebar .features-list li {
+    font-size: 14px;
+    color: #334155;
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.course-details .course-details-right .course-sidebar .features-list li i {
+    color: #00a884;
+    font-size: 14px;
+}
+
+.course-details .course-details-left .course-details-wrapper .course-hero .hero-content span{
+    font-family:system-ui;
+}
+.course-details .course-details-left .course-details-wrapper .course-hero .hero-content h1{
+    font-family:system-ui;
+}
+.course-details .course-details-left .course-details-wrapper .course-hero .hero-content p{
+    font-weight: bold;
+    color: #4a4a4a;
+}
+.course-details .course-details-left .course-details-wrapper .course-hero .hero-content .hero-meta .rating {
+    font-weight: bold;
+}
+.course-details .course-details-left .course-details-wrapper .course-hero .hero-content .hero-meta .rating small{
+    margin: 0px 15px;
+    font-weight: bold;
+    font-size: 14px;
+}
+.course-details .course-details-left .course-details-wrapper .course-hero .hero-content .hero-meta .rating i{
+    margin-left: 8px;
+}
+.course-details .course-details-left .course-details-wrapper .course-hero .hero-content .hero-meta span{
+    font-weight: bold;
+}
+.course-details .course-details-left .course-details-wrapper .course-hero .hero-content .instructor-quick div h5{
+    font-weight: bold;
+}
+.course-details .course-details-left .course-details-wrapper .course-hero .hero-content .instructor-quick div p{
+    margin-top: 5px;
+    font-size: 14px;
+}
+.course-details .course-details-left .course-details-wrapper .course-hero .hero-content .hero-actions .btn-preview{
+    background: #ffffff;
+    border: 1px solid #00a884;
+    color: #00a884;
+    padding: 10px 24px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.2s;
+}
+.course-details .course-details-left .course-details-wrapper .course-hero .hero-content .hero-actions .btn-preview:hover{
+    background: #002f5b;
+    border: 1px solid #002f5b;
+    color: #fff;
+}
+.course-details .course-details-left .course-details-wrapper .course-hero .hero-content .hero-actions .btn-fav{
+    background: #ffffff;
+    border: 1px solid #00a884;
+    color: #00a884;
+    transition: all 0.2s;
+}
+.course-details .course-details-left .course-details-wrapper .course-hero .hero-content .hero-actions .btn-fav:hover{
+    border: 1px solid #002f5b;
+    background: #002f5b;
+    color: #fff;
+}
+.course-details .course-details-left .course-details-wrapper .tab-content-wrapper .tab-content-section .about-course-section h3{
+    font-weight: bold;
+    color: #00a884;
+}
+.course-details .course-details-left .course-details-wrapper .tab-content-wrapper .tab-content-section .about-course-section p{
+    font-weight: bold;
+}
+.course-details .course-details-left .course-details-wrapper .tab-content-wrapper .tab-content-section .about-course-section .program-goals h3{
+    color: #00a884;
+}
+.course-details .course-details-left .course-details-wrapper .tab-content-wrapper .tab-content-section .about-course-section .program-goals ul{
+    list-style-type: none;
+    padding-right: 0px;
+}
+.course-details .course-details-left .course-details-wrapper .tab-content-wrapper .tab-content-section .about-course-section .program-goals ul li{
+    font-weight: bold;
+    color: #475569;
+}
+.course-details .course-details-left .course-details-wrapper .tab-content-wrapper .tab-content-section .about-course-section .program-goals ul li i{
+    margin: 0px 8px;
+    color: #00a884;
+    font-size: 18px;
+}
+.course-details .course-details-left .course-details-wrapper .tab-content-wrapper .tab-content-section .about-course-section .stats-cards-grid .stat-card{
+    background: #ffffff;
+    border: 1px solid #00a884;
+    color: #00a884;
+    border-radius: 12px;
+    padding: 15px 10px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.01);
+    transition: all 0.2s;
+}
+.course-details .course-details-left .course-details-wrapper .tab-content-wrapper .tab-content-section .about-course-section .stats-cards-grid .stat-card:hover{
+    border: 1px solid #b39135;
+    color: #b39135;
+}
+.course-details .course-details-left .course-details-wrapper .tab-content-wrapper .tab-content-section .about-course-section .stats-cards-grid .stat-card i {
+    font-size: 30px;
+}
+.course-details .course-details-left .course-details-wrapper .tab-content-wrapper .tab-content-section .about-course-section .stats-cards-grid .stat-card h5 { 
+    margin: 0;
+    font-size: 18px;
+    color: #475569;
+}
+
+
+.course-details .course-details-left .course-details-wrapper .tab-content-wrapper .tab-content-section .course-content-section .instructor-tab-container .instructor-main-card .ins-main-details .ins-quick-stats .ins-stat{
+    display: inline-block;
+    margin: 15px 20px;
+}
+
+
+
+/* 4. صندوق أزرار المشاركة */
+.share-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+.share-icon {
+    width: 40px;
+    height: 40px;
+    padding-top: 4px;
+    border-radius: 50%;
+    border: 1px solid #002d5d;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #012148;
+    text-decoration: none;
+    transition: all 0.2s;
+    
+}
+
+.share-icon i{
+    font-size: 18px;
+}
+.share-icon:hover {
+    background-color: #012c5c00;
+    color: #00a884;
+    border: 1px solid #b4943b;
+}
+
+/* 5. صندوق البيانات الفنية السفلي */
+.info-widget {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.info-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+}
+
+.info-lbl {
+    color: #00a884;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.info-val {
+    color: #475569;
+}
+
+/*===================================*/
+
+/* التنسيق العام والقيم الافتراضية */
+.course-details-wrapper {
+    max-width: 900px; /* العرض المخصص للمحتوى الرئيسي بجانب القائمة الجانبية */
+    font-family: 'Cairo', sans-serif;
+    color: #1e293b;
+    padding: 20px;
+}
+
+/* 1. البانر العلوي (Hero) */
+.course-hero {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+.hero-content { flex: 1; }
+.badge-category { color: #00a884; font-weight: bold; font-size: 14px; }
+.hero-title { font-size: 28px; color: #0f172a; margin: 10px 0; }
+.hero-subtitle { color: #64748b; font-size: 15px; margin-bottom: 20px; }
+.hero-meta { display: flex; gap: 20px; font-size: 14px; color: #475569; margin-bottom: 20px; }
+.hero-meta .rating i { color: #febc12; }
+
+.instructor-quick { display: flex; align-items: center; gap: 12px; margin-bottom: 25px; }
+.instructor-quick img { width: 45px; height: 45px; border-radius: 50%; object-fit: cover; }
+.instructor-quick h5 { margin: 0; font-size: 15px; }
+.instructor-quick p { margin: 0; font-size: 12px; color: #64748b; }
+
+.hero-actions { display: flex; gap: 12px; }
+.btn-preview { background: #ffffff; border: 1px solid #00a884; color: #00a884; padding: 10px 24px; border-radius: 8px; font-weight: bold; cursor: pointer; display: flex; align-items: center; gap: 8px; }
+.btn-fav { background: #ffffff; border: 1px solid #e2e8f0; width: 45px; height: 45px; border-radius: 8px; color: #64748b; cursor: pointer; }
+
+/* صندوق الفيديو والغطاء */
+.hero-video-box { position: relative; width: 340px; height: 200px; border-radius: 16px; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.08); }
+.hero-video-box img { width: 100%; height: 100%; object-fit: cover; }
+.play-btn { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); background: #b39135; color: #fff; border: none; width: 50px; height: 50px; border-radius: 50%; font-size: 35px; cursor: pointer; display: flex; align-items: center; justify-content: center; padding-left: 4px; }
+.hot-badge { position: absolute; top: 12px; right: 12px; background: #00a884; color: #fff; font-size: 11px; padding: 4px 8px; border-radius: 4px; }
+.video-footer-meta { position: absolute; bottom: 0; left: 0; width: 100%; background: rgb(179 145 53); display: flex; justify-content: space-around; padding: 8px 0; font-size: 11px; color: #fff; backdrop-filter: blur(4px); }
+.video-footer-meta span{ color: #fff;}
+/* 2. شريط التبويب (Tabs) */
+.course-tabs { display: flex; gap: 15px; border-bottom: 1px solid #e2e8f0; margin-bottom: 30px; overflow-x: auto; padding-bottom: 5px; }
+.tab-btn { background: none; border: none; padding: 10px 15px; color: #64748b; font-size: 15px; cursor: pointer; white-space: nowrap; font-weight: bold; display: flex; align-items: center; gap: 8px; transition: color 0.2s; }
+.tab-btn.active { color: #00a884; border-bottom: 2px solid #00a884; }
+
+/* 3. بطاقات الإحصاءات */
+.about-course-section h3, .course-content-section h3, .reviews-section h3 { 
+    font-size: 20px; 
+    color: #0f172a; 
+    margin-bottom: 15px; 
+}
+.about-text { 
+    color: #475569; 
+    font-size: 15px; 
+    line-height: 1.7; 
+    margin-bottom: 25px;
+}
+.stats-cards-grid { 
+    display: grid; 
+    grid-template-columns: repeat(5, 1fr); 
+    gap: 12px; 
+    margin-bottom: 40px;
+}
+
+
+
+/* 4. قائمة المحتوى المنسدلة (Accordion) */
+.accordion { border: 1px solid #edf2f7; border-radius: 12px; overflow: hidden; background: #fff; margin-bottom: 0px; }
+.accordion-item { border-bottom: 1px solid #edf2f7; }
+.accordion-item:last-child { border-bottom: none; }
+.accordion-header { display: flex; align-items: center; padding: 16px 20px; background: #fafafa; cursor: pointer; font-size: 15px; font-weight: bold; }
+.chevron { margin-left: 12px; color: #64748b; }
+.section-title { flex: 1; color: #0f172a; }
+.section-duration { color: #64748b; font-size: 13px; font-weight: normal; }
+
+.accordion-body { padding: 5px 20px; background: #fff; }
+.lesson-row { display: flex; justify-content: space-between; padding: 12px 0; border-bottom: 1px dashed #f1f5f9; font-size: 14px; color: #334155; }
+.lesson-row:last-child { border-bottom: none; }
+.lesson-name i { color: #94a3b8; margin-left: 8px; }
+.lesson-time { color: #64748b; }
+
+/* 5. تقييمات الطلاب */
+.reviews-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
+.btn-all-reviews { background: none; border: none; color: #00a884; font-weight: bold; cursor: pointer; font-size: 14px; }
+.reviews-container { display: flex; gap: 30px; }
+.rating-summary-box { width: 220px; text-align: center; background: #fff; border: 1px solid #edf2f7; border-radius: 16px; padding: 20px; }
+.big-rating { font-size: 42px; font-weight: bold; color: #0f172a; line-height: 1; }
+.stars-row i { color: #febc12; font-size: 14px; margin: 8px 2px; }
+.reviews-count-text { font-size: 12px; color: #64748b; margin-bottom: 15px; }
+
+.progress-bars { display: flex; flex-direction: column; gap: 8px; font-size: 12px; color: #475569; }
+.bar-row { display: flex; align-items: center; gap: 8px; }
+.bar-row span:first-child { width: 40px; text-align: right; }
+.bar-row span:first-child i { color: #febc12; font-size: 10px; }
+.bar { flex: 1; height: 6px; background: #f1f5f9; border-radius: 4px; overflow: hidden; }
+.fill { height: 100%; background: #00a884; border-radius: 4px; }
+
+.students-comments { flex: 1; display: flex; flex-direction: column; gap: 20px; }
+.comment-item { display: flex; gap: 15px; padding-bottom: 20px; border-bottom: 1px solid #f1f5f9; }
+.comment-item img { width: 40px; height: 40px; border-radius: 50%; object-fit: cover; }
+.comment-body h5 { margin: 0 0 8px 0; font-size: 14px; color: #0f172a; display: flex; justify-content: space-between; align-items: center; }
+.comment-stars i { color: #febc12; font-size: 11px; margin-right: 2px; }
+.comment-body p { margin: 0; font-size: 13px; color: #475569; line-height: 1.6; }
+
+/* 📱 شاشات الهواتف الذكية */
+/* @media (max-width: 768px) {
+    .course-hero { flex-direction: column-reverse; }
+    .hero-video-box { width: 100%; }
+    .stats-cards-grid { grid-template-columns: repeat(2, 1fr); }
+    .reviews-container { flex-direction: column; }
+    .rating-summary-box { width: 100%; box-sizing: border-box; }
+} */
+
+/* إخفاء كل أقسام المحتوى بشكل افتراضي */
+.tab-content-section {
+    display: none !important;
+    /* transition: opacity 0.3s ease-in-out; */
+}
+
+/* إظهار القسم النشط فقط */
+.tab-content-section.active {
+    display: block !important;
+    animation: fadeIn 0.3s ease-in-out;
+}
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(5px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.tab-content-section .reviews-section .body-Questions .left-img-Questions img{
+    height: 350px;
+}
+.course-details .container-fluid .title-course-details{
+    padding: 0px 45px;
+}
+.course-details .container-fluid .title-course-details h4{
+    display: inline-block;
+}
+.course-details .container-fluid .title-course-details a{
+    float:left;
+    text-decoration: none;
+}
+.course-details .slide {
+    height: 240px;
+    margin: 15px 0px;
+}
+
+.carousel .carousel-inner .carousel-item .card{
+    float: right;
+    margin: 0px 25px;
+}
+.carousel .carousel-inner .carousel-item .card .card-body{
+    text-align: center;
+}
+.carousel .carousel-inner .carousel-item .card .card-body .span-right{
+    float: right;
+}
+.carousel .carousel-inner .carousel-item .card .card-body .span-left{
+    float: left;
+}
+
+
+/*======== End  page course-details style css ========*/
+/*======== start  page book style css ========*/
+
+.text-teal { color: #00a884; }
+
+/* تنسيق البانر الترحيبي */
+.hero-banner {
+    background-image: url(/assets/images/testbook.jpg);
+    border: 1px solid #bae6fd;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+.btn-teal {
+    background-color: #00a884;
+    border: none;
+    transition: background-color 0.2s;
+}
+.btn-teal:hover {
+    background-color: #008f70;
+}
+
+/* القائمة الجانبية الثابتة */
+.sticky-sidebar {
+    position: sticky;
+    top: 20px;
+}
+
+.category-list li {
+    transition: all 0.2s;
+    border-radius: 8px;
+    padding: 8px 12px;
+}
+.category-list li.active, .category-list li:hover {
+    background-color: #f0fdf4;
+    color: #00a884 !important;
+    font-weight: bold;
+}
+
+.custom-range::-webkit-slider-thumb { background: #00a884; }
+.custom-range::-moz-range-thumb { background: #00a884; }
+
+/* كروت الكتب المتقدمة */
+
+.book-card {
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.book-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.06) !important;
+}
+.book-card .preview-book{
+    text-decoration: none;
+}
+.card-thumb-wrapper {
+    min-height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.book-cover-title {
+    letter-spacing: 0.5px;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.15);
+}
+
+/* زر المفضلة العائم الصغير */
+.wishlist-toggle {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(4px);
+    border: none;
+    color: #ffffff;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+}
+.wishlist-toggle.active, .wishlist-toggle:hover {
+    background: #ffffff;
+    color: #ef4444;
+}
+
+/* زر إضافة للسلة */
+.cart-add-btn {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    border: 1px solid #edf2f7;
+    transition: all 0.2s;
+}
+.cart-add-btn:hover {
+    background-color: #00a884 !important;
+    color: #fff !important;
+}
+
+.x-small { font-size: 11px; }
+.cursor-pointer { cursor: pointer; }
+
+@media (min-width: 768px) {
+    .border-end-md { border-inline-end: 1px solid #edf2f7 !important; }
+}
+
+
+/*======== End  page book style css ========*/
+/*======== End  page book-details style css ========*/
+/* .book-details{} */
+.text-teal { color: #00a884; }
+.bg-teal { background-color: #00a884 !important; }
+
+/* لون مخصص للأزرار الأساسية للشراء */
+.btn-teal-dark {
+    background-color: #005a70;
+    border-color: #005a70;
+    transition: background-color 0.2s;
+}
+.btn-teal-dark:hover { background-color: #004556; }
+
+.btn-outline-teal {
+    border-color: #00a884;
+    color: #00a884;
+    transition: all 0.2s;
+}
+.btn-outline-teal:hover {
+    background-color: #00a884;
+    color: #fff;
+}
+
+.bg-success-soft { background-color: #f0fdf4; }
+
+/* غلاف الكتاب الرئيسي الملون الممتد */
+.book-main-cover {
+    box-shadow: 0 10px 25px rgba(20, 83, 45, 0.2) !important;
+}
+
+/* التبويبات الداخلية للوصف */
+.course-tabs .tab-btn {
+    background: none;
+    border: none;
+    padding: 8px 16px;
+    color: #64748b;
+    font-weight: bold;
+    font-size: 14px;
+    white-space: nowrap;
+    cursor: pointer;
+}
+.course-tabs .tab-btn.active {
+    color: #00a884;
+    border-bottom: 3px solid #00a884;
+}
+
+/* شاشات الفيجوال والتلاشي للتبويبات */
+.tab-content-section { display: none; }
+.tab-content-section.active { display: block; animation: fadeIn 0.3s ease-in-out; }
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(4px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* كروت الكتب المقترحة المصغرة والتمرير العرضي */
+.scrollbar-hidden::-webkit-scrollbar { display: none; }
+.scrollbar-hidden { -ms-overflow-style: none; scrollbar-width: none; }
+
+.compact-book-card {
+    transition: transform 0.2s;
+}
+.compact-book-card:hover { transform: translateY(-4px); }
+
+.fav-toggle-btn {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: rgba(255,255,255,0.25);
+    backdrop-filter: blur(4px);
+    border: none;
+    color: #fff;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    cursor: pointer;
+}
+.fav-toggle-btn.active { background: #fff; color: #ef4444; }
+
+.cart-btn {
+    width: 28px;
+    height: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #edf2f7;
+}
+
+.x-small { font-size: 11px; }
+.cursor-pointer { cursor: pointer; }
+
+@media (min-width: 768px) {
+    .border-start-md { border-inline-start: 1px solid #edf2f7 !important; }
+}
+.book-details .container-fluid .title-course-details {
+    padding: 0px 45px;
+}
+.book-details .container-fluid .title-course-details h4 {
+    display: inline-block;
+}
+.book-details .container-fluid .title-course-details a{
+    float: left;
+    text-decoration: none;
+}
+.book-details .slide {
+    height: 240px;
+    margin: 15px 0px;
+}
+
+
+/*======== End  page book-details style css ========*/
+
+/*========start page contant-page-contactus  style css========*/
+/* .contant-page-contactus{
+
+} */
+.contant-page-contactus .header-contact .row .right{
+    padding: 40px;
+}
+.contant-page-contactus .header-contact .right .top-header-contact span{
+    color: #019587;
+    font-size: 20px;
+    font-weight: 400;
+}
+.contant-page-contactus .header-contact .right .top-header-contact h3{
+    text-align: center;
+    font-size: 40px;
+    font-weight: bold;
+    color: #03305a;
+}
+.contant-page-contactus .header-contact .right .top-header-contact p{
+    text-align: center;
+    font-size: 20px;
+    font-weight: 700;
+    color: #01315a;
+}
+.contant-page-contactus .header-contact .right .button-header-contact{
+    text-align: center;
+}
+.contant-page-contactus .header-contact .right .button-header-contact i{
+    color: #019587;
+    font-size: 40px;
+}
+.contant-page-contactus .header-contact .right .button-header-contact h6{
+    font-size: 20px;
+    font-weight: 700;
+}
+.contant-page-contactus .header-contact .right .button-header-contact p{
+    font-size: 18px;
+    color: #033159;
+    font-weight: 600;
+}
+.contant-page-contactus .header-contact .left{
+    background-image:url(../images/acd1.png) ;
+    background-size: 100%;
+    background-repeat: no-repeat;
+    min-height: 400px;
+}
+
+.contant-page-contactus .contant-page-home .left-contant{
+    padding: 20px 20px;
+    background-color: #fbfbfb;
+    border: 1px solid #dbdbdd;
+    border-radius: 25px;
+    text-align: center;
+    margin: 20px 0px;
+}
+.contant-page-contactus .contant-page-home .right-contant{
+    margin: 20px 0px;
+    /* border: 1px solid #dbdbdd;
+    border-radius: 25px; */
+}
+.contant-page-contactus .contant-page-home .right-contant .img-header-contact{
+    text-align: center;
+    margin: 20px;
+    border: 1px solid #dbdbdd;
+    border-radius: 25px;
+}
+.contant-page-contactus .contant-page-home .right-contant .img-header-contact .academy-location-section .text-muted{
+    padding: 0px 70px;
+    font-size: 17px;
+}
+/* غلاف كرت الخريطة */
+.map-card-wrapper {
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    border: 4px solid white; /* إطار أبيض عريض يعطي انطباع اللوحة الفنية */
+}
+
+/* تأثير تفاعلي عند مرور الماوس فوق الخريطة */
+.map-card-wrapper:hover {
+    transform: translateY(-8px); /* يرتفع الكرت لأعلى بنعومة */
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15) !important; /* تزداد الظلال لعمق بصري مذهل */
+}
+
+/* إضفاء فلاتر لونية على الخريطة لتتناسب مع هوية الموقع (اختياري) */
+.map-card-wrapper iframe {
+    filter: grayscale(10%) contrast(105%); /* تقليل الألوان الفاقعة قليلاً لجعلها مريحة للعين ومتناسقة مع الويب */
+}
+/* الكود القديم كان 0.8s (سريع) */
+.custom-fade-in-Right {
+    animation: fadeInRight 1.5s ease-out forwards; /* 💡 قمنا بتغييره إلى 2.5 ثانية ليصبح بطيئاً جداً وناعماً */
+}
+.custom-fade-in-Left {
+    animation: fadeInLeft 1.5s ease-out forwards; /* 💡 قمنا بتغييره إلى 2.5 ثانية ليصبح بطيئاً جداً وناعماً */
+}
+
+.contant-page-contactus .contant-page-home .left-contant:hover{
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    transition: color 0.3s ease;
+}
+.contant-page-contactus .contant-page-home .left-contant .top-header-contact{
+    margin: 10px 0px;
+    text-align: right;
+}
+.contant-page-contactus .contant-page-home .left-contant .top-header-contact h3{
+    color: #22b9ac;
+    margin-bottom: 25px;
+}
+.contant-page-contactus .contant-page-home .left-contant .button-header-contact{
+    text-align: right;
+}
+.contant-page-contactus .contant-page-home .left-contant .button-header-contact form{
+    padding: 10px 37px;
+}
+.contant-page-contactus .contant-page-home .left-contant .button-header-contact form .btn-primary{
+    width: 100%;
+    background-color: #10a89b;
+    border-color: #10a89b;
+}
+.contant-page-contactus .contant-page-home .left-contant .button-header-contact form .mb-3 .massg{
+    margin: 12px;
+}
+.contant-page-contactus .working-hours .row{
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    margin: 20px 0px;
+    border-radius: 19px;
+}
+.contant-page-contactus .working-hours .row .icon-working-hours{
+    background-color: #fefefe;
+    margin: 20px 0px;
+    border-left: 3px solid #002d5d0a;
+}
+.contant-page-contactus .working-hours .row .end{
+    border-left: none;
+}
+.contant-page-contactus .working-hours .row .icon-working-hours .right-working-hours,.left-working-hours{
+    padding: 10px;
+    text-align: center;
+}
+.contant-page-contactus .working-hours .row .icon-working-hours .right-working-hours{
+    text-align: center;
+}
+.contant-page-contactus .working-hours .row .icon-working-hours .right-working-hours p{
+    margin: 2px;
+}
+.contant-page-contactus .working-hours .row .icon-working-hours .right-working-hours a{
+    text-decoration: none;
+    color: #019587;
+    font-weight:bold;
+}
+
+.contant-page-contactus .working-hours .row .icon-working-hours .left-working-hours  i{
+    font-size: 40px;
+    color: #019587;
+    text-align: left;
+}
+.contant-page-contactus .Questions .Questions-contant .right-social-media{
+    text-align: center;
+    padding: 25px 25px;
+    /* border: 1px solid #e3e3e3;
+    border-radius: 30px; */
+    margin: 15px 0%;
+}
+.contant-page-contactus .Questions .Questions-contant .right-social-media .right-social-media h4{
+    color: #01315a;
+}
+.contant-page-contactus .Questions .Questions-contant .right-social-media .right-social-media p{
+    color: #000;
+}
+.contant-page-contactus .Questions .Questions-contant .right-social-media .body-social-media{
+    margin: 30px 0px;
+}
+.contant-page-contactus .Questions .Questions-contant .right-social-media .body-social-media i{
+    font-size: 40px;
+    margin: 20px 10px;
+} 
+.contant-page-contactus .Questions .Questions-contant .right-social-media .footer-social-media{
+    background-color: #001936;
+    border-radius: 15px;
+    padding: 20px 28px;
+}
+
+.contant-page-contactus .Questions .Questions-contant .right-social-media .footer-social-media .footer-social-media-right .cooperation-right{
+    color: white;
+    padding: 40px 0px;
+}
+.contant-page-contactus .Questions .Questions-contant .right-social-media .footer-social-media .footer-social-media-right .cooperation-right a{
+    text-decoration: none;
+}
+.contant-page-contactus .Questions .Questions-contant .right-social-media .footer-social-media .footer-social-media-right .cooperation-right p{
+    margin-bottom: 20px;
+}
+.contant-page-contactus .Questions .Questions-contant .right-social-media .footer-social-media .footer-social-media-right .cooperation-left img{
+    height: auto;
+    width: 100%;
+}
+.contant-page-contactus .Questions .Questions-contant .left-Questions{
+    padding: 25px 10px;
+    border: 1px solid #e3e3e3;
+    border-radius: 30px;
+    margin: 15px 0px;
+}
+.contant-page-contactus .Questions .Questions-contant .left-Questions .title-Questions{
+    text-align: right;
+}
+.contant-page-contactus .Questions .Questions-contant .left-Questions .title-Questions h4{
+    color: #01315a;
+    margin-right: 10px;
+}
+.contant-page-contactus .Questions .Questions-contant .left-Questions .body-Questions .right-Questions a{
+    color: #10a89b;
+    float: left;
+    margin-top: 15px;
+    font-weight: bold;
+}
+.contant-page-contactus .Questions .Questions-contant .left-Questions .body-Questions .right-Questions .accordion .accordion-item h2 .accordion-button{
+    color: #01315a;
+    font-weight: bold;
+}
+.contant-page-contactus .Questions .Questions-contant .left-Questions .body-Questions .right-Questions .accordion-item .accordion-body{
+    color: #000;
+    text-align: justify;
+}
+.contant-page-contactus .Questions .Questions-contant .left-Questions .body-Questions .left-img-Questions{
+    margin: 20px 0px;
+}
+.contant-page-contactus .Questions .Questions-contant .left-Questions .body-Questions .left-img-Questions img {
+    height: auto;
+    width: 100%;
+}
+
+
+
+/*========End page contant-page-contactus  style css========*/
+
+/*========start page questions  style css========*/
+
+.questions .head-questions{
+    background-image: url(../images/q.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 435px;
+    background-size: 100% 100%;
+}
+.questions .head-questions .contant-courses .top-contant-courses{
+    margin: 100px 0px;
+}
+.questions .head-questions .contant-courses .top-contant-courses h3{
+    font-size: 50px;
+    font-weight: bold;
+    color: #02305b;
+}
+.questions .head-questions .contant-courses .top-contant-courses h3 span{
+    color: #10a89b;
+}
+.questions .head-questions .contant-courses .top-contant-courses h5{
+    font-size: 30px;
+    color: #02305b;
+}
+.questions .head-questions .contant-courses .top-contant-courses p{
+    font-size: 25px;
+    color: #10a89b;
+    text-align: justify;
+}
+
+/* الحاوية الكلية وتوزيع الـ Grid للجانبين */
+.faq-page-container {
+    display: grid;
+    grid-template-columns: 320px 1fr; /* مساحة ثابتة للكروت والفوكس على الأسئلة */
+    gap: 40px;
+    padding: 40px;
+    font-family: 'Cairo', sans-serif;
+    background-color: #f8fafc;
+}
+
+/* 1. تنسيقات كروت الجانب الأيمن */
+.faq-sidebar-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+.support-card, .quote-card, .slogan-card {
+    background: #ffffff;
+    border: 1px solid #edf2f7;
+    border-radius: 16px;
+    padding: 25px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.01);
+}
+
+/* كارد تواصل معنا */
+.support-card { text-align: center; }
+.support-img {  height: 200px; margin-bottom: 15px; }
+.support-card h3 { font-size: 25px; color: #02305b; margin: 0 0 10px 0; font-weight: bold; }
+.support-card p { font-size: 20px; color: #02305b; line-height: 1.6; margin-bottom: 20px; }
+.contact-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #00a884;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-size: 18px;
+}
+.contact-btn i{
+    font-size: 20px;
+}
+/* كارد الرسالة المقتبسة */
+.quote-card { background-color: #ffffff; border-left: none; position: relative; }
+.quote-icon { font-size: 45px; color: #00a884; font-family: sans-serif; line-height: 1; height: 30px; }
+.quote-card p {
+    font-size: 18px; 
+    color: #1e293b; 
+    line-height: 1.7; 
+    font-weight: bold; 
+    margin: 0;
+    text-align: justify;
+}
+
+/* كارد الشعار */
+.slogan-card {
+    background: linear-gradient(135deg, #f0fdfa, #ccfbf1);
+    border: none;
+    text-align: center;
+    padding: 20px;
+}
+.slogan-text { font-size: 16px; font-weight: bold; color: #008f70; }
+
+/* 2. تنسيقات قوائم الأسئلة الشائعة بالجانب الأيسر */
+.faq-main-content {
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+.faq-group {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* الترويسة لكل تصنيف سؤالي مع الأيقونة */
+.group-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.group-header h2 { font-size: 18px; color: #0f172a; margin: 0; font-weight: bold; position: relative; }
+.group-header h2::after {
+    content: '';
+    position: absolute;
+    bottom: -6px;
+    right: 0;
+    width: 40px;
+    height: 3px;
+    background-color: #febc12; /* الخط الأصفر أسفل العناوين بالتصميم */
+    border-radius: 2px;
+}
+.group-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    font-size: 16px;
+}
+.icon-blue { background-color: #00a884; }
+.icon-navy { background-color: #1e3a8a; }
+.icon-orange { background-color: #d97706; }
+
+/* هيكل الأكورديون المطور للأسئلة الشائعة */
+.faq-accordion {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 10px;
+}
+.accordion-item {
+    background: #ffffff;
+    border: 1px solid #edf2f7;
+    border-radius: 12px;
+    overflow: hidden;
+}
+.accordion-header {
+    display: flex;
+    align-items: center;
+    padding: 16px 20px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    color: #1e293b;
+    background-color: #ffffff;
+    transition: background-color 0.2s;
+}
+.accordion-header:hover { background-color: #fafafa; }
+.chevron { margin-left: 15px; color: #64748b; font-size: 12px; transition: transform 0.3s; }
+.question-text { flex: 1; }
+
+
+
+
+/*========End page questions  style css========*/
+
+/*========start page cart  style css========*/
+@import url('https://googleapis.com');
+
+.cart .title-cart {
+    padding:15px 0px ;
+}
+.cart .title-cart .icon-cart{
+    background-color: #eef6f5 !important;
+    margin: 0px 15px;
+    height: 70px;
+    width: 70px;
+    text-align: center;
+}
+.cart .title-cart .icon-cart i{
+    font-size: 30px;
+    position: relative;
+    top: -3px;
+    color: #00a884;
+}
+.cart .title-cart h2{
+    font-size: 26px;
+    color: #022f5d;
+}
+
+.btn-success{
+    background-color: #022d59;
+}
+.btn-success:hover{
+    background-color: #10a89b;
+}
+.btn-success:active{
+    background-color: #108b80 !important;
+}
+
+/* لون مخصص لزر إتمام الشراء المطابق للمنصة */
+.btn-teal {
+    background-color: #b39135;
+    border-color: #b39135;
+    font-size: 18px !important;
+    padding: 10px 10px;
+    /* width: 100% ; */
+}
+.btn-teal:hover {
+    background-color: #10a89b;
+    border-color: #10a89b ;
+}
+.btn-teal:active{
+    background-color: #108b80 !important;
+}
+
+.plus-btn,.minus-btn{
+    border: 1px solid #dee2e6;
+    color: #022d59;
+    margin: 0px;
+}
+.plus-btn:hover{
+    background-color: #10a89b;
+    color: white;
+}
+.plus-btn:active{
+    background-color: #10a89b !important;
+    color: white !important;
+}
+.minus-btn:hover{
+    background-color: #10a89b;
+    color: white;
+}
+.minus-btn:active{
+    background-color: #10a89b !important;
+    color: white !important;
+}
+
+.text-success .bi-award,.bi-headset,.bi-arrow-counterclockwise,.bi-shield-check{
+    font-size: 30px;
+}
+
+
+.cursor-pointer {
+    cursor: pointer;
+}
+
+.x-small {
+    font-size: 11px;
+}
+
+/* فواصل مخصصة لشريط الضمانات في شاشات الكومبيوتر */
+@media (min-width: 768px) {
+    .border-end-md {
+        border-inline-end: 1px solid #edf2f7 !important;
+    }
+}
+/*========End page cart  style css========*/
+
+/*========start page wishlist  style css========*/
+
+.wishlist .title-wishlist .icon-wishlist{
+    background-color: #eef6f5 !important;
+    margin: 0px 15px;
+    text-align: center;
+}
+.wishlist .title-wishlist .icon-wishlist i{
+    font-size: 30px;
+    color: #00a884;
+}
+
+.wishlist .title-wishlist h2{
+    font-size: 26px;
+    color: #022c5c !important;
+}
+
+.wishlist .card ul li .special{
+    color: #008f70;
+}
+.filter{
+    border-color: #022f5d;
+    color: #022f5d;
+}
+.filter:hover{
+    background-color: #00a884;
+    color: white;
+}
+.filter:active{
+    background-color: #108b80 !important;
+}
+
+.icon-trash{
+    border-color: #dee2e6;
+    color: #022f5d;
+    width: 130px;
+}
+.icon-trash:hover{
+    background-color: #00a884;
+    color: white;
+    border-color: #00a884;
+}
+.icon-trash:active{
+    background-color: #b19036 !important;
+    border-color: #b19036 !important;
+}
+
+/*========end page wishlist  style css========*/
+
+
