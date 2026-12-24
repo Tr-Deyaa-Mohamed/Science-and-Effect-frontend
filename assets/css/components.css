@@ -261,3 +261,140 @@ font-size: 20px;
 /* end footer  */ 
 
 
+
+
+/* =========================================================
+   ALAMA WA ATHAR — Navbar & Footer refresh (v1)
+   Brand palette: #c12026 #704335 #10a89b #012d5d #b59233
+   ========================================================= */
+
+.se-navbar {
+  position: relative;
+  z-index: 1030;
+  padding: 10px 0;
+  background: #fff !important;
+  border-bottom: 1px solid rgba(1, 45, 93, .08);
+  box-shadow: 0 5px 22px rgba(1, 45, 93, .055);
+}
+.se-navbar__container { min-height: 76px; }
+.se-navbar__brand { display: flex; align-items: center; margin: 0 0 0 26px; padding: 0; }
+.se-navbar__brand img { display: block; width: auto; height: 62px; max-width: 190px; object-fit: contain; }
+.se-navbar__content { align-items: center; justify-content: space-between; gap: 18px; }
+.se-navbar__links { align-items: center; gap: 3px; }
+.se-navbar__links .nav-link {
+  position: relative;
+  padding: 12px 10px;
+  color: #26384b;
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: color .2s ease;
+}
+.se-navbar__links .nav-link::after {
+  position: absolute;
+  right: 10px;
+  bottom: 5px;
+  width: 0;
+  height: 2px;
+  content: "";
+  background: #10a89b;
+  border-radius: 2px;
+  transition: width .2s ease;
+}
+.se-navbar__links .nav-link:hover,
+.se-navbar__links .nav-link:focus { color: #012d5d; }
+.se-navbar__links .nav-link:hover::after,
+.se-navbar__links .nav-link:focus::after { width: calc(100% - 20px); }
+.se-navbar__actions { display: flex; align-items: center; gap: 14px; }
+.se-navbar__icons { display: flex; align-items: center; gap: 7px; }
+.se-navbar__icons a {
+  display: inline-flex;
+  width: 38px;
+  height: 38px;
+  align-items: center;
+  justify-content: center;
+  color: #012d5d;
+  text-decoration: none;
+  background: #f5f8fa;
+  border: 1px solid #e6edf1;
+  border-radius: 11px;
+  transition: .2s ease;
+}
+.se-navbar__icons a:hover { color: #10a89b; border-color: #10a89b; background: #fff; }
+.se-navbar__icons i { font-size: 17px; }
+.se-navbar__auth { display: flex; align-items: center; gap: 8px; }
+.se-btn {
+  display: inline-flex;
+  min-height: 40px;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 15px;
+  border: 1px solid #012d5d;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: .2s ease;
+}
+.se-btn--outline { color: #012d5d; background: #fff; }
+.se-btn--outline:hover { color: #fff; background: #012d5d; }
+.se-btn--primary { color: #fff; background: #10a89b; border-color: #10a89b; }
+.se-btn--primary:hover { color: #fff; background: #0b8f84; border-color: #0b8f84; }
+.se-navbar__toggler { border-color: rgba(1,45,93,.2); border-radius: 10px; }
+
+/* Footer */
+.se-footer {
+  margin-top: 55px;
+  padding: 48px 0 0;
+  color: #fff;
+  background: #012d5d;
+}
+.se-footer__main {
+  display: grid;
+  grid-template-columns: 1.45fr .85fr .85fr 1.15fr;
+  gap: 38px;
+  padding-bottom: 38px;
+}
+.se-footer__brand img { display: block; width: auto; max-width: 190px; height: 70px; object-fit: contain; margin-bottom: 17px; }
+.se-footer__brand p,
+.se-footer__newsletter p { max-width: 340px; color: rgba(255,255,255,.78); font-size: 14px; line-height: 1.9; }
+.se-footer__contact { display: grid; gap: 11px; margin-top: 20px; }
+.se-footer__contact a,
+.se-footer__contact span { display: flex; align-items: center; gap: 10px; color: rgba(255,255,255,.9); font-size: 13px; text-decoration: none; }
+.se-footer__contact i { color: #10a89b; font-size: 16px; }
+.se-footer__column,
+.se-footer__newsletter { display: flex; flex-direction: column; align-items: flex-start; gap: 13px; }
+.se-footer__column h2,
+.se-footer__newsletter h2 { margin: 5px 0 8px; color: #fff; font-size: 17px; font-weight: 700; }
+.se-footer__column h2::after,
+.se-footer__newsletter h2::after { display: block; width: 34px; height: 2px; margin-top: 12px; content: ""; background: #b59233; border-radius: 2px; }
+.se-footer__column a { color: rgba(255,255,255,.78); font-size: 14px; text-decoration: none; transition: color .2s ease, transform .2s ease; }
+.se-footer__column a:hover { color: #fff; transform: translateX(-3px); }
+.se-footer__newsletter p { margin: 0; }
+.se-footer__contact-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 10px 14px;
+  color: #fff;
+  background: #10a89b;
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background .2s ease;
+}
+.se-footer__contact-link:hover { color: #fff; background: #0b8f84; }
+.se-footer__social { display: flex; gap: 9px; margin-top: 4px; }
+.se-footer__social a { display: inline-flex; width: 36px; height: 36px; align-items: center; justify-content: center; color: #fff; border: 1px solid rgba(255,255,255,.25); border-radius: 9px; text-decoration: none; transition: .2s ease; }
+.se-footer__social a:hover { color: #012d5d; background: #fff; }
+.se-footer__bottom {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 17px 0;
+  color: rgba(255,255,255,.72);
+  border-top: 1px solid rgba(255,255,255,.14);
+  font-size: 12px;
+}
