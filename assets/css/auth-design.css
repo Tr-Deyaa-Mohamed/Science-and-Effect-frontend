@@ -301,3 +301,225 @@
   .login .left .opicety .poster{max-width:390px}
   .login .left .opicety .poster .po-a{padding:12px 14px}
 }
+
+
+/* Registration page: wider form, balanced two-column fields, and a quieter footer. */
+.register{
+  direction:rtl;
+  text-align:right;
+  background:#f4f7f9;
+  padding:24px 0 18px;
+}
+.register>.container{max-width:1360px}
+.register>.container>.row{
+  display:grid;
+  grid-template-columns:minmax(0,1.2fr) minmax(340px,.8fr);
+  gap:26px;
+  align-items:stretch;
+  margin:0;
+}
+.register>.container>.row>section{
+  width:auto;
+  min-width:0;
+  margin:0;
+}
+.register .right{
+  padding:28px 38px;
+  background:#fff;
+  border:1px solid #e8edf1;
+  border-radius:22px;
+  box-shadow:0 14px 45px rgba(1,45,93,.07);
+}
+.register .right .backpage{margin:0 0 12px}
+.register .right .style-detelis{
+  margin:0;
+  padding:18px 0 8px;
+}
+.register .right .style-detelis .title-form{margin-bottom:20px}
+.register .right .style-detelis .title-form h3{
+  color:#012d5d;
+  font-size:30px;
+  font-weight:900;
+  line-height:1.45;
+}
+.register .right .style-detelis .title-form h5{
+  color:#718092;
+  font-size:15px;
+  line-height:1.8;
+}
+.register .right .style-detelis .tab-option-login{
+  display:flex;
+  gap:10px;
+  margin:18px 0 22px;
+  padding:5px;
+  background:#f1f5f7;
+  border-radius:13px;
+}
+.register .right .style-detelis .tab-option-login li{flex:1;min-width:0}
+.register .right .style-detelis .tab-option-login li button{
+  width:100%;
+  min-height:48px;
+  padding:10px 12px;
+  border:1px solid transparent;
+  border-radius:10px;
+  color:#526477;
+  font-weight:800;
+  white-space:normal;
+}
+.register .right .style-detelis .tab-option-login li button.active{
+  background:#fff;
+  color:#012d5d;
+  border-color:#e7edf1;
+  box-shadow:0 3px 12px rgba(1,45,93,.07);
+}
+.register .right .style-detelis .tab-content form{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  column-gap:18px;
+  row-gap:2px;
+  align-items:start;
+}
+.register .right .style-detelis .tab-content form>.mb-3,
+.register .right .style-detelis .tab-content form>.md-3,
+.register .right .style-detelis .tab-content form>.input-group{
+  min-width:0;
+  margin-bottom:16px!important;
+}
+.register .right .style-detelis .tab-content form> .mb-3:has(.form-check),
+.register .right .style-detelis .tab-content form>textarea,
+.register .right .style-detelis .tab-content form>.input-group:has(input[type="file"]),
+.register .right .style-detelis .tab-content form> .mb-3:has(textarea),
+.register .right .style-detelis .tab-content form>a.btn-primary{
+  grid-column:1/-1;
+}
+.register .right .style-detelis form label{
+  display:block;
+  float:none;
+  margin-bottom:7px;
+  color:#26394c;
+  font-size:14px;
+  font-weight:800;
+  text-align:right;
+}
+.register .right .style-detelis form input:not([type="checkbox"]),
+.register .right .style-detelis form select,
+.register .right .style-detelis form textarea{
+  width:100%;
+  min-height:49px;
+  padding:10px 14px;
+  border:1px solid #e2e8ee;
+  border-radius:10px;
+  text-align:right;
+  font-family:inherit;
+  box-sizing:border-box;
+}
+.register .right .style-detelis form input:focus,
+.register .right .style-detelis form select:focus,
+.register .right .style-detelis form textarea:focus{
+  border-color:#10a89b;
+  box-shadow:0 0 0 3px rgba(16,168,155,.1);
+}
+.register .right .style-detelis form .input-group{flex-wrap:nowrap}
+.register .right .style-detelis form .input-group .input-group-text{
+  min-width:48px;
+  justify-content:center;
+  border-color:#e2e8ee;
+  border-radius:10px 0 0 10px;
+}
+.register .right .style-detelis form .input-group .form-control{min-width:0}
+.register .right .style-detelis form .form-check{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  min-height:28px;
+}
+.register .right .style-detelis form .form-check-input{
+  flex:0 0 auto;
+  margin:0;
+}
+.register .right .style-detelis form .form-check-label{
+  margin:0;
+  font-weight:600;
+  line-height:1.8;
+}
+.register .right .style-detelis form>a.btn-primary{
+  display:block;
+  width:100%;
+  min-height:52px;
+  padding:13px;
+  border:0;
+  border-radius:10px;
+  background:#10a89b;
+  color:#fff;
+  font-weight:800;
+  text-align:center;
+}
+.register .right .style-detelis form>a.btn-primary:hover{background:#078d83}
+.register .left{
+  min-height:760px;
+  margin:0;
+  padding:0;
+  border-radius:22px;
+  overflow:hidden;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+.register .left .opicety{width:100%;padding:34px 24px}
+.register .left .opicety .contact{max-width:440px;margin:10px auto 28px;text-align:center}
+.register .left .opicety .poster{
+  width:100%;
+  max-width:390px;
+  margin:0 auto;
+  display:grid;
+  gap:12px;
+}
+.register .left .opicety .poster .po-a{
+  display:flex;
+  flex-direction:row;
+  direction:rtl;
+  align-items:center;
+  justify-content:center;
+  gap:14px;
+  min-height:78px;
+  padding:12px 16px;
+}
+.register .left .opicety .poster .po-a .img-icon{flex:0 0 46px;width:46px;margin:0}
+.register .left .opicety .poster .po-a .text{flex:0 1 auto;min-width:0;margin:0;text-align:right}
+.register .left .opicety .poster .po-a .text h5{margin:0 0 4px}
+.register .left .opicety .poster .po-a .text p{margin:0;line-height:1.55}
+.register .footer-register{padding:0;background:#fff;border-top:1px solid #edf1f4}
+.register .footer-register .footer-register-butoon{display:none!important}
+.register .footer-register .footer-register-propriety{margin:0;padding:16px 0}
+.register .footer-register .propriety-register-text h6{
+  margin:0 0 8px;
+  color:#718092;
+  font-size:13px;
+  font-weight:600;
+}
+.register .footer-register .propriety-register-text span{
+  display:inline-block;
+  margin:0 3px;
+  color:#8995a2;
+  font-size:12px;
+}
+@media(max-width:991px){
+  .register>.container>.row{grid-template-columns:minmax(0,1.1fr) minmax(280px,.9fr);gap:18px}
+  .register .right{padding:24px}
+  .register .left{min-height:720px}
+}
+@media(max-width:767px){
+  .register{padding:12px 0}
+  .register>.container>.row{grid-template-columns:1fr;gap:16px}
+  .register .right{padding:20px 16px;border-radius:18px}
+  .register .right .style-detelis{padding:14px 0 6px}
+  .register .right .style-detelis .title-form h3{font-size:25px}
+  .register .right .style-detelis .tab-content form{grid-template-columns:1fr;row-gap:0}
+  .register .right .style-detelis .tab-content form>*{grid-column:1/-1}
+  .register .right .style-detelis form input:not([type="checkbox"]),
+  .register .right .style-detelis form select{min-height:50px}
+  .register .left{min-height:620px;border-radius:18px}
+  .register .left .opicety{padding:24px 14px}
+  .register .left .opicety .poster{max-width:390px}
+  .register .footer-register .footer-register-propriety{padding:12px 0}
+}
