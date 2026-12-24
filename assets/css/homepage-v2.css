@@ -73,3 +73,48 @@ html{scroll-behavior:smooth}body{font-family:'Tajawal',sans-serif!important;colo
 .se-slider--clean .se-slider__progress span{display:block!important;height:100%!important;background:#10a89b!important}
 @media(max-width:767.98px){.se-slider--clean{height:540px!important;min-height:540px!important}.se-slider--clean .se-slide__inner{min-height:540px!important;padding:35px 18px 95px!important}.se-slider--clean .se-slide__content{width:100%!important}.se-slider--clean .se-slide__shade{background:linear-gradient(90deg,rgba(1,25,48,.58),rgba(1,35,66,.82))!important}.se-slider--clean .se-slide h1,.se-slider--clean .se-slide h2{font-size:clamp(36px,9vw,49px)!important}.se-slider--clean .se-slide__content>p{font-size:16px!important}.se-slider--clean .se-slider__controls{bottom:18px!important}}
 @media(prefers-reduced-motion:reduce){.se-slider--clean .se-slide{transition:none!important}}
+
+
+/* Slider refinement: preserve photo detail while keeping copy readable */
+.se-slider--clean .se-slide__image{
+  object-position:center center!important;
+}
+.se-slider--clean .se-slide__shade{
+  background:linear-gradient(90deg,
+    rgba(1,25,48,.06) 0%,
+    rgba(1,25,48,.12) 34%,
+    rgba(1,31,59,.68) 57%,
+    rgba(1,35,66,.94) 100%)!important;
+}
+.se-slider--clean .se-slide__content{
+  width:min(610px,58%)!important;
+  margin-right:0!important;
+  padding:25px 28px 25px 0!important;
+}
+.se-slider--clean .se-slide__eyebrow{
+  text-shadow:0 1px 8px rgba(0,0,0,.18);
+}
+.se-slider--clean .se-slide h1,
+.se-slider--clean .se-slide h2,
+.se-slider--clean .se-slide__content>p{
+  text-shadow:0 2px 14px rgba(0,0,0,.2);
+}
+@media(min-width:768px){
+  .se-slider--clean .se-slide__shade{
+    background:linear-gradient(90deg,
+      rgba(1,25,48,.02) 0%,
+      rgba(1,25,48,.08) 36%,
+      rgba(1,31,59,.76) 59%,
+      rgba(1,35,66,.96) 100%)!important;
+  }
+}
+@media(max-width:767.98px){
+  .se-slider--clean .se-slide__image{object-position:center center!important}
+  .se-slider--clean .se-slide__shade{
+    background:linear-gradient(90deg,rgba(1,25,48,.46),rgba(1,35,66,.82))!important;
+  }
+  .se-slider--clean .se-slide__content{
+    width:100%!important;
+    padding:18px 0!important;
+  }
+}
