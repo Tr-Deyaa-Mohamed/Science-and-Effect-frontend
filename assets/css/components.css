@@ -417,3 +417,32 @@ font-size: 20px;
   height: 40px;
   font-size: 18px;
 }
+
+
+/* Footer columns: align all sections to one top baseline */
+.se-footer__main {
+  align-items: start;
+}
+.se-footer__brand,
+.se-footer__column,
+.se-footer__newsletter {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  align-self: start;
+}
+.se-footer__brand > a {
+  display: inline-flex;
+  align-items: flex-start;
+  min-height: 100px;
+}
+.se-footer__brand img {
+  margin: 0 0 17px;
+}
+.se-footer__column h2,
+.se-footer__newsletter h2 {
+  margin-top: 0;
+}
+.se-footer__brand p {
+  margin-top: 0;
+}
