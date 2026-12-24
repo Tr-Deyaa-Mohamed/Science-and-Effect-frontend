@@ -118,3 +118,78 @@ html{scroll-behavior:smooth}body{font-family:'Tajawal',sans-serif!important;colo
     padding:18px 0!important;
   }
 }
+
+
+/* Final hero layout: distinct photo area + readable copy panel */
+.se-slider--clean{
+  height:600px!important;
+  min-height:600px!important;
+  background:#012d5d!important;
+}
+.se-slider--clean .se-slide__image{
+  inset:0 auto 0 0!important;
+  width:68%!important;
+  height:100%!important;
+  object-fit:cover!important;
+  object-position:center 38%!important;
+}
+.se-slider--clean .se-slide__shade{
+  inset:0!important;
+  background:linear-gradient(90deg,
+    rgba(1,45,93,0) 0%,
+    rgba(1,45,93,.02) 34%,
+    rgba(1,45,93,.28) 48%,
+    rgba(1,45,93,.88) 62%,
+    #012d5d 72%,
+    #012d5d 100%)!important;
+}
+.se-slider--clean .se-slide__inner{
+  min-height:600px!important;
+  justify-content:flex-start!important;
+  padding:42px 24px 92px!important;
+}
+.se-slider--clean .se-slide__content{
+  width:48%!important;
+  max-width:550px!important;
+  margin:0!important;
+  padding:20px 0 20px 22px!important;
+}
+.se-slider--clean .se-slide__eyebrow{margin-bottom:8px!important}
+.se-slider--clean .se-slide h1,
+.se-slider--clean .se-slide h2{
+  font-size:clamp(39px,4.4vw,58px)!important;
+  line-height:1.32!important;
+}
+.se-slider--clean .se-slide__content>p{
+  max-width:510px!important;
+  font-size:18px!important;
+  line-height:1.9!important;
+}
+@media(max-width:767.98px){
+  .se-slider--clean{height:570px!important;min-height:570px!important}
+  .se-slider--clean .se-slide__image{
+    inset:0!important;width:100%!important;height:100%!important;
+    object-position:center center!important;
+  }
+  .se-slider--clean .se-slide__shade{
+    background:linear-gradient(180deg,
+      rgba(1,35,66,.28) 0%,
+      rgba(1,35,66,.62) 35%,
+      rgba(1,35,66,.94) 100%)!important;
+  }
+  .se-slider--clean .se-slide__inner{
+    min-height:570px!important;padding:38px 20px 90px!important;
+    align-items:flex-end!important;
+  }
+  .se-slider--clean .se-slide__content{
+    width:100%!important;max-width:100%!important;padding:18px 0!important;
+  }
+  .se-slider--clean .se-slide h1,
+  .se-slider--clean .se-slide h2{
+    font-size:clamp(34px,8.5vw,46px)!important;margin:12px 0!important;
+  }
+  .se-slider--clean .se-slide__content>p{
+    font-size:15px!important;line-height:1.8!important;
+  }
+  .se-slider--clean .se-slide__actions{gap:9px!important;margin-top:20px!important}
+}
