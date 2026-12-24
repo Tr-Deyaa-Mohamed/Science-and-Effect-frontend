@@ -198,3 +198,42 @@
  .login .footer-login .icon-login-footer{transition:none}
  .login .footer-login .icon-login-footer:hover{transform:none}
 }
+
+
+/* Tighten feature icon/text grouping in the login visual panel only. */
+.login .left .opicety .poster .po-a{
+  display:flex;
+  flex-direction:row;
+  direction:rtl;
+  align-items:center;
+  justify-content:flex-start;
+  gap:12px;
+  padding:13px 16px;
+}
+.login .left .opicety .poster .po-a .img-icon{
+  order:0;
+  flex:0 0 46px;
+  width:46px;
+  margin:0!important;
+  padding:0!important;
+  float:none!important;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+.login .left .opicety .poster .po-a .img-icon i{
+  width:46px;
+  height:46px;
+  margin:0!important;
+}
+.login .left .opicety .poster .po-a .text{
+  order:1;
+  flex:1 1 auto;
+  min-width:0;
+  margin:0!important;
+  padding:0!important;
+  float:none!important;
+  text-align:right;
+}
+.login .left .opicety .poster .po-a .text h5{margin:0 0 4px}
+.login .left .opicety .poster .po-a .text p{margin:0;line-height:1.55}
