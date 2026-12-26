@@ -684,3 +684,78 @@ font-size: 20px;
   border-color: #b59233 !important;
   box-shadow: 0 0 0 4px rgba(181,146,51,.22), 0 8px 24px rgba(1,45,93,.2);
 }
+
+
+/* Final footer brand arrangement: logo, description, compact contact details */
+.se-footer__brand-intro {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  justify-content: flex-start !important;
+  gap: 8px !important;
+  min-height: 0 !important;
+  margin: 0 0 13px !important;
+}
+.se-footer__brand-intro > a {
+  flex: 0 0 auto !important;
+  min-height: 0 !important;
+  margin: 0 !important;
+}
+.se-footer__brand-intro img {
+  width: auto !important;
+  max-width: 165px !important;
+  height: 62px !important;
+  object-fit: contain;
+  object-position: right center;
+}
+.se-footer__brand-intro p {
+  max-width: 290px !important;
+  margin: 0 !important;
+  font-size: 13px !important;
+  line-height: 1.75 !important;
+}
+.se-footer__brand .se-footer__contact {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  gap: 7px !important;
+  margin: 0 !important;
+}
+.se-footer__brand .se-footer__contact a,
+.se-footer__brand .se-footer__contact > span {
+  min-height: 24px;
+  gap: 8px !important;
+  font-size: 12px !important;
+  line-height: 1.55 !important;
+}
+.se-footer__brand .se-footer__contact i {
+  flex: 0 0 16px;
+  width: 16px;
+  text-align: center;
+}
+.se-footer__bottom > span:last-child {
+  font-weight: 700;
+  color: rgba(255,255,255,.9);
+  letter-spacing: .1px;
+}
+
+/* Gold back-to-top state keeps its arrow white */
+.se-back-to-top:hover,
+.se-back-to-top:focus,
+.se-back-to-top:focus-visible,
+.se-back-to-top:active,
+.se-back-to-top.is-visible:focus {
+  color: #fff !important;
+  background: #b59233 !important;
+  border-color: #b59233 !important;
+  box-shadow: 0 0 0 4px rgba(181,146,51,.22), 0 8px 24px rgba(1,45,93,.2);
+}
+.se-back-to-top:hover i,
+.se-back-to-top:focus i,
+.se-back-to-top:focus-visible i,
+.se-back-to-top:active i {
+  color: #fff !important;
+}
+@media (max-width: 575.98px) {
+  .se-footer__brand-intro p { max-width: 100% !important; }
+}
