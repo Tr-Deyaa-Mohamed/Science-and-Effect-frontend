@@ -807,3 +807,121 @@
   .login .footer-login .icon-login-footer:hover,
   .register .footer-register .icon-register-footer:hover{transform:none}
 }
+
+
+/* Reference-matched feature cards inside the authentication image panel */
+.login .left .poster,
+.register .left .poster{
+  display:flex !important;
+  flex-direction:column !important;
+  width:min(100%, 350px) !important;
+  gap:14px !important;
+  margin:0 auto !important;
+}
+.login .left .poster .po-a,
+.register .left .poster .po-a{
+  box-sizing:border-box !important;
+  display:flex !important;
+  flex-direction:row-reverse !important;
+  align-items:center !important;
+  justify-content:flex-start !important;
+  gap:15px !important;
+  width:100% !important;
+  min-height:96px !important;
+  margin:0 !important;
+  padding:14px 16px !important;
+  text-align:right !important;
+  background:rgba(76,190,181,.20) !important;
+  border:1px solid rgba(224,255,252,.13) !important;
+  border-radius:17px !important;
+  box-shadow:0 8px 22px rgba(0,35,55,.09) !important;
+  backdrop-filter:blur(9px) saturate(115%) !important;
+  -webkit-backdrop-filter:blur(9px) saturate(115%) !important;
+  transition:transform .22s ease,background .22s ease,border-color .22s ease !important;
+}
+.login .left .poster .po-a:hover,
+.register .left .poster .po-a:hover{
+  transform:translateY(-2px) !important;
+  background:rgba(76,190,181,.27) !important;
+  border-color:rgba(255,255,255,.24) !important;
+}
+.login .left .poster .po-a .img-icon,
+.register .left .poster .po-a .img-icon{
+  flex:0 0 62px !important;
+  display:flex !important;
+  align-items:center !important;
+  justify-content:center !important;
+  width:62px !important;
+  height:62px !important;
+  margin:0 !important;
+}
+.login .left .poster .po-a .img-icon i,
+.register .left .poster .po-a .img-icon i{
+  display:flex !important;
+  align-items:center !important;
+  justify-content:center !important;
+  width:62px !important;
+  height:62px !important;
+  margin:0 !important;
+  color:#fff !important;
+  font-size:27px !important;
+  line-height:1 !important;
+  border:0 !important;
+  border-radius:13px !important;
+  box-shadow:0 5px 14px rgba(0,0,0,.10) !important;
+}
+.login .left .poster .po-a:nth-child(1) .img-icon i,
+.register .left .poster .po-a:nth-child(1) .img-icon i{
+  background:#b59233 !important;
+}
+.login .left .poster .po-a:nth-child(2) .img-icon i,
+.register .left .poster .po-a:nth-child(2) .img-icon i{
+  background:#10a89b !important;
+}
+.login .left .poster .po-a:nth-child(3) .img-icon i,
+.register .left .poster .po-a:nth-child(3) .img-icon i{
+  background:#7660df !important;
+}
+.login .left .poster .po-a .text,
+.register .left .poster .po-a .text{
+  flex:1 1 auto !important;
+  min-width:0 !important;
+  margin:0 !important;
+  padding:0 !important;
+}
+.login .left .poster .po-a .text h5,
+.register .left .poster .po-a .text h5{
+  margin:0 0 5px !important;
+  color:#fff !important;
+  font-size:17px !important;
+  font-weight:800 !important;
+  line-height:1.4 !important;
+}
+.login .left .poster .po-a .text p,
+.register .left .poster .po-a .text p{
+  margin:0 !important;
+  color:rgba(255,255,255,.86) !important;
+  font-size:13px !important;
+  font-weight:500 !important;
+  line-height:1.65 !important;
+}
+@media(max-width:767px){
+  .login .left .poster,
+  .register .left .poster{width:min(100%, 390px) !important;gap:11px !important}
+  .login .left .poster .po-a,
+  .register .left .poster .po-a{min-height:84px !important;padding:11px 13px !important}
+  .login .left .poster .po-a .img-icon,
+  .register .left .poster .po-a .img-icon,
+  .login .left .poster .po-a .img-icon i,
+  .register .left .poster .po-a .img-icon i{width:54px !important;height:54px !important;flex-basis:54px !important}
+  .login .left .poster .po-a .text h5,
+  .register .left .poster .po-a .text h5{font-size:15px !important}
+  .login .left .poster .po-a .text p,
+  .register .left .poster .po-a .text p{font-size:12px !important}
+}
+@media(prefers-reduced-motion:reduce){
+  .login .left .poster .po-a,
+  .register .left .poster .po-a{transition:none !important}
+  .login .left .poster .po-a:hover,
+  .register .left .poster .po-a:hover{transform:none !important}
+}
