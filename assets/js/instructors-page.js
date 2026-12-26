@@ -16,7 +16,7 @@
     cards.forEach(card=>{
       const text=(card.dataset.search||card.textContent).toLocaleLowerCase('ar');
       const ok=text.includes(q)
-        &&(!specialty.value||card.dataset.specialty===specialty.value)
+        &&(!specialty.value||(card.dataset.specialty||'').split('|').includes(specialty.value))
         &&(!experience.value||card.dataset.experience===experience.value)
         &&(!language.value||card.dataset.language===language.value);
       card.hidden=!ok;
