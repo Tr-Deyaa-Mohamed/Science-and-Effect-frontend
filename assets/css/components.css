@@ -573,3 +573,114 @@ font-size: 20px;
 @media (max-width: 767.98px) {
   .se-footer__brand img { max-width: 150px !important; height: 56px !important; }
 }
+
+
+/* Footer layout refinement — four balanced columns */
+.se-footer__main {
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  align-items: start !important;
+  gap: 30px !important;
+}
+.se-footer__brand-intro {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 66px;
+  margin: 0 0 17px;
+}
+.se-footer__brand-intro > a {
+  display: flex !important;
+  flex: 0 0 104px;
+  align-items: center !important;
+  justify-content: flex-start;
+  min-height: 0 !important;
+  margin: 0 !important;
+}
+.se-footer__brand-intro img {
+  display: block;
+  width: 104px !important;
+  max-width: 104px !important;
+  height: 58px !important;
+  object-fit: contain;
+  object-position: right center;
+  margin: 0 !important;
+}
+.se-footer__brand-intro p {
+  flex: 1;
+  min-width: 0;
+  margin: 0 !important;
+  color: rgba(255,255,255,.82);
+  font-size: 12px;
+  line-height: 1.8;
+}
+.se-footer__brand .se-footer__contact {
+  gap: 12px;
+  margin-top: 0;
+}
+.se-footer__brand .se-footer__contact a,
+.se-footer__brand .se-footer__contact span {
+  overflow-wrap: anywhere;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.se-footer__column,
+.se-footer__newsletter {
+  gap: 13px !important;
+}
+.se-footer__column h2,
+.se-footer__newsletter h2 {
+  min-height: 43px;
+  margin: 0 0 3px !important;
+  line-height: 1.55;
+}
+.se-footer__column a {
+  display: block;
+  min-height: 25px;
+  line-height: 1.7;
+}
+.se-footer__newsletter p {
+  min-height: 48px;
+  font-size: 13px;
+  line-height: 1.8;
+}
+.se-footer__newsletter .se-footer__contact-link {
+  align-self: flex-start;
+  margin-top: 1px;
+}
+.se-footer__social {
+  margin-top: 5px;
+}
+@media (max-width: 991.98px) {
+  .se-footer__main {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    column-gap: 34px !important;
+    row-gap: 34px !important;
+  }
+}
+@media (max-width: 575.98px) {
+  .se-footer__main {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 28px !important;
+  }
+  .se-footer__brand-intro {
+    max-width: 420px;
+  }
+  .se-footer__column h2,
+  .se-footer__newsletter h2 {
+    min-height: 0;
+  }
+  .se-footer__newsletter p {
+    min-height: 0;
+  }
+}
+
+/* Back-to-top: retain green normally, switch to brand gold on interaction */
+.se-back-to-top:hover,
+.se-back-to-top:focus,
+.se-back-to-top:focus-visible,
+.se-back-to-top:active {
+  color: #012d5d !important;
+  background: #b59233 !important;
+  border-color: #b59233 !important;
+  box-shadow: 0 0 0 4px rgba(181,146,51,.22), 0 8px 24px rgba(1,45,93,.2);
+}
