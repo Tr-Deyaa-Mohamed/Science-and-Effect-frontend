@@ -145,3 +145,15 @@
 @media(max-width:767.98px){.se-trainer-profile__skills,.se-trainer-profile__credentials{grid-template-columns:1fr}}
 
 #trainerEmptyState[hidden]{display:none!important}
+
+/* Compact trainer card layout */
+.se-instructors-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),360px));justify-content:center;gap:22px}
+.se-trainer-card__visual{height:215px}
+.se-trainer-card__body{padding:18px 19px 16px}
+.se-trainer-card h3{margin-top:11px;font-size:22px}
+.se-trainer-card__bio{min-height:0;margin:10px 0;font-size:11px;line-height:1.8}
+.se-trainer-card__tags{gap:6px}
+.se-trainer-card__tags span{padding:5px 8px;font-size:9px}
+.se-trainer-card__facts{margin-top:13px;padding:10px 0}
+.se-trainer-card__footer{margin-top:12px;font-size:11px}
+@media(max-width:767.98px){.se-instructors-grid{grid-template-columns:minmax(0,390px)}.se-trainer-card__visual{height:205px}}
