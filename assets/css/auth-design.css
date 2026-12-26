@@ -523,3 +523,95 @@
   .register .left .opicety .poster{max-width:390px}
   .register .footer-register .footer-register-propriety{padding:12px 0}
 }
+
+
+/* Shared auth visual panel: asymmetric book-cover silhouette and teal/navy glass treatment */
+.login .left,
+.register .left {
+  border-radius: 18px 142px 18px 142px !important;
+  background-image:
+    linear-gradient(145deg,
+      rgba(0, 103, 98, .84) 0%,
+      rgba(0, 76, 83, .86) 34%,
+      rgba(1, 45, 93, .91) 72%,
+      rgba(16, 168, 155, .76) 100%),
+    url('../images/img-login2.jpg') !important;
+  background-size: cover !important;
+  background-position: center !important;
+}
+.register .left {
+  background-image:
+    linear-gradient(145deg,
+      rgba(0, 103, 98, .84) 0%,
+      rgba(0, 76, 83, .86) 34%,
+      rgba(1, 45, 93, .91) 72%,
+      rgba(16, 168, 155, .76) 100%),
+    url('../images/img-login.png') !important;
+}
+.login .left .opicety,
+.register .left .opicety {
+  position: relative;
+  z-index: 1;
+}
+.login .left .opicety .contact img,
+.register .left .opicety .contact img {
+  max-width: 190px;
+  height: 88px;
+  margin-bottom: 20px;
+}
+.login .left .opicety .contact .title,
+.register .left .opicety .contact .title {
+  color: #d0ad43 !important;
+}
+.login .left .opicety .poster .po-a,
+.register .left .opicety .poster .po-a {
+  background: rgba(255,255,255,.105) !important;
+  border: 1px solid rgba(255,255,255,.13) !important;
+  border-radius: 17px !important;
+  box-shadow: 0 8px 24px rgba(0,25,50,.08);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+.login .left .opicety .poster .po-a .img-icon i,
+.register .left .opicety .poster .po-a .img-icon i {
+  color: #fff !important;
+  border-radius: 12px !important;
+  box-shadow: 0 5px 14px rgba(0,0,0,.10);
+}
+.login .left .opicety .poster .po-a:nth-child(1) .img-icon i,
+.register .left .opicety .poster .po-a:nth-child(1) .img-icon i {
+  background: #b59233 !important;
+}
+.login .left .opicety .poster .po-a:nth-child(2) .img-icon i,
+.register .left .opicety .poster .po-a:nth-child(2) .img-icon i {
+  background: #10a89b !important;
+}
+.login .left .opicety .poster .po-a:nth-child(3) .img-icon i,
+.register .left .opicety .poster .po-a:nth-child(3) .img-icon i {
+  background: #7660df !important;
+}
+.login .left .opicety .poster .po-a:nth-child(4) .img-icon i,
+.register .left .opicety .poster .po-a:nth-child(4) .img-icon i {
+  background: #c12026 !important;
+}
+.login .left .opicety .poster .po-a .text h5,
+.register .left .opicety .poster .po-a .text h5 {
+  color: #fff !important;
+}
+.login .left .opicety .poster .po-a .text p,
+.register .left .opicety .poster .po-a .text p {
+  color: rgba(255,255,255,.82) !important;
+}
+@media(max-width:767px) {
+  .login .left,
+  .register .left {
+    border-radius: 18px 76px 18px 76px !important;
+  }
+}
+@media(prefers-reduced-motion:reduce) {
+  .login .left .opicety .poster .po-a,
+  .register .left .opicety .poster .po-a {
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+}
