@@ -143,3 +143,5 @@
 .se-trainer-profile__contact h3{margin:12px 0 6px;color:#fff;font-size:18px;font-weight:900}
 .se-trainer-profile__contact p{color:rgba(255,255,255,.75);font-size:12px;line-height:1.9}
 @media(max-width:767.98px){.se-trainer-profile__skills,.se-trainer-profile__credentials{grid-template-columns:1fr}}
+
+#trainerEmptyState[hidden]{display:none!important}
