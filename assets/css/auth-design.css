@@ -925,3 +925,85 @@
   .login .left .poster .po-a:hover,
   .register .left .poster .po-a:hover{transform:none !important}
 }
+
+
+/* Homepage-inspired auth feature cards: distinct cards, refined spacing and icon colors */
+.login .footer-login .footer-login-butoon,
+.register .footer-register .footer-register-butoon{
+  align-items:stretch;
+  gap:18px !important;
+}
+.login .footer-login .icon-login-footer,
+.register .footer-register .icon-register-footer{
+  position:relative;
+  isolation:isolate;
+  min-height:124px !important;
+  padding:21px 20px !important;
+  gap:15px !important;
+  background:#fff !important;
+  border:1px solid #e8eef2 !important;
+  border-radius:18px !important;
+  box-shadow:0 6px 20px rgba(1,45,93,.055) !important;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease !important;
+}
+.login .footer-login .icon-login-footer::before,
+.register .footer-register .icon-register-footer::before{content:none !important}
+.login .footer-login .icon-login-footer::after,
+.register .footer-register .icon-register-footer::after{
+  content:"";
+  position:absolute;
+  z-index:-1;
+  width:100px;height:100px;
+  left:-38px;bottom:-55px;
+  border-radius:50%;
+  background:rgba(16,168,155,.055);
+}
+.login .footer-login .icon-login-footer:hover,
+.register .footer-register .icon-register-footer:hover{
+  transform:translateY(-4px) !important;
+  border-color:rgba(16,168,155,.32) !important;
+  box-shadow:0 13px 28px rgba(1,45,93,.095) !important;
+}
+.login .footer-login .login-footer-left,
+.register .footer-register .register-footer-left{
+  flex:0 0 52px !important;
+  width:52px !important;height:52px !important;
+  border-radius:15px !important;
+  background:#e8f7f5 !important;color:#0b978d !important;
+}
+.login .footer-login .login-footer-left i,
+.register .footer-register .register-footer-left i{font-size:23px !important}
+.login .footer-login .icon-login-footer:nth-child(2) .login-footer-left,
+.register .footer-register .icon-register-footer:nth-child(2) .register-footer-left{background:#fbf5e7 !important;color:#a98225 !important}
+.login .footer-login .icon-login-footer:nth-child(3) .login-footer-left,
+.register .footer-register .icon-register-footer:nth-child(3) .register-footer-left{background:#edf1f8 !important;color:#234a78 !important}
+.login .footer-login .icon-login-footer:nth-child(4) .login-footer-left,
+.register .footer-register .icon-register-footer:nth-child(4) .register-footer-left{background:#f9eeee !important;color:#b52a31 !important}
+.login .footer-login .login-footer-right h6:first-child,
+.register .footer-register .register-footer-right h6:first-child{
+  margin:0 0 6px !important;
+  color:#012d5d !important;
+  font-size:19px !important;
+  line-height:1.45 !important;
+  font-weight:800 !important;
+}
+.login .footer-login .login-footer-right h6:last-child,
+.register .footer-register .register-footer-right h6:last-child{
+  margin:0 !important;
+  color:#718092 !important;
+  font-size:12px !important;
+  line-height:1.7 !important;
+  font-weight:500 !important;
+}
+@media(max-width:575px){
+ .login .footer-login .footer-login-butoon,
+ .register .footer-register .footer-register-butoon{gap:11px !important}
+ .login .footer-login .icon-login-footer,
+ .register .footer-register .icon-register-footer{min-height:104px !important;padding:14px 11px !important;gap:8px !important;border-radius:15px !important}
+ .login .footer-login .login-footer-left,
+ .register .footer-register .register-footer-left{flex-basis:39px !important;width:39px !important;height:39px !important;border-radius:11px !important}
+ .login .footer-login .login-footer-right h6:first-child,
+ .register .footer-register .register-footer-right h6:first-child{font-size:15px !important}
+ .login .footer-login .login-footer-right h6:last-child,
+ .register .footer-register .register-footer-right h6:last-child{font-size:11px !important}
+}
