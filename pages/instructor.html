@@ -1,49 +1,156 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Science-and-Effect-contact-us  </title>
-    
-    <!-- استدعاء بوتستراب أولاً ثم ملفاتك -->
-    <link rel="stylesheet" href="/assets/css/bootstrap.rtl.min.css">
-    <link rel="stylesheet" href="/assets/css/bootstrap-icons.min.css">
-    <link rel="stylesheet" href="../assets/css/animate.min.css">
-    <!-- استدعاء ملفاتك -->
-    <link rel="stylesheet" href="/assets/css/components.css">
-    <link rel="stylesheet" href="/assets/css/responsive.css">
-    <link rel="stylesheet" href="/assets/css/main.css">
-    <link rel="stylesheet" href="../assets/css/pages.css">
-    
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="تعرّف على مدربي علماً وأثر وتخصصاتهم ومساراتهم التدريبية.">
+  <title>مدربو علماً وأثر | علماً وأثر</title>
+  <link rel="stylesheet" href="/assets/css/bootstrap.rtl.min.css">
+  <link rel="stylesheet" href="/assets/css/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/responsive.css">
+  <link rel="stylesheet" href="/assets/css/main.css">
+  <link rel="stylesheet" href="/assets/css/homepage-v2.css">
+  <link rel="stylesheet" href="/assets/css/instructors-page.css">
 </head>
 <body>
+  <div id="navbar-include"></div>
 
-<div id="navbar-include"></div>
+  <main class="se-instructors-page">
+    <section class="se-instructors-hero">
+      <div class="container">
+        <div class="se-instructors-hero__grid">
+          <div class="se-instructors-hero__copy">
+            <span class="se-instructors-kicker"><i class="bi bi-mortarboard-fill"></i> فريق التدريب في علماً وأثر</span>
+            <h1>خبرة توجّهك، <span>وعلم يفتح لك الطريق</span></h1>
+            <p>تعرّف على المدربين المشاركين في علماً وأثر، واكتشف تخصصاتهم ومساراتهم التدريبية، واختر المجال الأقرب لهدفك.</p>
+            <div class="se-instructors-hero__actions">
+              <a class="se-instructors-btn se-instructors-btn--primary" href="#trainer-directory">تصفّح المدربين <i class="bi bi-arrow-down"></i></a>
+              <a class="se-instructors-btn se-instructors-btn--ghost" href="/pages/contact-us.html">استفسر عن مدرب <i class="bi bi-chat-dots"></i></a>
+            </div>
+            <div class="se-instructors-hero__note"><i class="bi bi-patch-check-fill"></i><span>نعرض هنا ملفات المدربين المنضمين إلى فريق علماً وأثر فقط.</span></div>
+          </div>
+          <div class="se-instructors-hero__visual">
+            <div class="se-instructors-hero__photo">
+              <img src="/assets/images/gn1.png" alt="صورة من مجتمع علماً وأثر التعليمي">
+            </div>
+            <div class="se-instructors-photo-tag"><span><i class="bi bi-lightbulb-fill"></i></span><div><strong>تعلّم بخطوات واضحة</strong><small>مع مجتمع يدعم تطورك</small></div></div>
+            <div class="se-instructors-hero__orbit se-instructors-hero__orbit--one"></div>
+            <div class="se-instructors-hero__orbit se-instructors-hero__orbit--two"></div>
+          </div>
+        </div>
+      </div>
+      <div class="se-instructors-hero__bottom"></div>
+    </section>
 
+    <section class="se-instructors-stats" aria-label="إحصائيات فريق التدريب">
+      <div class="container">
+        <div class="se-instructors-stats__grid">
+          <article class="se-instructors-stat"><span class="se-instructors-stat__icon"><i class="bi bi-person-video3"></i></span><div><strong>—</strong><b>مدرب ضمن الفريق</b></div></article>
+          <article class="se-instructors-stat"><span class="se-instructors-stat__icon se-instructors-stat__icon--gold"><i class="bi bi-people-fill"></i></span><div><strong>—</strong><b>متعلم</b></div></article>
+          <article class="se-instructors-stat"><span class="se-instructors-stat__icon se-instructors-stat__icon--navy"><i class="bi bi-journal-check"></i></span><div><strong>—</strong><b>كورس تم تدريسه</b></div></article>
+        </div>
+        <p class="se-instructors-stats__note">تُعرض الأرقام بعد اعتماد بيانات المدربين وربط إحصائيات المنصة.</p>
+      </div>
+    </section>
 
-<h3>instructor</h3>
+    <section class="se-instructors-directory" id="trainer-directory">
+      <div class="container">
+        <header class="se-instructors-section-head">
+          <span class="se-instructors-kicker"><i class="bi bi-people"></i> دليل المدربين</span>
+          <h2>اختار المدرب المناسب <span>لهدفك</span></h2>
+          <p>ابحث بالاسم أو حدّد التخصص ومستوى الخبرة واللغة للوصول إلى المدرب المناسب.</p>
+        </header>
 
+        <div class="se-instructors-filters" role="search" aria-label="تصفية المدربين">
+          <label class="se-instructors-search">
+            <span>ابحث عن مدرب</span>
+            <div><i class="bi bi-search"></i><input id="trainerSearch" type="search" placeholder="اكتب اسم المدرب أو التخصص" autocomplete="off"></div>
+          </label>
+          <label>
+            <span>التخصص</span>
+            <select id="trainerSpecialty">
+              <option value="">كل التخصصات</option>
+              <option value="برمجة وتطوير الويب">برمجة وتطوير الويب</option>
+              <option value="التصميم الجرافيكي">التصميم الجرافيكي</option>
+              <option value="مهارات الكمبيوتر">مهارات الكمبيوتر</option>
+              <option value="التنمية البشرية">التنمية البشرية</option>
+              <option value="العمل الحر">العمل الحر</option>
+            </select>
+          </label>
+          <label>
+            <span>مستوى الخبرة</span>
+            <select id="trainerExperience">
+              <option value="">كل المستويات</option>
+              <option value="مبتدئ">مبتدئ</option>
+              <option value="متوسط">متوسط</option>
+              <option value="متقدم">متقدم</option>
+            </select>
+          </label>
+          <label>
+            <span>اللغة</span>
+            <select id="trainerLanguage">
+              <option value="">كل اللغات</option>
+              <option value="العربية">العربية</option>
+              <option value="الإنجليزية">الإنجليزية</option>
+              <option value="العربية والإنجليزية">العربية والإنجليزية</option>
+            </select>
+          </label>
+          <button class="se-instructors-reset" id="resetTrainerFilters" type="button"><i class="bi bi-arrow-counterclockwise"></i> إعادة ضبط</button>
+        </div>
 
+        <div class="se-instructors-results-head">
+          <div><h3>مدربو علماً وأثر</h3><p>ملفات تعريفية للمدربين المشاركين في الأكاديمية</p></div>
+          <span class="se-instructors-results-count" id="trainerResultsCount">بانتظار نشر الملفات</span>
+        </div>
 
+        <div class="se-instructors-empty" id="trainerEmptyState">
+          <div class="se-instructors-empty__art">
+            <span class="se-instructors-empty__circle"><i class="bi bi-person-lines-fill"></i></span>
+            <i class="bi bi-search se-instructors-empty__search"></i>
+            <i class="bi bi-stars se-instructors-empty__spark"></i>
+          </div>
+          <span class="se-instructors-empty__eyebrow">ملفات المدربين</span>
+          <h3>قريبًا هتتعرف على فريقنا</h3>
+          <p>نعمل على تجهيز الملفات التعريفية للمدربين المشاركين في علماً وأثر، لتشمل الصورة والتخصص والخبرات واللغات والكورسات التي يقدمها كل مدرب.</p>
+          <a href="/pages/contact-us.html" class="se-instructors-btn se-instructors-btn--primary">اسألنا عن مدرب <i class="bi bi-arrow-left"></i></a>
+        </div>
 
+        <div class="se-instructors-grid" id="trainerGrid" aria-live="polite"></div>
+      </div>
+    </section>
 
+    <section class="se-instructors-specialties">
+      <div class="container">
+        <div class="se-instructors-specialties__intro">
+          <span class="se-instructors-kicker"><i class="bi bi-compass"></i> مجالات التعلّم</span>
+          <h2>مجالات متنوعة، <span>وخطوة أقرب لهدفك</span></h2>
+          <p>مسارات الأكاديمية التي يمكن استكشاف المدربين من خلالها.</p>
+        </div>
+        <div class="se-instructors-specialty-grid">
+          <a href="/pages/courses.html"><i class="bi bi-code-slash"></i><span><b>البرمجة وتطوير الويب</b><small>من الأساسيات إلى بناء المشاريع</small></span><i class="bi bi-arrow-up-left"></i></a>
+          <a href="/pages/courses.html"><i class="bi bi-palette"></i><span><b>التصميم الجرافيكي</b><small>مهارات التصميم والإبداع البصري</small></span><i class="bi bi-arrow-up-left"></i></a>
+          <a href="/pages/courses.html"><i class="bi bi-laptop"></i><span><b>مهارات الكمبيوتر</b><small>مهارات رقمية وتطبيقية</small></span><i class="bi bi-arrow-up-left"></i></a>
+          <a href="/pages/courses.html"><i class="bi bi-graph-up-arrow"></i><span><b>التنمية البشرية</b><small>تطوير المهارات الشخصية والعملية</small></span><i class="bi bi-arrow-up-left"></i></a>
+        </div>
+      </div>
+    </section>
 
+    <section class="se-instructors-join">
+      <div class="container">
+        <div class="se-instructors-join__box">
+          <div><span>معًا نصنع أثرًا</span><h2>هل أنت من مدربي علماً وأثر؟</h2><p>قريبًا ستتمكن من استعراض ملفك التدريبي ومجالاتك والكورسات التي تقدمها من خلال هذه الصفحة.</p></div>
+          <a href="/pages/contact-us.html" class="se-instructors-btn se-instructors-btn--light">تواصل مع الأكاديمية <i class="bi bi-arrow-left"></i></a>
+          <i class="bi bi-mortarboard se-instructors-join__watermark"></i>
+        </div>
+      </div>
+    </section>
+  </main>
 
-
-
-
-
-
-
-
-
-
-<div id="footer-include"></div>
-
-    <!-- استدعاء جافاسكريبت بوتستراب (Bundle تشمل Popper.js تلقائياً) -->
-    <script src="/assets/js/bootstrap.bundle.min.js"></script>
-    <!-- ملفات الجافاسكريبت الخاصة بك -->
-    <script src="/assets/js/include.js"></script>
-    <script src="/assets/js/main.js"></script>
+  <div id="footer-include"></div>
+  <script src="/assets/js/bootstrap.bundle.min.js"></script>
+  <script src="/assets/js/include.js"></script>
+  <script src="/assets/js/main.js"></script>
+  <script src="/assets/js/instructors-page.js"></script>
 </body>
 </html>
