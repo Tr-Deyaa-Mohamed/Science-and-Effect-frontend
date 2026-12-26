@@ -98,3 +98,32 @@
 @media(max-width:767.98px){.se-instructors-hero{padding:50px 0 70px}.se-instructors-hero__grid{grid-template-columns:1fr;gap:35px}.se-instructors-hero__copy{order:1}.se-instructors-hero__visual{order:2;width:min(88%,420px);height:320px}.se-instructors-hero__photo{inset:0 22px 0 22px;border-radius:28px 88px 28px 28px}.se-instructors-hero h1{font-size:clamp(35px,8vw,48px)}.se-instructors-hero__copy>p{font-size:15px}.se-instructors-stats__grid{grid-template-columns:1fr;gap:8px;padding:14px}.se-instructors-stat{justify-content:flex-start;padding:10px 12px}.se-instructors-stat+.se-instructors-stat{border-right:0;border-top:1px solid var(--ip-line)}.se-instructors-stat__icon{width:42px;height:42px;flex-basis:42px}.se-instructors-stat strong{font-size:21px}.se-instructors-directory,.se-instructors-specialties{padding:52px 0}.se-instructors-filters{grid-template-columns:1fr 1fr;padding:13px}.se-instructors-search{grid-column:1/-1}.se-instructors-reset{grid-column:1/-1}.se-instructors-results-head{align-items:flex-start}.se-instructors-results-count{white-space:nowrap}.se-instructors-empty{min-height:280px;padding:28px 17px}.se-instructors-empty h3{font-size:20px}.se-instructors-specialty-grid{grid-template-columns:1fr 1fr}.se-instructors-join{padding-bottom:50px}.se-instructors-join__box{align-items:flex-start;flex-direction:column;padding:27px 22px}.se-instructors-join__box h2{font-size:21px}}
 @media(max-width:420px){.se-instructors-filters{grid-template-columns:1fr}.se-instructors-search,.se-instructors-reset{grid-column:auto}.se-instructors-specialty-grid{grid-template-columns:1fr}.se-instructors-hero__visual{height:280px}.se-instructors-photo-tag{right:-8px;bottom:15px}}
 @media(prefers-reduced-motion:reduce){.se-instructors-page *{transition:none!important}}
+
+/* Featured trainer card — Coach Deyaa */
+.se-trainer-card{display:block;overflow:hidden;color:var(--ip-ink);background:#fff;border:1px solid #e4ebf0;border-radius:22px;box-shadow:0 12px 34px rgba(1,45,93,.07);transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+.se-trainer-card:hover{color:var(--ip-ink);transform:translateY(-7px);border-color:#a9ded7;box-shadow:0 22px 48px rgba(1,45,93,.13)}
+.se-trainer-card__visual{position:relative;height:270px;overflow:hidden;background:linear-gradient(145deg,#e9f5f3,#dce6ee)}
+.se-trainer-card__visual:after{position:absolute;inset:45% 0 0;content:"";background:linear-gradient(0deg,rgba(1,35,68,.55),transparent)}
+.se-trainer-card__visual img{width:100%;height:100%;object-fit:cover;object-position:center 24%;transition:transform .45s ease}
+.se-trainer-card:hover .se-trainer-card__visual img{transform:scale(1.045)}
+.se-trainer-card__status{position:absolute;z-index:1;right:16px;top:16px;display:flex;align-items:center;gap:7px;padding:8px 12px;color:#fff;background:rgba(1,45,93,.84);border:1px solid rgba(255,255,255,.24);border-radius:30px;font-size:10px;font-weight:800;backdrop-filter:blur(8px)}
+.se-trainer-card__status i{color:#77dfd4}
+.se-trainer-card__arrow{position:absolute;z-index:2;left:15px;bottom:14px;display:grid;width:39px;height:39px;place-items:center;color:var(--ip-navy);background:#fff;border-radius:12px;font-size:17px;transition:background .2s,color .2s}
+.se-trainer-card:hover .se-trainer-card__arrow{color:#fff;background:var(--ip-teal)}
+.se-trainer-card__body{padding:22px 22px 18px}
+.se-trainer-card__topline{display:flex;align-items:center;justify-content:space-between;gap:8px;color:#718091;font-size:10px;font-weight:800}
+.se-trainer-card__level{display:inline-flex;align-items:center;gap:5px;padding:6px 9px;color:#92701d;background:#fbf6e9;border-radius:20px;white-space:nowrap}
+.se-trainer-card h3{margin:15px 0 1px;color:var(--ip-navy);font-size:25px;font-weight:900}
+.se-trainer-card__latin{margin:0;color:#8a98a5;font-size:11px;direction:ltr;text-align:right}
+.se-trainer-card__bio{min-height:52px;margin:13px 0;color:#647587;font-size:12px;line-height:1.9}
+.se-trainer-card__tags{display:flex;flex-wrap:wrap;gap:7px}
+.se-trainer-card__tags span{padding:6px 10px;color:#087f77;background:#eaf7f5;border:1px solid #d8f0ec;border-radius:7px;font-size:10px;font-weight:800}
+.se-trainer-card__facts{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:18px;padding:13px 0;border-top:1px solid #edf1f4;border-bottom:1px solid #edf1f4}
+.se-trainer-card__facts>span{display:grid;grid-template-columns:24px 1fr;align-items:center;column-gap:5px}
+.se-trainer-card__facts i{grid-row:span 2;color:var(--ip-teal);font-size:17px}
+.se-trainer-card__facts b{color:#3d5265;font-size:10px}
+.se-trainer-card__facts small{color:#9aa5af;font-size:9px}
+.se-trainer-card__footer{display:flex;align-items:center;justify-content:space-between;margin-top:15px;color:var(--ip-navy);font-size:12px;font-weight:900}
+.se-trainer-card__footer i{color:var(--ip-teal);font-size:17px;transition:transform .2s}
+.se-trainer-card:hover .se-trainer-card__footer i{transform:translateX(-5px)}
+@media(max-width:767.98px){.se-trainer-card{max-width:430px;margin-inline:auto}.se-trainer-card__visual{height:250px}}
