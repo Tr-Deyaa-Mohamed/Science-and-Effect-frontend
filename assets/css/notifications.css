@@ -1,0 +1,42 @@
+/* Notifications page — Alama w Athar */
+.se-notifications-page{font-family:'Tajawal',sans-serif;color:#18344d;padding:42px 0 72px;min-height:65vh;background:linear-gradient(180deg,#f7fafb 0%,#fff 55%)}
+.se-notifications-page .container{max-width:1160px}
+.se-notifications-hero{position:relative;overflow:hidden;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:30px 34px;margin-bottom:26px;border-radius:22px;background:linear-gradient(115deg,#012d5d 0%,#06486a 58%,#10a89b 120%);color:#fff;box-shadow:0 14px 34px rgba(1,45,93,.12)}
+.se-notifications-hero:after{content:"";position:absolute;width:230px;height:230px;border:1px solid rgba(255,255,255,.12);border-radius:50%;inset-inline-start:-75px;top:-115px;box-shadow:0 0 0 25px rgba(255,255,255,.035),0 0 0 55px rgba(255,255,255,.025)}
+.se-notifications-hero__copy,.se-notifications-hero__mark{position:relative;z-index:1}
+.se-notifications-hero__eyebrow{display:inline-flex;align-items:center;gap:7px;color:#bcece5;font-size:13px;font-weight:700;margin-bottom:8px}
+.se-notifications-hero h1{font-size:clamp(25px,3vw,34px);font-weight:900;margin:0 0 7px;line-height:1.35}
+.se-notifications-hero p{margin:0;color:rgba(255,255,255,.82);font-size:15px;line-height:1.8}
+.se-notifications-hero__mark{width:82px;height:82px;flex:0 0 82px;display:grid;place-items:center;border-radius:24px;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.2);font-size:34px;color:#fff}
+.se-notifications-panel{background:#fff;border:1px solid #e9eff2;border-radius:20px;box-shadow:0 8px 28px rgba(1,45,93,.055);overflow:hidden}
+.se-notifications-toolbar{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:20px 24px;border-bottom:1px solid #edf1f3}
+.se-notifications-toolbar__title{display:flex;align-items:center;gap:10px;font-size:17px;font-weight:900;color:#123b5e}
+.se-notifications-count{display:inline-grid;place-items:center;min-width:25px;height:25px;padding:0 7px;border-radius:20px;background:#e8f6f4;color:#078b80;font-size:12px;font-weight:800}
+.se-notifications-actions{display:flex;align-items:center;gap:10px}
+.se-notifications-markall{border:0;background:transparent;color:#078b80;font:700 14px 'Tajawal',sans-serif;padding:9px 12px;border-radius:10px;transition:.2s}
+.se-notifications-markall:hover{background:#edf8f6;color:#056e67}
+.se-notifications-filter{display:flex;gap:8px;flex-wrap:wrap;padding:17px 24px 8px}
+.se-notifications-filter button{border:1px solid #e5ecef;background:#fff;color:#647789;border-radius:999px;padding:8px 17px;font:700 13px 'Tajawal',sans-serif;transition:.2s}
+.se-notifications-filter button:hover{border-color:#10a89b;color:#078b80}
+.se-notifications-filter button.is-active{background:#012d5d;border-color:#012d5d;color:#fff;box-shadow:0 4px 10px rgba(1,45,93,.13)}
+.se-notifications-list{padding:8px 24px 22px}
+.se-notifications-day{font-size:13px;font-weight:800;color:#8a9aa7;margin:18px 0 9px}
+.se-notification{position:relative;display:flex;align-items:flex-start;gap:15px;padding:17px 16px;margin-bottom:10px;border:1px solid #edf1f3;border-radius:15px;background:#fff;transition:border-color .2s,background .2s,transform .2s}
+.se-notification:hover{border-color:#d5e9e6;background:#fcfefe;transform:translateY(-1px)}
+.se-notification.is-unread{background:#f6fbfa;border-color:#dcefeb}
+.se-notification__icon{width:46px;height:46px;flex:0 0 46px;display:grid;place-items:center;border-radius:14px;font-size:20px}
+.se-notification__icon--course{background:#e9f3fb;color:#246a9a}.se-notification__icon--success{background:#e8f7f1;color:#16865e}.se-notification__icon--event{background:#fff4e5;color:#b7791f}.se-notification__icon--system{background:#f1edfb;color:#7055a5}
+.se-notification__content{min-width:0;flex:1}
+.se-notification__top{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-bottom:4px}
+.se-notification__title{margin:0;color:#173b59;font-size:16px;font-weight:900;line-height:1.5}
+.se-notification__dot{width:7px;height:7px;border-radius:50%;background:#10a89b;display:inline-block}
+.se-notification__text{margin:0;color:#687b8b;font-size:14px;line-height:1.85}
+.se-notification__meta{display:flex;align-items:center;gap:12px;margin-top:9px;color:#9aa8b2;font-size:12px;font-weight:600}
+.se-notification__link{color:#078b80;text-decoration:none;font-weight:800}.se-notification__link:hover{color:#056e67;text-decoration:underline}
+.se-notification__read{border:0;background:transparent;color:#8a9aa7;padding:6px;border-radius:8px;line-height:1;transition:.2s}
+.se-notification__read:hover{background:#e8f6f4;color:#078b80}
+.se-notification[hidden],.se-notifications-day[hidden]{display:none!important}
+.se-notifications-empty{display:none;text-align:center;padding:52px 20px;color:#81919d}
+.se-notifications-empty.is-visible{display:block}.se-notifications-empty i{display:block;font-size:38px;color:#b6c9d0;margin-bottom:12px}.se-notifications-empty h3{font-size:18px;color:#31536c;font-weight:800}.se-notifications-empty p{font-size:14px;margin:0}
+@media(max-width:767.98px){.se-notifications-page{padding:25px 0 48px}.se-notifications-hero{padding:24px 22px;border-radius:18px}.se-notifications-hero__mark{width:64px;height:64px;flex-basis:64px;border-radius:19px;font-size:27px}.se-notifications-toolbar{align-items:flex-start;flex-direction:column;padding:18px}.se-notifications-actions{width:100%;justify-content:space-between}.se-notifications-filter{padding:14px 16px 5px;gap:7px}.se-notifications-filter button{padding:8px 13px}.se-notifications-list{padding:5px 14px 17px}.se-notification{gap:11px;padding:14px 12px}.se-notification__icon{width:40px;height:40px;flex-basis:40px;border-radius:12px;font-size:18px}.se-notification__title{font-size:15px}.se-notification__text{font-size:13px}.se-notifications-hero p{font-size:14px}}
+@media(max-width:420px){.se-notifications-hero__mark{display:none}.se-notification{gap:9px}.se-notification__meta{gap:8px;flex-wrap:wrap}}
