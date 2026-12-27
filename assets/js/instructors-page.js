@@ -1,6 +1,7 @@
 (function(){
   'use strict';
   const search=document.getElementById('trainerSearch');
+  const heroSearch=document.getElementById('trainerHeroSearch');
   const specialty=document.getElementById('trainerSpecialty');
   const experience=document.getElementById('trainerExperience');
   const language=document.getElementById('trainerLanguage');
@@ -27,6 +28,8 @@
     else{count.textContent=visible+' مدرب';}
   }
   [search,specialty,experience,language].forEach(el=>el&&el.addEventListener('input',filterTrainers));
+  if(heroSearch)heroSearch.addEventListener('input',()=>{search.value=heroSearch.value;filterTrainers();});
+  if(search)search.addEventListener('input',()=>{if(heroSearch)heroSearch.value=search.value;});
   if(reset)reset.addEventListener('click',()=>{
     search.value='';specialty.value='';experience.value='';language.value='';filterTrainers();
   });
