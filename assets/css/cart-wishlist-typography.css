@@ -1,0 +1,88 @@
+/* Shared typography refinement for cart and wishlist.
+   Typography only: preserves the existing layout, spacing and component order. */
+.cart,
+.wishlist {
+  font-family: 'Tajawal', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+.cart *:not(i):not([class*="fa"]),
+.wishlist *:not(i):not([class*="fa"]) {
+  font-family: inherit;
+}
+
+.cart h2,
+.wishlist h2 {
+  font-size: 26px;
+  font-weight: 800;
+  line-height: 1.45;
+}
+
+.cart h5,
+.wishlist h5 {
+  font-size: 19px;
+  font-weight: 800;
+  line-height: 1.5;
+}
+
+.cart h6,
+.wishlist h6 {
+  font-weight: 700;
+  line-height: 1.55;
+}
+
+.cart p,
+.wishlist p,
+.cart li,
+.wishlist li,
+.cart label,
+.wishlist label,
+.cart .form-control,
+.wishlist .form-control,
+.cart .form-select,
+.wishlist .form-select,
+.cart button,
+.wishlist button {
+  line-height: 1.65;
+}
+
+.cart .course-cart-item h6,
+.wishlist .course-card h6 {
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.cart .small,
+.wishlist .small,
+.cart .x-small,
+.wishlist .x-small {
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.cart .btn,
+.wishlist .btn,
+.cart input,
+.wishlist input,
+.cart select,
+.wishlist select {
+  font-family: inherit;
+}
+
+@media (max-width: 575.98px) {
+  .cart h2,
+  .wishlist h2 {
+    font-size: 23px;
+  }
+
+  .cart h5,
+  .wishlist h5 {
+    font-size: 18px;
+  }
+
+  .cart .course-cart-item h6,
+  .wishlist .course-card h6 {
+    font-size: 15px;
+  }
+}
