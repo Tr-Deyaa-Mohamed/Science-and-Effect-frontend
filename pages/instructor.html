@@ -17,42 +17,55 @@
   <div id="navbar-include"></div>
 
   <main class="se-instructors-page">
-    <section class="se-instructors-hero">
+    <section class="se-instructors-hero se-instructors-hero--reference">
       <div class="container">
         <div class="se-instructors-hero__grid">
+          <div class="se-instructors-hero__visual" aria-label="لقطات من التدريب في علماً وأثر">
+            <div class="se-instructors-collage__glow"></div>
+            <div class="se-instructors-collage__main">
+              <img src="/assets/images/instractor/d-u.png" alt="المدرب ضياء محمد أثناء التدريب">
+              <span class="se-instructors-collage__live"><i></i> بيئة تدريب تفاعلية</span>
+            </div>
+            <div class="se-instructors-collage__panel se-instructors-collage__panel--top">
+              <img src="/assets/images/instractor/2.jpg" alt="لقطة من التدريب والتوجيه" loading="lazy">
+              <span><i class="bi bi-easel2-fill"></i> تدريب عملي</span>
+            </div>
+            <div class="se-instructors-collage__panel se-instructors-collage__panel--bottom">
+              <img src="/assets/images/gn1.png" alt="من مجتمع علماً وأثر التعليمي" loading="lazy">
+              <span><i class="bi bi-people-fill"></i> مجتمع يتعلّم</span>
+            </div>
+            <div class="se-instructors-collage__panel se-instructors-collage__panel--side">
+              <img src="/assets/images/instractor/a.png" alt="مدرب يشرح للمتدربين" loading="lazy">
+            </div>
+            <div class="se-instructors-collage__float se-instructors-collage__float--feedback"><i class="bi bi-chat-square-text-fill"></i><span><b>تواصل مباشر</b><small>مع فريق التدريب</small></span></div>
+            <div class="se-instructors-collage__float se-instructors-collage__float--idea"><i class="bi bi-lightbulb-fill"></i><span><b>تعلّم بخطوات واضحة</b><small>مع دعم وتوجيه</small></span></div>
+            <span class="se-instructors-collage__spark se-instructors-collage__spark--one">✦</span>
+            <span class="se-instructors-collage__spark se-instructors-collage__spark--two">✧</span>
+          </div>
           <div class="se-instructors-hero__copy">
             <span class="se-instructors-kicker"><i class="bi bi-mortarboard-fill"></i> فريق التدريب في علماً وأثر</span>
             <h1>خبرة توجّهك، <span>وعلم يفتح لك الطريق</span></h1>
             <p>تعرّف على المدربين المشاركين في علماً وأثر، واكتشف تخصصاتهم ومساراتهم التدريبية، واختر المجال الأقرب لهدفك.</p>
+            <label class="se-instructors-hero__search">
+              <i class="bi bi-search"></i>
+              <input id="trainerHeroSearch" type="search" placeholder="ابحث عن تخصص، مدرب، أو مجال..." aria-label="ابحث عن مدرب أو تخصص">
+              <i class="bi bi-chevron-down"></i>
+            </label>
             <div class="se-instructors-hero__actions">
               <a class="se-instructors-btn se-instructors-btn--primary" href="#trainer-directory">تصفّح المدربين <i class="bi bi-arrow-down"></i></a>
-              <a class="se-instructors-btn se-instructors-btn--ghost" href="/pages/contact-us.html">استفسر عن مدرب <i class="bi bi-chat-dots"></i></a>
+              <a class="se-instructors-btn se-instructors-btn--ghost" href="/pages/contact-us.html"><i class="bi bi-chat-dots"></i> استفسر عن مدرب</a>
             </div>
-            <div class="se-instructors-hero__note"><i class="bi bi-patch-check-fill"></i><span>نعرض هنا ملفات المدربين المنضمين إلى فريق علماً وأثر فقط.</span></div>
-          </div>
-          <div class="se-instructors-hero__visual">
-            <div class="se-instructors-hero__photo">
-              <img src="/assets/images/gn1.png" alt="صورة من مجتمع علماً وأثر التعليمي">
+            <div class="se-instructors-hero__note"><i class="bi bi-patch-check-fill"></i><span>نحرص على تقديم أفضل المدربين في فريق علماً وأثر</span></div>
+            <div class="se-instructors-hero__proof">
+              <span><i class="bi bi-patch-check-fill"></i> ملفات تعريفية</span>
+              <span><i class="bi bi-mortarboard-fill"></i> تخصصات متنوعة</span>
+              <span><i class="bi bi-people-fill"></i> تعلّم وتوجيه</span>
+              <span><i class="bi bi-stars"></i> أثر مستمر</span>
             </div>
-            <div class="se-instructors-photo-tag"><span><i class="bi bi-lightbulb-fill"></i></span><div><strong>تعلّم بخطوات واضحة</strong><small>مع مجتمع يدعم تطورك</small></div></div>
-            <div class="se-instructors-hero__orbit se-instructors-hero__orbit--one"></div>
-            <div class="se-instructors-hero__orbit se-instructors-hero__orbit--two"></div>
           </div>
         </div>
       </div>
-      <div class="se-instructors-hero__bottom"></div>
-    </section>
-
-    <section class="se-instructors-stats" aria-label="إحصائيات فريق التدريب">
-      <div class="container">
-        <div class="se-instructors-stats__grid">
-          <article class="se-instructors-stat"><span class="se-instructors-stat__icon"><i class="bi bi-person-video3"></i></span><div><strong>—</strong><b>مدرب ضمن الفريق</b></div></article>
-          <article class="se-instructors-stat"><span class="se-instructors-stat__icon se-instructors-stat__icon--gold"><i class="bi bi-people-fill"></i></span><div><strong>—</strong><b>متعلم</b></div></article>
-          <article class="se-instructors-stat"><span class="se-instructors-stat__icon se-instructors-stat__icon--navy"><i class="bi bi-journal-check"></i></span><div><strong>—</strong><b>كورس تم تدريسه</b></div></article>
-        </div>
-        <p class="se-instructors-stats__note">تُعرض الأرقام بعد اعتماد بيانات المدربين وربط إحصائيات المنصة.</p>
-      </div>
-    </section>
+    </section>ion>
 
     <section class="se-instructors-directory" id="trainer-directory">
       <div class="container">
