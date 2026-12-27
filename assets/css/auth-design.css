@@ -1178,3 +1178,50 @@
  .auth-benefits__item p{font-size:9px}
  .auth-benefits__bottom{font-size:9px}
 }
+
+/* Premium showcase footer for authentication pages */
+.login .auth-benefits--showcase,.register .auth-benefits--showcase{
+ position:relative;isolation:isolate;overflow:hidden;margin-top:34px;padding:34px 0 17px;
+ background:linear-gradient(112deg,#f3f8f8 0%,#f8fafb 52%,#f4f7fa 100%);
+ border-top:1px solid #e5edef;
+}
+.auth-benefits--showcase:before{content:"";position:absolute;z-index:-1;left:-75px;top:-125px;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,rgba(16,168,155,.12),transparent 68%)}
+.auth-benefits--showcase:after{content:"";position:absolute;z-index:-1;right:-85px;bottom:-180px;width:360px;height:360px;border-radius:50%;background:radial-gradient(circle,rgba(1,45,93,.08),transparent 68%)}
+.auth-showcase__head{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-bottom:23px}
+.auth-showcase__eyebrow{display:inline-flex;align-items:center;gap:7px;margin-bottom:8px;color:#0b978d;font-size:12px;font-weight:800}
+.auth-showcase__eyebrow:before{content:"";width:20px;height:2px;background:#b59233;border-radius:3px}
+.auth-showcase__head h2{margin:0 0 7px;color:#092f50;font-size:clamp(21px,2.5vw,28px);font-weight:900;line-height:1.35}
+.auth-showcase__head p{margin:0;color:#6f818d;font-size:14px;line-height:1.7}
+.auth-showcase__mark{display:grid;flex:0 0 58px;width:58px;height:58px;place-items:center;color:#0b978d;background:#e2f3f1;border:1px solid #d1ebe7;border-radius:18px;transform:rotate(-5deg)}
+.auth-showcase__mark i{font-size:27px}
+.auth-benefits--showcase .auth-benefits__items{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px}
+.auth-benefits--showcase .auth-benefits__item{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:14px;min-height:158px;padding:20px 19px;background:rgba(255,255,255,.88);border:1px solid #e5edef;border-radius:15px;box-shadow:0 7px 22px rgba(4,39,65,.045);text-align:right;transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}
+.auth-benefits--showcase .auth-benefits__item:hover{transform:translateY(-4px);border-color:rgba(16,168,155,.35);box-shadow:0 13px 28px rgba(4,39,65,.09)}
+.auth-benefits--showcase .auth-benefits__icon{display:grid;flex:0 0 48px;width:48px;height:48px;place-items:center;color:#078f86;background:linear-gradient(145deg,#e3f6f3,#f0faf8);border-radius:14px}
+.auth-benefits--showcase .auth-benefits__item:nth-child(2) .auth-benefits__icon{color:#9b7926;background:#faf4e6}
+.auth-benefits--showcase .auth-benefits__item:nth-child(3) .auth-benefits__icon{color:#31577f;background:#eaf0f7}
+.auth-benefits--showcase .auth-benefits__item:nth-child(4) .auth-benefits__icon{color:#8b6267;background:#f7edef}
+.auth-benefits--showcase .auth-benefits__icon i{font-size:23px;line-height:1}
+.auth-benefits--showcase .auth-benefits__item h3{margin:0 0 6px;color:#123b5e;font-size:16px;font-weight:900;line-height:1.4}
+.auth-benefits--showcase .auth-benefits__item p{margin:0;color:#71818b;font-size:13px;line-height:1.7}
+.auth-benefits--showcase .auth-benefits__bottom{margin-top:23px;padding-top:14px;border-top:1px solid #e1e9ec;color:#82919a;font-size:12px}
+.auth-benefits--showcase .auth-benefits__bottom nav{gap:13px}
+.auth-benefits--showcase .auth-benefits__bottom a{font-size:12px}
+@media(max-width:991.98px){.auth-benefits--showcase .auth-benefits__items{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:575.98px){
+ .login .auth-benefits--showcase,.register .auth-benefits--showcase{margin-top:24px;padding:25px 0 14px}
+ .auth-showcase__head{margin-bottom:17px}
+ .auth-showcase__head h2{font-size:21px}
+ .auth-showcase__head p{font-size:12px}
+ .auth-showcase__mark{flex-basis:46px;width:46px;height:46px;border-radius:14px}
+ .auth-showcase__mark i{font-size:22px}
+ .auth-benefits--showcase .auth-benefits__items{gap:10px}
+ .auth-benefits--showcase .auth-benefits__item{min-height:145px;padding:15px 13px;gap:11px;border-radius:13px}
+ .auth-benefits--showcase .auth-benefits__icon{flex-basis:42px;width:42px;height:42px;border-radius:12px}
+ .auth-benefits--showcase .auth-benefits__icon i{font-size:20px}
+ .auth-benefits--showcase .auth-benefits__item h3{font-size:14px}
+ .auth-benefits--showcase .auth-benefits__item p{font-size:11px}
+ .auth-benefits--showcase .auth-benefits__bottom{flex-direction:column;gap:9px;text-align:center}
+ .auth-benefits--showcase .auth-benefits__bottom nav{gap:8px}
+ .auth-benefits--showcase .auth-benefits__bottom a{font-size:10px}
+}
