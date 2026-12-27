@@ -1225,3 +1225,21 @@
  .auth-benefits--showcase .auth-benefits__bottom nav{gap:8px}
  .auth-benefits--showcase .auth-benefits__bottom a{font-size:10px}
 }
+
+/* Minimal legal footer — keep only the final copyright and policy line */
+.login .auth-legal-footer,.register .auth-legal-footer{
+ margin-top:26px;padding:15px 0 17px;background:#f7f9fa;border-top:1px solid #e8eef1;
+}
+.auth-legal-footer .container{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.auth-legal-footer span{color:#7d8b95;font-size:12px;font-weight:500;line-height:1.7}
+.auth-legal-footer nav{display:flex;align-items:center;gap:13px}
+.auth-legal-footer a{color:#71818b;font-size:12px;text-decoration:none;transition:color .2s ease}
+.auth-legal-footer a:hover{color:#0b978d}
+.auth-legal-footer nav i{width:3px;height:3px;background:#b7c2c8;border-radius:50%}
+@media(max-width:575.98px){
+ .login .auth-legal-footer,.register .auth-legal-footer{margin-top:20px;padding:13px 0}
+ .auth-legal-footer .container{flex-direction:column;gap:6px;text-align:center}
+ .auth-legal-footer span{font-size:11px}
+ .auth-legal-footer nav{gap:9px}
+ .auth-legal-footer a{font-size:11px}
+}
