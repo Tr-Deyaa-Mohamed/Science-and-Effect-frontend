@@ -1007,3 +1007,130 @@
  .login .footer-login .login-footer-right h6:last-child,
  .register .footer-register .register-footer-right h6:last-child{font-size:11px !important}
 }
+
+/* Clean, shared lower section for login and registration — forms remain untouched */
+.login .footer-login.auth-bottom,
+.register .footer-register{
+  margin-top:28px;
+  padding:25px 0 14px !important;
+  background:#f7f9fa !important;
+  border-top:1px solid #e9eef1 !important;
+}
+.login .footer-login.auth-bottom .footer-login-butoon,
+.register .footer-register .footer-register-butoon{
+  display:grid !important;
+  grid-template-columns:repeat(4,minmax(0,1fr)) !important;
+  gap:14px !important;
+  margin:0 0 20px !important;
+}
+.login .footer-login.auth-bottom .icon-login-footer,
+.register .footer-register .icon-register-footer{
+  display:flex !important;
+  align-items:center !important;
+  justify-content:space-between !important;
+  gap:12px !important;
+  min-width:0 !important;
+  min-height:92px !important;
+  margin:0 !important;
+  padding:16px 17px !important;
+  text-align:right !important;
+  background:#fff !important;
+  border:1px solid #edf0f2 !important;
+  border-radius:13px !important;
+  box-shadow:0 3px 12px rgba(1,45,93,.035) !important;
+  transition:border-color .2s ease,transform .2s ease,box-shadow .2s ease !important;
+}
+.login .footer-login.auth-bottom .icon-login-footer::before,
+.login .footer-login.auth-bottom .icon-login-footer::after,
+.register .footer-register .icon-register-footer::before,
+.register .footer-register .icon-register-footer::after{content:none !important}
+.login .footer-login.auth-bottom .icon-login-footer:hover,
+.register .footer-register .icon-register-footer:hover{
+  transform:translateY(-2px) !important;
+  border-color:rgba(16,168,155,.28) !important;
+  box-shadow:0 8px 18px rgba(1,45,93,.06) !important;
+}
+.login .footer-login.auth-bottom .login-footer-right,
+.register .footer-register .register-footer-right{min-width:0 !important}
+.login .footer-login.auth-bottom .login-footer-right h6:first-child,
+.register .footer-register .register-footer-right h6:first-child{
+  margin:0 0 5px !important;
+  color:#123b5e !important;
+  font-size:15px !important;
+  font-weight:800 !important;
+  line-height:1.45 !important;
+}
+.login .footer-login.auth-bottom .login-footer-right h6:last-child,
+.register .footer-register .register-footer-right h6:last-child{
+  margin:0 !important;
+  color:#84919c !important;
+  font-size:11px !important;
+  font-weight:500 !important;
+  line-height:1.65 !important;
+}
+.login .footer-login.auth-bottom .login-footer-left,
+.register .footer-register .register-footer-left{
+  display:grid !important;
+  flex:0 0 42px !important;
+  place-items:center !important;
+  width:42px !important;
+  height:42px !important;
+  margin:0 !important;
+  color:#0b978d !important;
+  background:#eaf7f5 !important;
+  border-radius:11px !important;
+}
+.login .footer-login.auth-bottom .login-footer-left i,
+.register .footer-register .register-footer-left i{font-size:19px !important}
+.login .footer-login.auth-bottom .icon-login-footer:nth-child(2) .login-footer-left,
+.register .footer-register .icon-register-footer:nth-child(2) .register-footer-left{color:#a98225 !important;background:#faf5e9 !important}
+.login .footer-login.auth-bottom .icon-login-footer:nth-child(3) .login-footer-left,
+.register .footer-register .icon-register-footer:nth-child(3) .register-footer-left{color:#34577e !important;background:#edf2f8 !important}
+.login .footer-login.auth-bottom .icon-login-footer:nth-child(4) .login-footer-left,
+.register .footer-register .icon-register-footer:nth-child(4) .register-footer-left{color:#9c6266 !important;background:#f8eff0 !important}
+.login .footer-login.auth-bottom .footer-login-propriety,
+.register .footer-register .footer-register-propriety{
+  margin:0 !important;
+  padding:13px 0 0 !important;
+  border-top:1px solid #e9eef1 !important;
+}
+.login .footer-login.auth-bottom .propriety-login-text h6,
+.register .footer-register .propriety-register-text h6{
+  margin:0 0 6px !important;
+  color:#8a969f !important;
+  font-size:11px !important;
+  font-weight:500 !important;
+}
+.login .footer-login.auth-bottom .propriety-login-text span,
+.register .footer-register .propriety-register-text span{
+  display:inline-block !important;
+  margin:0 3px !important;
+  color:#99a3ab !important;
+  font-size:10px !important;
+}
+@media(max-width:991.98px){
+ .login .footer-login.auth-bottom .footer-login-butoon,
+ .register .footer-register .footer-register-butoon{grid-template-columns:repeat(2,minmax(0,1fr)) !important}
+}
+@media(max-width:575.98px){
+ .login .footer-login.auth-bottom,
+ .register .footer-register{margin-top:18px;padding:18px 0 11px !important}
+ .login .footer-login.auth-bottom .footer-login-butoon,
+ .register .footer-register .footer-register-butoon{gap:9px !important;margin-bottom:14px !important}
+ .login .footer-login.auth-bottom .icon-login-footer,
+ .register .footer-register .icon-register-footer{min-height:84px !important;padding:12px 10px !important;gap:7px !important;border-radius:11px !important}
+ .login .footer-login.auth-bottom .login-footer-right h6:first-child,
+ .register .footer-register .register-footer-right h6:first-child{font-size:13px !important}
+ .login .footer-login.auth-bottom .login-footer-right h6:last-child,
+ .register .footer-register .register-footer-right h6:last-child{font-size:10px !important}
+ .login .footer-login.auth-bottom .login-footer-left,
+ .register .footer-register .register-footer-left{flex-basis:34px !important;width:34px !important;height:34px !important;border-radius:9px !important}
+ .login .footer-login.auth-bottom .login-footer-left i,
+ .register .footer-register .register-footer-left i{font-size:16px !important}
+}
+@media(prefers-reduced-motion:reduce){
+ .login .footer-login.auth-bottom .icon-login-footer,
+ .register .footer-register .icon-register-footer{transition:none !important}
+ .login .footer-login.auth-bottom .icon-login-footer:hover,
+ .register .footer-register .icon-register-footer:hover{transform:none !important}
+}
