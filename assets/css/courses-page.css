@@ -490,3 +490,38 @@
     height: 190px;
   }
 }
+
+
+/* Final responsive positioning for the courses hero */
+@media (max-width: 991.98px) {
+  .courses .head-courses {
+    min-height: 390px;
+  }
+  .courses .head-courses > .row {
+    min-height: 390px;
+  }
+  .courses .head-courses .contant-courses {
+    top: 50%;
+    left: 50%;
+    width: min(760px, 94%);
+    max-width: 760px;
+    min-height: 0;
+    padding: 22px 18px;
+    transform: translate(-50%, -50%);
+  }
+}
+@media (max-width: 575.98px) {
+  .courses .head-courses {
+    min-height: 410px;
+    background-position: 66% center;
+  }
+  .courses .head-courses > .row {
+    min-height: 410px;
+  }
+  .courses .head-courses .contant-courses {
+    width: 100%;
+    max-width: 100%;
+    min-height: 0;
+    padding: 22px 16px;
+  }
+}
