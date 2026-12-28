@@ -24,38 +24,40 @@
 
 <div class="courses">
     <div class="container-fluid container-size">
-        <div class="head-courses">
+        <section class="head-courses" aria-labelledby="coursesHeroTitle">
             <div class="row">
-                <div class="col-lg-6"></div>
+                <div class="col-lg-6" aria-hidden="true"></div>
                 <div class="contant-courses col-lg-6">
                     <div class="top-contant-courses">
-                        <h3>اكتشف جميع <span>الكورسات</span></h3>
-                        <p> اختر من بين مجموعة كبيرة من الكورسات المصصمة لتطوير مهاراتك وتحقيق اهدافك المهنية </p>
+                        <span class="courses-hero-kicker"><i class="bi bi-journal-bookmark"></i> مكتبة الكورسات</span>
+                        <h3 id="coursesHeroTitle">اكتشف جميع <span>الكورسات</span></h3>
+                        <p>اختر من بين مجموعة كبيرة من الكورسات المصممة لتطوير مهاراتك وتحقيق أهدافك المهنية</p>
                     </div>
                     <div class="center-contant-courses">
-                        <form class="d-flex" id="courseSearchForm" role="search">
-                            <button class="btn btn-outline-success" type="submit"><i class="bi bi-search"></i></button>
-                            <input class="form-control me-2" id="courseSearchInput" type="search" placeholder="ابحث عن كورس تريد تعلمه..." aria-label="ابحث عن كورس" autocomplete="off"/>
-                            
+                        <form class="d-flex courses-hero-search" id="courseSearchForm" role="search" dir="rtl">
+                            <input class="form-control" id="courseSearchInput" type="search" placeholder="ابحث عن كورس تريد تعلمه..." aria-label="ابحث عن كورس" autocomplete="off"/>
+                            <button class="btn btn-outline-success" type="submit" aria-label="ابحث عن الكورسات">
+                                <i class="bi bi-search" aria-hidden="true"></i>
+                            </button>
                         </form>
                     </div>
-                    <div class="button-contant-courses">
-                        <section class="icon-contant-courses">
-                            <i class="bi bi-award"></i>
-                            <span> شهادات معتمدة </span>
-                        </section>
-                        <section class="icon-contant-courses">
-                            <i class="bi bi-people"></i>
-                            <span> مدربون محترفون </span>
-                        </section>
-                        <section class="icon-contant-courses">
-                            <i class="bi bi-star"></i>
-                            <span> تعلم فى اى وقت </span>
-                        </section>
+                    <div class="button-contant-courses" aria-label="مميزات التعلم">
+                        <div class="icon-contant-courses">
+                            <i class="bi bi-award" aria-hidden="true"></i>
+                            <span>شهادات معتمدة</span>
+                        </div>
+                        <div class="icon-contant-courses">
+                            <i class="bi bi-people" aria-hidden="true"></i>
+                            <span>مدربون محترفون</span>
+                        </div>
+                        <div class="icon-contant-courses">
+                            <i class="bi bi-clock-history" aria-hidden="true"></i>
+                            <span>تعلم في أي وقت</span>
+                        </div>
                     </div>
                 </div>
             </div>
-        </div>
+        </section>
         <div class="Categories">
             <div class="row">
                 <div class="filter-bar" dir="rtl">
