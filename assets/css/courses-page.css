@@ -540,3 +540,114 @@
     padding: 22px 16px;
   }
 }
+
+
+/* Horizontal RTL category slider */
+.courses .Browse-Category .title-Browse-Category {
+  gap: 16px;
+}
+.courses .Browse-Category .category-slider-controls {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  direction: ltr;
+}
+.courses .Browse-Category .category-slider-arrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  border: 1px solid #dce5e9;
+  border-radius: 9px;
+  background: #fff;
+  color: #0d233a;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background-color .2s ease, border-color .2s ease, color .2s ease, box-shadow .2s ease;
+}
+.courses .Browse-Category .category-slider-arrow:hover:not(:disabled),
+.courses .Browse-Category .category-slider-arrow:focus-visible {
+  border-color: #10a89b;
+  background: #f1fbfa;
+  color: #10a89b;
+  box-shadow: 0 3px 10px rgba(16, 168, 155, .12);
+  outline: none;
+}
+.courses .Browse-Category .category-slider-arrow:disabled {
+  opacity: .38;
+  cursor: not-allowed;
+}
+.courses .Browse-Category .category-slider-viewport {
+  width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 2px 2px 10px;
+  direction: rtl;
+  scroll-behavior: smooth;
+  scroll-snap-type: x mandatory;
+  overscroll-behavior-x: contain;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  touch-action: pan-x pan-y;
+}
+.courses .Browse-Category .category-slider-viewport::-webkit-scrollbar {
+  display: none;
+}
+.courses .Browse-Category .contant-Browse-Category.category-slider-track {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: stretch;
+  justify-content: flex-start;
+  gap: 14px;
+  width: max-content;
+  min-width: 100%;
+  margin: 0;
+  padding: 0 2px 3px;
+  text-align: center;
+}
+.courses .Browse-Category .category-slider-track .part-contant-Browse-Category {
+  flex: 0 0 clamp(112px, 10.5vw, 142px);
+  width: clamp(112px, 10.5vw, 142px);
+  min-width: 112px;
+  min-height: 124px;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+}
+.courses .Browse-Category .category-slider-track .part-contant-Browse-Category:hover,
+.courses .Browse-Category .category-slider-track .part-contant-Browse-Category:focus-visible {
+  transform: translateY(-3px);
+  box-shadow: 0 7px 18px rgba(16, 168, 155, .14);
+}
+@media (max-width: 1199.98px) {
+  .courses .Browse-Category .contant-Browse-Category.category-slider-track {
+    gap: 12px;
+  }
+  .courses .Browse-Category .category-slider-track .part-contant-Browse-Category {
+    flex-basis: 124px;
+    width: 124px;
+  }
+}
+@media (max-width: 767.98px) {
+  .courses .Browse-Category .title-Browse-Category {
+    padding-bottom: 12px;
+  }
+  .courses .Browse-Category .category-slider-controls {
+    gap: 6px;
+  }
+  .courses .Browse-Category .category-slider-arrow {
+    width: 32px;
+    height: 32px;
+  }
+  .courses .Browse-Category .contant-Browse-Category.category-slider-track {
+    gap: 10px;
+  }
+  .courses .Browse-Category .category-slider-track .part-contant-Browse-Category {
+    flex-basis: 116px;
+    width: 116px;
+    min-width: 116px;
+    min-height: 112px;
+    padding: 12px 7px;
+  }
+}
