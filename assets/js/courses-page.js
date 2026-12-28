@@ -19,7 +19,7 @@
     const priceSlider = page.querySelector("#coursePriceCeiling");
     const resultCount = page.querySelector(".results-count");
     const pagination = page.querySelector(".b");
-    const categoryButtons = Array.from(page.querySelectorAll("[data-course-category]"));
+    let categoryButtons = Array.from(page.querySelectorAll("[data-course-category]"));
     const emptyState = document.createElement("div");
 
     emptyState.className = "course-empty-state";
@@ -56,7 +56,7 @@
       if (text.includes("ريادة") || text.includes("اعمال")) return "business";
       if (text.includes("تنمي") || text.includes("بشري")) return "development";
       if (text.includes("اشار")) return "sign-language";
-      return "uncategorized";
+      return text ? "custom:" + text : "uncategorized";
     };
 
     // The six existing course cards remain the source of truth until the backend API is available.
@@ -92,6 +92,35 @@
         publishedAt: null
       };
     });
+
+    // Add category cards for any additional categories present in the current course catalog.
+    // This keeps the slider data-driven while the backend API is not yet available.
+    const categoryTrack = page.querySelector("#courseCategoryTrack");
+    if (categoryTrack) {
+      const knownKeys = new Set(
+        Array.from(categoryTrack.querySelectorAll("[data-course-category]"))
+          .map((button) => button.dataset.courseCategory)
+      );
+      const dynamicCategories = new Map();
+      courses.forEach((course) => {
+        if (course.category.startsWith("custom:") && !dynamicCategories.has(course.category)) {
+          const label = course.element.querySelector(".course-category")?.textContent.trim();
+          if (label) dynamicCategories.set(course.category, label);
+        }
+      });
+      dynamicCategories.forEach((label, key) => {
+        if (knownKeys.has(key)) return;
+        const button = document.createElement("button");
+        button.type = "button";
+        button.className = "part-contant-Browse-Category category-filter-btn";
+        button.dataset.courseCategory = key;
+        button.setAttribute("aria-pressed", "false");
+        button.innerHTML = '<i class="bi bi-tag" aria-hidden="true"></i><h5></h5><span class="category-course-count">0 كورسات</span>';
+        button.querySelector("h5").textContent = label;
+        categoryTrack.appendChild(button);
+      });
+      categoryButtons = Array.from(categoryTrack.querySelectorAll("[data-course-category]"));
+    }
 
     const activeFilters = {
       category: "all",
@@ -249,14 +278,37 @@
       });
     });
 
-    const showAllLink = page.querySelector("#showAllCourseCategories");
-    if (showAllLink) {
-      showAllLink.addEventListener("click", (event) => {
-        event.preventDefault();
-        activeFilters.category = "all";
-        syncCategoryControls();
-        applyFilters();
-      });
+    const categorySlider = page.querySelector("#courseCategorySlider");
+    const categoryTrack = page.querySelector("#courseCategoryTrack");
+    const categoryPrev = page.querySelector("#courseCategoryPrev");
+    const categoryNext = page.querySelector("#courseCategoryNext");
+
+    function updateCategorySliderControls() {
+      if (!categorySlider || !categoryTrack) return;
+      const maxScroll = categorySlider.scrollWidth - categorySlider.clientWidth;
+      const current = Math.abs(categorySlider.scrollLeft);
+      const canMove = maxScroll > 2;
+      if (categoryPrev) categoryPrev.disabled = !canMove || current <= 2;
+      if (categoryNext) categoryNext.disabled = !canMove || current >= maxScroll - 2;
+    }
+
+    function moveCategorySlider(direction) {
+      if (!categorySlider) return;
+      const distance = Math.max(180, Math.round(categorySlider.clientWidth * 0.72));
+      categorySlider.scrollBy({ left: direction * distance, behavior: "smooth" });
+    }
+
+    if (categoryPrev) categoryPrev.addEventListener("click", () => moveCategorySlider(1));
+    if (categoryNext) categoryNext.addEventListener("click", () => moveCategorySlider(-1));
+    if (categorySlider) {
+      categorySlider.addEventListener("scroll", updateCategorySliderControls, { passive: true });
+      window.addEventListener("resize", updateCategorySliderControls);
+      if ("ResizeObserver" in window) {
+        const sliderObserver = new ResizeObserver(updateCategorySliderControls);
+        sliderObserver.observe(categorySlider);
+        if (categoryTrack) sliderObserver.observe(categoryTrack);
+      }
+      updateCategorySliderControls();
     }
 
     if (categorySelect) {
