@@ -125,61 +125,70 @@
         <div class="Browse-Category">
             <div class=" row ">
                 <div class="title-Browse-Category">
-                    <span> تصفح حسب التصنيف </span>
-                    <a href="#" id="showAllCourseCategories">عرض الكل <i class="bi bi-arrow-left"></i></a>
+                    <span>تصفح حسب التصنيف</span>
+                    <div class="category-slider-controls" aria-label="التنقل بين التصنيفات">
+                        <button type="button" class="category-slider-arrow" id="courseCategoryPrev" aria-label="التصنيفات السابقة" title="السابق">
+                            <i class="bi bi-chevron-right" aria-hidden="true"></i>
+                        </button>
+                        <button type="button" class="category-slider-arrow" id="courseCategoryNext" aria-label="التصنيفات التالية" title="التالي">
+                            <i class="bi bi-chevron-left" aria-hidden="true"></i>
+                        </button>
+                    </div>
                 </div>
             </div>
-            <div class="contant-Browse-Category row" aria-label="تصنيفات الكورسات">
+            <div class="category-slider-viewport" id="courseCategorySlider" role="region" aria-label="شريط تصنيفات الكورسات" tabindex="0" dir="rtl">
+                <div class="contant-Browse-Category category-slider-track" id="courseCategoryTrack">
                     <button type="button" class="part-contant-Browse-Category category-filter-btn" data-course-category="all" aria-pressed="true">
-                        <i class="bi bi-grid-3x3-gap"></i>
+                        <i class="bi bi-grid-3x3-gap" aria-hidden="true"></i>
                         <h5>الكل</h5>
                         <span class="category-course-count">0 كورسات</span>
                     </button>
                     <button type="button" class="part-contant-Browse-Category category-filter-btn" data-course-category="programming" aria-pressed="false">
-                        <i class="bi bi-code-slash"></i>
+                        <i class="bi bi-code-slash" aria-hidden="true"></i>
                         <h5>البرمجة</h5>
                         <span class="category-course-count">0 كورسات</span>
                     </button>
                     <button type="button" class="part-contant-Browse-Category category-filter-btn" data-course-category="ai" aria-pressed="false">
-                        <i class="bi bi-robot"></i>
+                        <i class="bi bi-robot" aria-hidden="true"></i>
                         <h5>الذكاء الاصطناعي</h5>
                         <span class="category-course-count">0 كورسات</span>
                     </button>
                     <button type="button" class="part-contant-Browse-Category category-filter-btn" data-course-category="icdl" aria-pressed="false">
-                        <i class="bi bi-pc-display-horizontal"></i>
+                        <i class="bi bi-pc-display-horizontal" aria-hidden="true"></i>
                         <h5>ICDL</h5>
                         <span class="category-course-count">0 كورسات</span>
                     </button>
                     <button type="button" class="part-contant-Browse-Category category-filter-btn" data-course-category="graphic" aria-pressed="false">
-                        <i class="bi bi-vector-pen"></i>
+                        <i class="bi bi-vector-pen" aria-hidden="true"></i>
                         <h5>تصميم الجرافيك</h5>
                         <span class="category-course-count">0 كورسات</span>
                     </button>
                     <button type="button" class="part-contant-Browse-Category category-filter-btn" data-course-category="marketing" aria-pressed="false">
-                        <i class="bi bi-megaphone"></i>
+                        <i class="bi bi-megaphone" aria-hidden="true"></i>
                         <h5>التسويق الرقمي</h5>
                         <span class="category-course-count">0 كورسات</span>
                     </button>
                     <button type="button" class="part-contant-Browse-Category category-filter-btn" data-course-category="languages" aria-pressed="false">
-                        <i class="bi bi-globe2"></i>
+                        <i class="bi bi-globe2" aria-hidden="true"></i>
                         <h5>اللغات</h5>
                         <span class="category-course-count">0 كورسات</span>
                     </button>
                     <button type="button" class="part-contant-Browse-Category category-filter-btn" data-course-category="business" aria-pressed="false">
-                        <i class="bi bi-briefcase"></i>
+                        <i class="bi bi-briefcase" aria-hidden="true"></i>
                         <h5>ريادة الأعمال</h5>
                         <span class="category-course-count">0 كورسات</span>
                     </button>
                     <button type="button" class="part-contant-Browse-Category category-filter-btn" data-course-category="development" aria-pressed="false">
-                        <i class="bi bi-lightbulb"></i>
+                        <i class="bi bi-lightbulb" aria-hidden="true"></i>
                         <h5>تنمية بشرية</h5>
                         <span class="category-course-count">0 كورسات</span>
                     </button>
                     <button type="button" class="part-contant-Browse-Category category-filter-btn" data-course-category="sign-language" aria-pressed="false">
-                        <i class="bi bi-ear"></i>
+                        <i class="bi bi-ear" aria-hidden="true"></i>
                         <h5>لغة الإشارة</h5>
                         <span class="category-course-count">0 كورسات</span>
                     </button>
+                </div>
             </div>
         </div>
         <div class="all-coursess">
