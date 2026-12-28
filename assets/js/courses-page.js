@@ -279,7 +279,6 @@
     });
 
     const categorySlider = page.querySelector("#courseCategorySlider");
-    const categoryTrack = page.querySelector("#courseCategoryTrack");
     const categoryPrev = page.querySelector("#courseCategoryPrev");
     const categoryNext = page.querySelector("#courseCategoryNext");
 
