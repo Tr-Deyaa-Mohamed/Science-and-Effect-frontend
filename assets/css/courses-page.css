@@ -257,33 +257,33 @@
   margin: 0;
 }
 .courses .Categories .filter-bar {
-  gap: 18px;
-  padding: 12px 18px;
+  gap: 12px;
+  padding: 10px 14px;
 }
 .courses .Categories .filters-group {
   flex: 1 1 auto;
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 12px;
+  justify-content: flex-start;
+  gap: 10px;
 }
 .courses .Categories .filter-item {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 6px;
   margin: 0;
   text-align: right;
 }
 .courses .Categories .filter-item label {
   margin: 0;
   white-space: nowrap;
-  font-size: 14px;
+  font-size: 13px;
 }
 .courses .Categories .filter-item select {
-  width: 150px;
+  width: 138px;
   max-width: 100%;
-  padding: 8px 10px;
-  font-size: 13px;
+  padding: 7px 9px;
+  font-size: 12.5px;
 }
 .courses .Categories .filter-item select:disabled,
 .courses .all-coursess .sidebar-filter input:disabled {
@@ -292,7 +292,9 @@
 }
 .courses .Categories .clear-filters-btn {
   flex: 0 0 auto;
-  font-size: 14px;
+  gap: 6px;
+  padding: 6px 2px;
+  font-size: 13px;
 }
 .courses .Browse-Category {
   margin: 0 0 8px;
@@ -399,6 +401,8 @@
   .courses .Categories .filters-group {
     flex-wrap: wrap;
     justify-content: flex-start;
+    column-gap: 10px;
+    row-gap: 8px;
   }
 }
 @media (max-width: 991.98px) {
@@ -432,7 +436,8 @@
   .courses .Categories .filters-group {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 12px;
+    column-gap: 10px;
+    row-gap: 10px;
   }
   .courses .Categories .filter-item {
     align-items: stretch;
