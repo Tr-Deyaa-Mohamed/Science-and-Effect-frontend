@@ -14,6 +14,7 @@
     <link rel="stylesheet" href="/assets/css/responsive.css">
     <link rel="stylesheet" href="/assets/css/main.css">
     <link rel="stylesheet" href="../assets/css/pages.css">
+    <link rel="stylesheet" href="/assets/css/courses-page.css">
     
 </head>
 <body>
@@ -32,9 +33,9 @@
                         <p> اختر من بين مجموعة كبيرة من الكورسات المصصمة لتطوير مهاراتك وتحقيق اهدافك المهنية </p>
                     </div>
                     <div class="center-contant-courses">
-                        <form class="d-flex" role="search">
+                        <form class="d-flex" id="courseSearchForm" role="search">
                             <button class="btn btn-outline-success" type="submit"><i class="bi bi-search"></i></button>
-                            <input class="form-control me-2" type="search" placeholder="ابحث عن كورس تريد تعلمه       " aria-label="Search"/>
+                            <input class="form-control me-2" id="courseSearchInput" type="search" placeholder="ابحث عن كورس تريد تعلمه..." aria-label="ابحث عن كورس" autocomplete="off"/>
                             
                         </form>
                     </div>
@@ -58,62 +59,61 @@
         <div class="Categories">
             <div class="row">
                 <div class="filter-bar" dir="rtl">
-                    <!-- حاوية الفلاتر جهة اليمين -->
-                    <div class="filters-group" col-lg-10 >
-                        <!-- الفلتر 1: ترتيب حسب -->
+                    <!-- أدوات الفرز والتصفية المتاحة وفق بيانات الكورسات الحالية -->
+                    <div class="filters-group">
                         <div class="filter-item">
-                            <label><i class="bi bi-list-ol"></i>    ترتيب حسب </label>
-                            <select aria-label="Default select example" >
+                            <label for="courseSortFilter"><i class="bi bi-list-ol"></i> ترتيب حسب</label>
+                            <select id="courseSortFilter" disabled title="يتطلب تاريخ نشر الكورس، وهو غير متوفر في بيانات الواجهة الحالية">
                                 <option>الأحدث</option>
                                 <option>الأقدم</option>
                             </select>
                         </div>
-                        <!-- الفلتر 2: التصنيف -->
                         <div class="filter-item">
-                            <label><i class="bi bi-grid"></i>  التصنيف </label>
-                            <select>
-                                <option> كل التصنيفات </option>
-                                <option>  البرمجة </option>
-                                <option>  الذكاء الاصطناعى </option>
-                                <option>  ICDL </option>
-                                <option> الجرافيك </option>
-                                <option> اللغات </option>
-                                <option> ريادة الاعمال </option>
+                            <label for="courseCategoryFilter"><i class="bi bi-grid"></i> التصنيف</label>
+                            <select id="courseCategoryFilter">
+                                <option value="all">كل التصنيفات</option>
+                                <option value="programming">البرمجة</option>
+                                <option value="ai">الذكاء الاصطناعي</option>
+                                <option value="icdl">ICDL</option>
+                                <option value="graphic">تصميم الجرافيك</option>
+                                <option value="marketing">التسويق الرقمي</option>
+                                <option value="languages">اللغات</option>
+                                <option value="business">ريادة الأعمال</option>
+                                <option value="development">تنمية بشرية</option>
+                                <option value="sign-language">لغة الإشارة</option>
                             </select>
                         </div>
-                        <!-- الفلتر 3: المستوى -->
                         <div class="filter-item">
-                            <label><i class="bi bi-reception-3"></i> المستوى </label>
-                            <select>
+                            <label for="courseLevelFilter"><i class="bi bi-reception-3"></i> المستوى</label>
+                            <select id="courseLevelFilter" disabled title="بيانات المستوى غير متوفرة حاليًا">
                                 <option>كل المستويات</option>
-                                <option> مبتدئ </option>
-                                <option> متوسط </option>
-                                <option> متقدم </option>
+                                <option>مبتدئ</option>
+                                <option>متوسط</option>
+                                <option>متقدم</option>
                             </select>
                         </div>
-                        <!-- الفلتر 4: السعر -->
                         <div class="filter-item">
-                            <label><i class="bi bi-currency-dollar"></i>  السعر </label>
-                            <select>
-                                <option>كل الأسعار</option>
-                                <option>   السعر يخصم 50%   </option>
-                                <option>   السعر يخصم 100%  </option>
-                                <option>   السعر بدون خصم </option>
+                            <label for="coursePriceFilter"><i class="bi bi-currency-dollar"></i> السعر</label>
+                            <select id="coursePriceFilter">
+                                <option value="all">كل الأسعار</option>
+                                <option value="free">مجاني</option>
+                                <option value="paid">مدفوع</option>
+                                <option value="discounted">عليه خصم</option>
+                                <option value="no-discount">بدون خصم</option>
                             </select>
                         </div>
-                        <!-- الفلتر 5: التقييم -->
                         <div class="filter-item">
-                            <label><i class="bi bi-stars"></i> التقييم </label>
-                            <select>
-                                <option>كل التقييمات</option>
-                                <option>  الأعلى تقييماً (4.5 فما فوق) </option>
-                                <option>   تقييم ممتاز (4 نجوم فأكثر)   </option>
-                                <option>   تقييم جيد جداً (3 نجوم فأكثر) </option>
+                            <label for="courseRatingFilter"><i class="bi bi-stars"></i> التقييم</label>
+                            <select id="courseRatingFilter">
+                                <option value="0">كل التقييمات</option>
+                                <option value="4.5">4.5 فما فوق</option>
+                                <option value="4">4 نجوم فأكثر</option>
+                                <option value="3">3 نجوم فأكثر</option>
                             </select>
                         </div>
                     </div>
                     <!-- زر مسح الفلاتر جهة اليسار -->
-                    <button class="clear-filters-btn " >
+                    <button class="clear-filters-btn" id="clearCourseFilters" type="button">
                         <i class="bi bi-arrow-repeat"></i>
                         مسح الفلاتر
                     </button>
@@ -124,57 +124,60 @@
             <div class=" row ">
                 <div class="title-Browse-Category">
                     <span> تصفح حسب التصنيف </span>
-                    <a href=""> عرض الكل  <i class="bi bi-arrow-left"></i></a>
+                    <a href="#" id="showAllCourseCategories">عرض الكل <i class="bi bi-arrow-left"></i></a>
                 </div>
             </div>
-            <div class="contant-Browse-Category row">
-                    <div class=" col-lg-1"></div>
-                    <div class="part-contant-Browse-Category col-lg-1">
+            <div class="contant-Browse-Category row" aria-label="تصنيفات الكورسات">
+                    <button type="button" class="part-contant-Browse-Category category-filter-btn" data-course-category="all" aria-pressed="true">
+                        <i class="bi bi-grid-3x3-gap"></i>
+                        <h5>الكل</h5>
+                        <span class="category-course-count">0 كورسات</span>
+                    </button>
+                    <button type="button" class="part-contant-Browse-Category category-filter-btn" data-course-category="programming" aria-pressed="false">
                         <i class="bi bi-code-slash"></i>
-                        <h5>  البرمجة  </h5>
-                        <span>  85 كورس   </span>
-                    </div>
-                    <div class="part-contant-Browse-Category col-lg-1">
+                        <h5>البرمجة</h5>
+                        <span class="category-course-count">0 كورسات</span>
+                    </button>
+                    <button type="button" class="part-contant-Browse-Category category-filter-btn" data-course-category="ai" aria-pressed="false">
                         <i class="bi bi-robot"></i>
-                        <h5>  الذكاء الاصطناعى  </h5>
-                        <span>  32 كورس   </span>
-                    </div>
-                    <div class="part-contant-Browse-Category col-lg-1">
+                        <h5>الذكاء الاصطناعي</h5>
+                        <span class="category-course-count">0 كورسات</span>
+                    </button>
+                    <button type="button" class="part-contant-Browse-Category category-filter-btn" data-course-category="icdl" aria-pressed="false">
                         <i class="bi bi-pc-display-horizontal"></i>
-                        <h5>  ICDL  </h5>
-                        <span>  18 كورس   </span>
-                    </div>
-                    <div class="part-contant-Browse-Category col-lg-1">
+                        <h5>ICDL</h5>
+                        <span class="category-course-count">0 كورسات</span>
+                    </button>
+                    <button type="button" class="part-contant-Browse-Category category-filter-btn" data-course-category="graphic" aria-pressed="false">
                         <i class="bi bi-vector-pen"></i>
-                        <h5>  تصميم الجرافيك  </h5>
-                        <span>  28 كورس   </span>
-                    </div>
-                    <div class="part-contant-Browse-Category col-lg-1">
+                        <h5>تصميم الجرافيك</h5>
+                        <span class="category-course-count">0 كورسات</span>
+                    </button>
+                    <button type="button" class="part-contant-Browse-Category category-filter-btn" data-course-category="marketing" aria-pressed="false">
                         <i class="bi bi-megaphone"></i>
-                        <h5>  التسويق الرقمى  </h5>
-                        <span>  26 كورس   </span>
-                    </div>
-                    <div class="part-contant-Browse-Category col-lg-1">
+                        <h5>التسويق الرقمي</h5>
+                        <span class="category-course-count">0 كورسات</span>
+                    </button>
+                    <button type="button" class="part-contant-Browse-Category category-filter-btn" data-course-category="languages" aria-pressed="false">
                         <i class="bi bi-globe2"></i>
-                        <h5>  اللغات  </h5>
-                        <span>  20 كورس   </span>
-                    </div>
-                    <div class="part-contant-Browse-Category col-lg-1">
+                        <h5>اللغات</h5>
+                        <span class="category-course-count">0 كورسات</span>
+                    </button>
+                    <button type="button" class="part-contant-Browse-Category category-filter-btn" data-course-category="business" aria-pressed="false">
                         <i class="bi bi-briefcase"></i>
-                        <h5>  ريادة الاعمال  </h5>
-                        <span>  24 كورس   </span>
-                    </div>
-                    <div class="part-contant-Browse-Category col-lg-1">
+                        <h5>ريادة الأعمال</h5>
+                        <span class="category-course-count">0 كورسات</span>
+                    </button>
+                    <button type="button" class="part-contant-Browse-Category category-filter-btn" data-course-category="development" aria-pressed="false">
                         <i class="bi bi-lightbulb"></i>
-                        <h5>  تنمية بشرية  </h5>
-                        <span>  20 كورس   </span>
-                    </div>
-                    <div class="part-contant-Browse-Category col-lg-1">
+                        <h5>تنمية بشرية</h5>
+                        <span class="category-course-count">0 كورسات</span>
+                    </button>
+                    <button type="button" class="part-contant-Browse-Category category-filter-btn" data-course-category="sign-language" aria-pressed="false">
                         <i class="bi bi-ear"></i>
-                        <h5>  لغة الاشارة  </h5>
-                        <span>  20 كورس   </span>
-                    </div>
-                    <div class=" col-lg-1"></div>
+                        <h5>لغة الإشارة</h5>
+                        <span class="category-course-count">0 كورسات</span>
+                    </button>
             </div>
         </div>
         <div class="all-coursess">
@@ -190,24 +193,24 @@
                         <div class="filter-section">
                             <h4>السعر</h4>
                             <div class="checkbox-group">
-                                <label><input type="checkbox"> مجاني</label>
+                                <label><input type="checkbox" data-course-filter="price" value="free"> مجاني</label>
                                 <span class="count">(45)</span>
                             </div>
                             <div class="checkbox-group">
-                                <label><input type="checkbox"> أقل من 3000 جنيه</label>
+                                <label><input type="checkbox" data-course-filter="price" value="under-3000"> أقل من 3000 جنيه</label>
                                 <span class="count">(34)</span>
                             </div>
                             <div class="checkbox-group">
-                                <label><input type="checkbox"> 1500 - 3000 جنيه</label>
+                                <label><input type="checkbox" data-course-filter="price" value="1500-3000"> 1500 - 3000 جنيه</label>
                                 <span class="count">(67)</span>
                             </div>
                             <div class="checkbox-group">
-                                <label><input type="checkbox"> أكثر من 3000 جنيه</label>
+                                <label><input type="checkbox" data-course-filter="price" value="over-3000"> أكثر من 3000 جنيه</label>
                                 <span class="count">(23)</span>
                             </div>                  
                             <!-- شريط المدى (Price Slider) -->
                             <div class="price-slider-container">
-                                <input type="range" min="0" max="500" value="250" class="price-slider">
+                                <input type="range" id="coursePriceCeiling" min="0" max="5000" value="5000" class="price-slider" aria-label="الحد الأقصى للسعر">
                                 <div class="slider-labels">
                                     <span>0 جنيه</span>
                                     <span>+5000 جنيه</span>
@@ -218,15 +221,15 @@
                         <div class="filter-section">
                             <h4>المستوى</h4>
                             <div class="checkbox-group">
-                                <label><input type="checkbox"> مبتدئ</label>
+                                <label><input type="checkbox" value="beginner" disabled title="بيانات المستوى غير متوفرة حاليًا"> مبتدئ</label>
                                 <span class="count">(86)</span>
                             </div>
                             <div class="checkbox-group">
-                                <label><input type="checkbox"> متوسط</label>
+                                <label><input type="checkbox" value="intermediate" disabled title="بيانات المستوى غير متوفرة حاليًا"> متوسط</label>
                                 <span class="count">(65)</span>
                             </div>
                             <div class="checkbox-group">
-                                <label><input type="checkbox"> متقدم</label>
+                                <label><input type="checkbox" value="advanced" disabled title="بيانات المستوى غير متوفرة حاليًا"> متقدم</label>
                                 <span class="count">(18)</span>
                             </div>
                         </div>
@@ -234,15 +237,15 @@
                         <div class="filter-section">
                             <h4>مدة الكورس</h4>
                             <div class="checkbox-group">
-                                <label><input type="checkbox"> أقل من 6 ساعات</label>
+                                <label><input type="checkbox" data-course-filter="duration" value="under-6"> أقل من 6 ساعات</label>
                                 <span class="count">(42)</span>
                             </div>
                             <div class="checkbox-group">
-                                <label><input type="checkbox"> 6 - 30 ساعة</label>
+                                <label><input type="checkbox" data-course-filter="duration" value="6-30"> 6 - 30 ساعة</label>
                                 <span class="count">(67)</span>
                             </div>
                             <div class="checkbox-group">
-                                <label><input type="checkbox"> أكثر من 30 ساعة</label>
+                                <label><input type="checkbox" data-course-filter="duration" value="over-30"> أكثر من 30 ساعة</label>
                                 <span class="count">(60)</span>
                             </div>
                         </div>
@@ -251,11 +254,11 @@
                         <div class="filter-section">
                             <h4>لغة الكورس</h4>
                             <div class="checkbox-group">
-                                <label><input type="checkbox"> العربية</label>
+                                <label><input type="checkbox" value="ar" disabled title="بيانات لغة الكورس غير متوفرة حاليًا"> العربية</label>
                                 <span class="count">(120)</span>
                             </div>
                             <div class="checkbox-group">
-                                <label><input type="checkbox"> الإنجليزية</label>
+                                <label><input type="checkbox" value="en" disabled title="بيانات لغة الكورس غير متوفرة حاليًا"> الإنجليزية</label>
                                 <span class="count">(48)</span>
                             </div>
                         </div>
@@ -264,7 +267,7 @@
                         <div class="filter-section no-border">
                             <h4>يوجد شهادة معتمدة</h4>
                             <div class="checkbox-group">
-                                <label><input type="checkbox"> نعم</label>
+                                <label><input type="checkbox" value="yes" disabled title="بيانات الشهادة غير متوفرة حاليًا"> نعم</label>
                                 <span class="count">(95)</span>
                             </div>
                         </div>
@@ -278,10 +281,10 @@
                                 <button class="view-btn active"><i class="bi bi-grid"></i> عرض شبكي</button>
                                 <button class="view-btn"><i class="bi bi-list-task"></i> عرض قائمة</button>
                             </div>
-                            <div class="results-count">عرض 1-12 من 176 كورس</div>
+                            <div class="results-count" aria-live="polite">عرض الكورسات المتاحة</div>
                         </div>
                         <!-- شبكة الكروت (تتكرر لـ 6 كروت أو أكثر) -->
-                        <div class="courses-grid">
+                        <div class="courses-grid" id="coursesGrid">
                             <!-- الكارد رقم 1 (مثال: الذكاء الاصطناعي) -->
                             <div class="course-card">
                                 <!-- غلاف الكورس -->
@@ -570,5 +573,6 @@
     <!-- ملفات الجافاسكريبت الخاصة بك -->
     <script src="/assets/js/include.js"></script>
     <script src="/assets/js/main.js"></script>
+    <script src="/assets/js/courses-page.js"></script>
 </body>
 </html>
