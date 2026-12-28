@@ -1,75 +1,251 @@
-/* Courses page refinements — scoped to .courses */
+/* Hero: full-bleed banner aligned to the supplied courses-page reference */
 .courses .head-courses {
-  min-height: clamp(350px, 32vw, 435px);
+  position: relative;
+  left: 50%;
+  width: 100vw;
+  margin-left: -50vw;
+  min-height: clamp(360px, 22vw, 414px);
+  background-image:
+    linear-gradient(90deg,
+      rgba(0, 20, 46, .78) 0%,
+      rgba(0, 26, 57, .70) 48%,
+      rgba(0, 27, 58, .53) 100%),
+    url("../images/head-courses.jpg");
   background-position: center;
+  background-repeat: no-repeat;
   background-size: cover;
   overflow: hidden;
 }
 .courses .head-courses > .row {
+  position: relative;
+  display: block;
   min-height: inherit;
-  margin-right: 0;
-  margin-left: 0;
+  margin: 0;
+}
+.courses .head-courses > .row > .col-lg-6:first-child {
+  display: none;
 }
 .courses .head-courses .contant-courses {
-  min-height: inherit;
+  position: absolute;
+  top: 50%;
+  left: 31%;
+  width: min(760px, 55%);
+  max-width: 760px;
+  min-height: 0;
+  padding: 22px 18px;
   display: flex;
   flex-direction: column;
   justify-content: center;
-  padding: clamp(24px, 4vw, 56px);
+  transform: translateY(-50%);
 }
 .courses .head-courses .contant-courses .top-contant-courses {
-  margin: 0 0 18px;
+  margin: 0 0 20px;
   text-align: center;
 }
+.courses .head-courses .courses-hero-kicker {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin: 0 auto 17px;
+  padding: 7px 15px;
+  border: 1px solid rgba(255, 255, 255, .13);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, .11);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.4;
+  backdrop-filter: blur(7px);
+  -webkit-backdrop-filter: blur(7px);
+}
+.courses .head-courses .courses-hero-kicker i {
+  font-size: 14px;
+}
 .courses .head-courses .contant-courses .top-contant-courses h3 {
-  font-size: clamp(32px, 3.2vw, 50px);
-  line-height: 1.35;
+  margin: 0;
+  color: #fff;
+  font-size: clamp(34px, 3.1vw, 50px);
+  font-weight: 800;
+  line-height: 1.3;
+}
+.courses .head-courses .contant-courses .top-contant-courses h3 span {
+  color: #10c4b2;
 }
 .courses .head-courses .contant-courses .top-contant-courses p {
-  max-width: 620px;
-  margin: 14px auto 0;
-  font-size: clamp(14px, 1.15vw, 18px);
+  max-width: 690px;
+  margin: 12px auto 0;
+  color: rgba(255, 255, 255, .88);
+  font-size: clamp(13px, 1vw, 16px);
+  font-weight: 400;
   line-height: 1.9;
+}
+.courses .head-courses .contant-courses .center-contant-courses {
+  width: 100%;
 }
 .courses .head-courses .contant-courses .center-contant-courses form {
   position: relative;
-  width: min(100%, 590px);
+  display: block !important;
+  width: min(100%, 525px);
+  height: 54px;
   margin: 0 auto;
 }
 .courses .head-courses .contant-courses .center-contant-courses form input {
+  display: block;
   width: 100%;
-  height: 56px;
+  height: 54px;
   margin: 0 !important;
-  padding: 10px 78px 10px 22px;
+  padding: 10px 22px 10px 76px;
   border: 0;
   border-radius: 14px;
-  box-shadow: 0 8px 25px rgba(0, 0, 0, .12);
+  background: #fff;
+  color: #172b43;
+  font-size: 14px;
+  text-align: right;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, .18);
+}
+.courses .head-courses .contant-courses .center-contant-courses form input::placeholder {
+  color: #9aa4af;
+  opacity: 1;
 }
 .courses .head-courses .contant-courses .center-contant-courses form .btn-outline-success {
   position: absolute;
-  z-index: 1;
-  right: 0;
+  z-index: 2;
   top: 0;
-  height: 56px;
+  right: 0;
+  left: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 58px;
   min-width: 58px;
-  padding: 10px 18px;
+  height: 54px;
+  margin: 0;
+  padding: 0;
   border: 0;
-  border-radius: 12px 0 0 12px;
+  border-radius: 0 14px 14px 0;
+  background: #10a89b;
+  color: #fff;
+  font-size: 19px;
+  box-shadow: none;
+  transform: none;
+  transition: background-color .2s ease, box-shadow .2s ease;
+}
+.courses .head-courses .contant-courses .center-contant-courses form .btn-outline-success:hover,
+.courses .head-courses .contant-courses .center-contant-courses form .btn-outline-success:focus-visible {
+  background: #0b897f;
+  color: #fff;
+  box-shadow: 0 0 0 3px rgba(16, 168, 155, .2);
 }
 .courses .head-courses .contant-courses .button-contant-courses {
   display: flex;
   flex-wrap: wrap;
-  justify-content: center;
   align-items: center;
-  gap: 10px 22px;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20px;
+  text-align: center;
 }
 .courses .head-courses .contant-courses .button-contant-courses .icon-contant-courses {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
   width: auto;
-  margin: 20px 0 0;
+  min-height: 36px;
+  margin: 0;
+  padding: 7px 13px;
+  border: 1px solid rgba(255, 255, 255, .09);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, .12);
+  color: #fff;
+  white-space: nowrap;
+  backdrop-filter: blur(7px);
+  -webkit-backdrop-filter: blur(7px);
+}
+.courses .head-courses .contant-courses .button-contant-courses .icon-contant-courses i {
+  margin: 0;
+  color: #fff;
+  font-size: 14px;
 }
 .courses .head-courses .contant-courses .button-contant-courses .icon-contant-courses span {
-  font-size: clamp(13px, 1vw, 16px);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.4;
 }
+@media (max-width: 991.98px) {
+  .courses .head-courses {
+    min-height: 390px;
+    background-position: 63% center;
+  }
+  .courses .head-courses > .row {
+    min-height: 390px;
+  }
+  .courses .head-courses .contant-courses {
+    top: 50%;
+    left: 50%;
+    width: min(760px, 94%);
+    transform: translate(-50%, -50%);
+  }
+}
+@media (max-width: 575.98px) {
+  .courses .head-courses {
+    min-height: 410px;
+    background-position: 66% center;
+    background-image:
+      linear-gradient(90deg, rgba(0, 19, 43, .82), rgba(0, 24, 53, .74)),
+      url("../images/head-courses.jpg");
+  }
+  .courses .head-courses > .row {
+    min-height: 410px;
+  }
+  .courses .head-courses .contant-courses {
+    width: 100%;
+    max-width: none;
+    padding: 22px 16px;
+  }
+  .courses .head-courses .contant-courses .top-contant-courses {
+    margin-bottom: 16px;
+  }
+  .courses .head-courses .courses-hero-kicker {
+    margin-bottom: 12px;
+  }
+  .courses .head-courses .contant-courses .top-contant-courses h3 {
+    font-size: 30px;
+  }
+  .courses .head-courses .contant-courses .top-contant-courses p {
+    margin-top: 9px;
+    font-size: 13px;
+  }
+  .courses .head-courses .contant-courses .center-contant-courses form {
+    width: 100%;
+    height: 50px;
+  }
+  .courses .head-courses .contant-courses .center-contant-courses form input {
+    height: 50px;
+    font-size: 13px;
+  }
+  .courses .head-courses .contant-courses .center-contant-courses form .btn-outline-success {
+    width: 54px;
+    min-width: 54px;
+    height: 50px;
+  }
+  .courses .head-courses .contant-courses .button-contant-courses {
+    gap: 8px;
+    margin-top: 16px;
+  }
+  .courses .head-courses .contant-courses .button-contant-courses .icon-contant-courses {
+    min-height: 32px;
+    padding: 6px 10px;
+  }
+  .courses .head-courses .contant-courses .button-contant-courses .icon-contant-courses span {
+    font-size: 11px;
+  }
+}
+
+/* End courses hero reference alignment */
+
 .courses .Categories {
   margin: 16px 0 22px;
   box-shadow: none;
