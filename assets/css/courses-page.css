@@ -1,9 +1,12 @@
 /* Hero: full-bleed banner aligned to the supplied courses-page reference */
 .courses .head-courses {
   position: relative;
-  left: 50%;
-  width: 100vw;
-  margin-left: -50vw;
+  left: auto;
+  right: auto;
+  width: auto;
+  box-sizing: border-box;
+  margin-left: calc((100% - 100vw) / 2);
+  margin-right: calc((100% - 100vw) / 2);
   min-height: clamp(360px, 22vw, 414px);
   background-image:
     linear-gradient(90deg,
