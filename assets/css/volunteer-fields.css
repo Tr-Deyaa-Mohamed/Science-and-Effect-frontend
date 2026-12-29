@@ -101,3 +101,26 @@
  .vf-hero-bottom .vf-container{font-size:12px}
 }
 @media(max-width:420px){.vf-hero-art{min-height:285px}.vf-photo-frame{height:260px;padding:7px}.vf-photo-badge{font-size:11px;padding:8px 10px}.vf-hero-actions .vf-button{width:100%}}
+
+/* Hero image and composition refinements using the repository originals */
+.volunteer-page .vf-hero-layout{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:46px}
+.volunteer-page .vf-hero-art{min-height:450px}
+.volunteer-page .vf-photo-frame{width:min(100%,560px);height:auto;aspect-ratio:3/2;padding:9px;border-radius:30px 52px 30px 52px}
+.volunteer-page .vf-photo-frame img{width:100%;height:100%;object-fit:contain;object-position:center;border-radius:20px 42px 20px 42px}
+.volunteer-page .vf-photo-badge-top{top:18px;left:-12px}
+.volunteer-page .vf-photo-badge-bottom{bottom:18px;left:-12px}
+.volunteer-page .vf-photo-ornament{inset:26px 8px 20px 30px}
+@media(max-width:991.98px){
+ .volunteer-page .vf-hero-layout{grid-template-columns:1fr;gap:22px}
+ .volunteer-page .vf-hero-art{min-height:0;padding:30px 0}
+ .volunteer-page .vf-photo-frame{width:min(100%,560px);height:auto;aspect-ratio:3/2}
+ .volunteer-page .vf-photo-badge-top{top:2px;left:4px}
+ .volunteer-page .vf-photo-badge-bottom{bottom:2px;left:4px}
+}
+@media(max-width:767.98px){
+ .volunteer-page .vf-hero-layout{grid-template-columns:1fr;text-align:center}
+ .volunteer-page .vf-hero-art{min-height:0;grid-row:auto;padding:28px 0}
+ .volunteer-page .vf-photo-frame{width:100%;height:auto;aspect-ratio:3/2}
+ .volunteer-page .vf-photo-badge-top{top:0;left:0}
+ .volunteer-page .vf-photo-badge-bottom{bottom:0;left:0}
+}
