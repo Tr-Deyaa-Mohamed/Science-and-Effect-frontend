@@ -124,3 +124,63 @@
  .volunteer-page .vf-photo-badge-top{top:0;left:0}
  .volunteer-page .vf-photo-badge-bottom{bottom:0;left:0}
 }
+
+
+/* Volunteer registration wizard — preserves the existing field cards */
+.volunteer-page .vf-wizard{max-width:760px;margin:0 auto 34px;padding:20px 22px 15px;border:1px solid #e3eeec;border-radius:18px;background:#fff;box-shadow:0 8px 24px rgba(1,45,93,.045)}
+.volunteer-page .vf-wizard-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0;padding:0;list-style:none}
+.volunteer-page .vf-wizard-steps li{display:flex;align-items:center;justify-content:center;gap:9px;color:#82919d;font-size:13px;font-weight:700}
+.volunteer-page .vf-wizard-steps li span{display:grid;place-items:center;width:30px;height:30px;border:1px solid #d8e5e3;border-radius:50%;background:#f7faf9;color:#72838c;font-weight:800}
+.volunteer-page .vf-wizard-steps li.is-active{color:#012d5d}
+.volunteer-page .vf-wizard-steps li.is-active span,.volunteer-page .vf-wizard-steps li.is-complete span{border-color:#10a89b;background:#10a89b;color:#fff}
+.volunteer-page .vf-wizard-progress{height:4px;margin-top:16px;border-radius:10px;background:#edf3f2;overflow:hidden}
+.volunteer-page .vf-wizard-progress span{display:block;width:0;height:100%;border-radius:10px;background:#10a89b;transition:width .25s ease}
+.volunteer-page .vf-card{cursor:pointer}
+.volunteer-page .vf-card-select{position:absolute;top:13px;right:13px;z-index:3;display:inline-flex;align-items:center;justify-content:center;width:25px;height:25px;margin:0;cursor:pointer}
+.volunteer-page .vf-card-select input{position:absolute;width:1px;height:1px;opacity:0}
+.volunteer-page .vf-card-check{display:grid;place-items:center;width:23px;height:23px;border:1.5px solid #cbd9d7;border-radius:7px;background:#fff;color:transparent;transition:.2s}
+.volunteer-page .vf-card.is-selected{border-color:#10a89b;background:linear-gradient(150deg,#f0faf8,#fff 75%);box-shadow:0 12px 28px rgba(16,168,155,.13)}
+.volunteer-page .vf-card.is-selected .vf-card-check{border-color:#10a89b;background:#10a89b;color:#fff}
+.volunteer-page .vf-card.is-selected .vf-card-icon{color:#0b9489}
+.volunteer-page .vf-step-actions{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:26px}
+.volunteer-page .vf-selection-actions{justify-content:center}
+.volunteer-page .vf-selection-actions .vf-button{min-width:230px}
+.volunteer-page .vf-form-step,.volunteer-page .vf-review-step,.volunteer-page .vf-success-step{max-width:900px;margin:0 auto;padding:32px;border:1px solid #e6efed;border-radius:22px;background:#fff;box-shadow:0 12px 34px rgba(1,45,93,.06)}
+.volunteer-page .vf-step-heading{text-align:center;margin-bottom:28px}
+.volunteer-page .vf-step-heading h2{margin:8px 0;color:#012d5d;font-size:clamp(24px,3vw,32px);font-weight:850}
+.volunteer-page .vf-step-heading p{margin:0;color:#687986;line-height:1.8}
+.volunteer-page .vf-form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.volunteer-page .vf-form-field{display:flex;flex-direction:column;gap:7px}
+.volunteer-page .vf-form-field label{color:#18364e;font-size:13px;font-weight:800}
+.volunteer-page .vf-form-field input,.volunteer-page .vf-form-field select,.volunteer-page .vf-form-field textarea{width:100%;min-height:46px;padding:11px 13px;border:1px solid #dce7e5;border-radius:10px;background:#fbfdfd;color:#19364b;font:inherit;font-size:14px;outline:none}
+.volunteer-page .vf-form-field textarea{resize:vertical;min-height:94px}
+.volunteer-page .vf-form-field input:focus,.volunteer-page .vf-form-field select:focus,.volunteer-page .vf-form-field textarea:focus{border-color:#10a89b;box-shadow:0 0 0 3px rgba(16,168,155,.1)}
+.volunteer-page .vf-form-field small{color:#778790;font-size:11px;line-height:1.7}
+.volunteer-page .vf-span-2{grid-column:span 2}
+.volunteer-page .vf-form-error{margin:16px 0 0;padding:11px 14px;border:1px solid #f0caca;border-radius:9px;background:#fff5f5;color:#a52a2a;font-size:13px}
+.volunteer-page .vf-review-content{display:grid;gap:16px}
+.volunteer-page .vf-review-block{padding:18px;border:1px solid #e5efed;border-radius:14px;background:#fbfdfd}
+.volunteer-page .vf-review-block h3{margin:0 0 13px;color:#012d5d;font-size:17px;font-weight:850}
+.volunteer-page .vf-review-tags{display:flex;flex-wrap:wrap;gap:8px}
+.volunteer-page .vf-review-tags span{padding:7px 12px;border-radius:20px;background:#e8f7f4;color:#087e76;font-size:13px;font-weight:700}
+.volunteer-page .vf-review-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.volunteer-page .vf-review-row{display:grid;gap:5px;padding:10px 0;border-bottom:1px solid #edf2f1}
+.volunteer-page .vf-review-row span{color:#71818b;font-size:12px}
+.volunteer-page .vf-review-row strong{color:#1b354a;font-size:13px;line-height:1.7;overflow-wrap:anywhere}
+.volunteer-page .vf-demo-warning{margin:18px 0 0;padding:12px 14px;border-radius:10px;background:#fff8e8;color:#85651c;font-size:12px;line-height:1.8}
+.volunteer-page .vf-success-step{text-align:center;padding:46px 28px}
+.volunteer-page .vf-success-icon{font-size:58px;color:#10a89b}
+.volunteer-page .vf-success-step h2{color:#012d5d;font-weight:850}
+.volunteer-page .vf-success-step p{max-width:650px;margin:12px auto;color:#627481;line-height:2}
+.volunteer-page .vf-reference{display:inline-block;margin:12px 0 22px;padding:12px 20px;border:1px dashed #10a89b;border-radius:12px;background:#f2fbf9;color:#123c52}
+.volunteer-page [hidden]{display:none!important}
+@media(max-width:767.98px){
+ .volunteer-page .vf-wizard{padding:16px 10px;margin-bottom:26px}
+ .volunteer-page .vf-wizard-steps{gap:3px}
+ .volunteer-page .vf-wizard-steps li{flex-direction:column;gap:5px;font-size:10px;text-align:center}
+ .volunteer-page .vf-form-step,.volunteer-page .vf-review-step,.volunteer-page .vf-success-step{padding:22px 16px;border-radius:16px}
+ .volunteer-page .vf-form-grid,.volunteer-page .vf-review-grid{grid-template-columns:1fr}
+ .volunteer-page .vf-span-2{grid-column:auto}
+ .volunteer-page .vf-step-actions{flex-direction:column-reverse}
+ .volunteer-page .vf-step-actions .vf-button{width:100%}
+}
