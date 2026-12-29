@@ -124,3 +124,23 @@
  .volunteer-page .vf-photo-badge-top{top:0;left:0}
  .volunteer-page .vf-photo-badge-bottom{bottom:0;left:0}
 }
+
+/* Transparent individual volunteer portrait layered beside the team photo */
+.volunteer-page .vf-hero-art{isolation:isolate}
+.volunteer-page .vf-volunteer-portrait{
+ position:absolute;z-index:3;left:-34px;bottom:-12px;
+ width:clamp(145px,30%,215px);height:auto;max-height:88%;
+ object-fit:contain;object-position:bottom center;
+ filter:drop-shadow(0 12px 15px rgba(1,45,93,.16));
+ pointer-events:none
+}
+@media(max-width:991.98px){
+ .volunteer-page .vf-volunteer-portrait{left:0;bottom:-6px;width:clamp(130px,26%,190px);max-height:82%}
+}
+@media(max-width:767.98px){
+ .volunteer-page .vf-hero-art{padding:42px 0 34px}
+ .volunteer-page .vf-volunteer-portrait{left:0;bottom:0;width:27%;max-height:76%}
+}
+@media(max-width:420px){
+ .volunteer-page .vf-volunteer-portrait{width:25%;left:-2px;bottom:0}
+}
