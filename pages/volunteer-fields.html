@@ -51,6 +51,14 @@
 
     <section class="vf-fields-section" id="fields">
       <div class="container vf-container">
+        <div class="vf-wizard" aria-label="مراحل طلب التطوع">
+          <ol class="vf-wizard-steps">
+            <li class="is-active" data-step-indicator="1"><span>1</span><b>اختيار المجال</b></li>
+            <li data-step-indicator="2"><span>2</span><b>البيانات الشخصية</b></li>
+            <li data-step-indicator="3"><span>3</span><b>مراجعة الطلب</b></li>
+          </ol>
+          <div class="vf-wizard-progress"><span id="vf-wizard-progress-bar"></span></div>
+        </div>
         <header class="vf-section-heading">
           <span>اختر المجال الأقرب لمهاراتك</span>
           <h2>مجالات التطوع المتاحة</h2>
@@ -58,7 +66,8 @@
         </header>
 
         <div class="vf-grid">
-          <article class="vf-card">
+          <article class="vf-card" data-volunteer-card>
+            <label class="vf-card-select"><input type="checkbox" class="vf-field-choice" value="field-1" aria-label="اختيار مجال التطوع"><span class="vf-card-check" aria-hidden="true"><i class="bi bi-check2"></i></span></label>
             <div class="vf-card-icon"><i class="bi bi-megaphone" aria-hidden="true"></i></div>
             <h3>التسويق</h3>
             <p>المساهمة في تسويق المبادرة وبرامجها التعليمية، والتعريف بأنشطتها وفرصها المختلفة.</p>
@@ -66,7 +75,8 @@
             <div class="vf-details" id="vf-detail-marketing" hidden><h4>طبيعة المساهمة</h4><ul><li>المساهمة في تسويق المبادرة.</li><li>التعريف بالبرامج التعليمية والأنشطة.</li><li>نشر فرص المبادرة المختلفة.</li></ul></div>
           </article>
 
-          <article class="vf-card">
+          <article class="vf-card" data-volunteer-card>
+            <label class="vf-card-select"><input type="checkbox" class="vf-field-choice" value="field-2" aria-label="اختيار مجال التطوع"><span class="vf-card-check" aria-hidden="true"><i class="bi bi-check2"></i></span></label>
             <div class="vf-card-icon"><i class="bi bi-chat-square-heart" aria-hidden="true"></i></div>
             <h3>السوشيال ميديا</h3>
             <p>المساهمة في إدارة صفحات التواصل الاجتماعي، وإعداد المحتوى وتنظيم النشر والتفاعل مع الجمهور.</p>
@@ -74,7 +84,8 @@
             <div class="vf-details" id="vf-detail-social" hidden><h4>طبيعة المساهمة</h4><ul><li>المساهمة في إدارة صفحات التواصل الاجتماعي.</li><li>إعداد المحتوى وتنظيم النشر.</li><li>التفاعل مع الجمهور.</li></ul></div>
           </article>
 
-          <article class="vf-card">
+          <article class="vf-card" data-volunteer-card>
+            <label class="vf-card-select"><input type="checkbox" class="vf-field-choice" value="field-3" aria-label="اختيار مجال التطوع"><span class="vf-card-check" aria-hidden="true"><i class="bi bi-check2"></i></span></label>
             <div class="vf-card-icon"><i class="bi bi-kanban" aria-hidden="true"></i></div>
             <h3>التنظيم والإدارة</h3>
             <p>المشاركة في تنظيم وإدارة الأعمال والأنشطة والمهام الداخلية، والمساعدة في متابعة سير العمل.</p>
@@ -82,7 +93,8 @@
             <div class="vf-details" id="vf-detail-management" hidden><h4>طبيعة المساهمة</h4><ul><li>تنظيم وإدارة الأعمال والأنشطة.</li><li>المشاركة في المهام الداخلية.</li><li>المساعدة في متابعة سير العمل.</li></ul></div>
           </article>
 
-          <article class="vf-card">
+          <article class="vf-card" data-volunteer-card>
+            <label class="vf-card-select"><input type="checkbox" class="vf-field-choice" value="field-4" aria-label="اختيار مجال التطوع"><span class="vf-card-check" aria-hidden="true"><i class="bi bi-check2"></i></span></label>
             <div class="vf-card-icon"><i class="bi bi-people" aria-hidden="true"></i></div>
             <h3>العلاقات والتواصل</h3>
             <p>المساهمة في بناء العلاقات والتواصل مع الطلاب والمدربين والمؤسسات والجهات المختلفة، ومتابعة التواصل حسب طبيعة المسؤوليات.</p>
@@ -90,7 +102,8 @@
             <div class="vf-details" id="vf-detail-relations" hidden><h4>طبيعة المساهمة</h4><ul><li>بناء العلاقات مع الطلاب والمدربين.</li><li>التواصل مع المؤسسات والجهات المختلفة.</li><li>متابعة التواصل وفق طبيعة المسؤوليات.</li></ul></div>
           </article>
 
-          <article class="vf-card vf-card-ambassadors">
+          <article class="vf-card vf-card-ambassadors" data-volunteer-card>
+            <label class="vf-card-select"><input type="checkbox" class="vf-field-choice" value="field-5" aria-label="اختيار مجال التطوع"><span class="vf-card-check" aria-hidden="true"><i class="bi bi-check2"></i></span></label>
             <span class="vf-featured-label"><i class="bi bi-stars"></i> فرصة مميزة</span>
             <div class="vf-card-icon"><i class="bi bi-globe-americas" aria-hidden="true"></i></div>
             <h3>سفراء علماً وأثر</h3>
@@ -99,7 +112,8 @@
             <div class="vf-details" id="vf-detail-ambassadors" hidden><h4>دور السفير</h4><ul><li>تمثيل المبادرة في نطاقه الجغرافي.</li><li>نشر رسالة المبادرة والتعريف بأنشطتها.</li><li>بناء شبكة تواصل محلية في المحافظات والدول المختلفة.</li></ul><p class="vf-ambassador-note">السفير حلقة وصل بين المبادرة والمجتمع في نطاقه الجغرافي.</p></div>
           </article>
 
-          <article class="vf-card">
+          <article class="vf-card" data-volunteer-card>
+            <label class="vf-card-select"><input type="checkbox" class="vf-field-choice" value="field-6" aria-label="اختيار مجال التطوع"><span class="vf-card-check" aria-hidden="true"><i class="bi bi-check2"></i></span></label>
             <div class="vf-card-icon"><i class="bi bi-palette" aria-hidden="true"></i></div>
             <h3>التصميم والجرافيك</h3>
             <p>المشاركة في تصميم المنشورات والإعلانات والمواد البصرية الخاصة بالمبادرة وبرامجها.</p>
@@ -107,7 +121,8 @@
             <div class="vf-details" id="vf-detail-design" hidden><h4>طبيعة المساهمة</h4><ul><li>تصميم المنشورات والإعلانات.</li><li>إنتاج المواد البصرية الخاصة بالمبادرة وبرامجها.</li></ul></div>
           </article>
 
-          <article class="vf-card">
+          <article class="vf-card" data-volunteer-card>
+            <label class="vf-card-select"><input type="checkbox" class="vf-field-choice" value="field-7" aria-label="اختيار مجال التطوع"><span class="vf-card-check" aria-hidden="true"><i class="bi bi-check2"></i></span></label>
             <div class="vf-card-icon"><i class="bi bi-camera-reels" aria-hidden="true"></i></div>
             <h3>المونتاج والتصوير</h3>
             <p>المساهمة في تصوير الأنشطة والفعاليات وإنتاج وتحرير الفيديوهات والمحتوى المرئي.</p>
@@ -115,7 +130,8 @@
             <div class="vf-details" id="vf-detail-media" hidden><h4>طبيعة المساهمة</h4><ul><li>تصوير الأنشطة والفعاليات.</li><li>إنتاج وتحرير الفيديوهات.</li><li>إعداد المحتوى المرئي.</li></ul></div>
           </article>
 
-          <article class="vf-card">
+          <article class="vf-card" data-volunteer-card>
+            <label class="vf-card-select"><input type="checkbox" class="vf-field-choice" value="field-8" aria-label="اختيار مجال التطوع"><span class="vf-card-check" aria-hidden="true"><i class="bi bi-check2"></i></span></label>
             <div class="vf-card-icon"><i class="bi bi-code-slash" aria-hidden="true"></i></div>
             <h3>البرمجة</h3>
             <p>المشاركة في تطوير المنصة التعليمية والمشروعات التقنية والأنظمة الرقمية الخاصة بالمبادرة.</p>
@@ -125,6 +141,35 @@
         </div>
       </div>
     </section>
+      <section class="vf-form-step" id="vf-step-2" hidden aria-labelledby="vf-step-2-title">
+        <div class="vf-step-heading"><span class="vf-kicker">الخطوة الثانية من ثلاث خطوات</span><h2 id="vf-step-2-title">بياناتك الشخصية</h2><p>أدخل بياناتك الأساسية حتى نتعرف عليك وعلى خبراتك.</p></div>
+        <form id="vf-volunteer-form" novalidate>
+          <div class="vf-form-grid">
+            <div class="vf-form-field vf-span-2"><label for="vf-fullname">الاسم بالكامل *</label><input id="vf-fullname" name="fullname" autocomplete="name" required></div>
+            <div class="vf-form-field"><label for="vf-email">البريد الإلكتروني *</label><input id="vf-email" name="email" type="email" autocomplete="email" required></div>
+            <div class="vf-form-field"><label for="vf-phone">رقم الهاتف / واتساب *</label><input id="vf-phone" name="phone" type="tel" autocomplete="tel" required></div>
+            <div class="vf-form-field"><label for="vf-birthdate">تاريخ الميلاد</label><input id="vf-birthdate" name="birthdate" type="date"></div>
+            <div class="vf-form-field"><label for="vf-location">المحافظة أو الدولة *</label><input id="vf-location" name="location" autocomplete="address-level1" required></div>
+            <div class="vf-form-field"><label for="vf-education">المؤهل الدراسي</label><input id="vf-education" name="education"></div>
+            <div class="vf-form-field"><label for="vf-gradyear">سنة التخرج أو الفرقة الدراسية</label><input id="vf-gradyear" name="gradyear"></div>
+            <div class="vf-form-field"><label for="vf-status">الحالة الحالية *</label><select id="vf-status" name="status" required><option value="">اختر الحالة</option><option>طالب</option><option>خريج</option><option>موظف</option><option>غير ذلك</option></select></div>
+            <div class="vf-form-field vf-span-2"><label for="vf-bio">نبذة مختصرة عنك *</label><textarea id="vf-bio" name="bio" rows="3" required placeholder="عرّفنا بنفسك واهتماماتك باختصار"></textarea></div>
+            <div class="vf-form-field vf-span-2"><label for="vf-skills">المهارات والخبرات ذات الصلة بالمجالات المختارة *</label><textarea id="vf-skills" name="skills" rows="4" required placeholder="اكتب المهارات أو الخبرات التي يمكن أن تساهم بها"></textarea></div>
+            <div class="vf-form-field vf-span-2"><label for="vf-cv">السيرة الذاتية (اختياري)</label><input id="vf-cv" name="cv" type="file" accept=".pdf,.doc,.docx"><small>يمكن إرفاق ملف PDF أو Word، ولن يتم رفعه أو حفظه على خادم في هذه المعاينة.</small></div>
+          </div>
+          <p class="vf-form-error" id="vf-form-error" role="alert" hidden></p>
+          <div class="vf-step-actions"><button type="button" class="vf-button vf-button-outline" data-wizard-back>رجوع لاختيار المجال</button><button type="submit" class="vf-button vf-button-primary">مراجعة الطلب <i class="bi bi-arrow-left"></i></button></div>
+        </form>
+      </section>
+      <section class="vf-review-step" id="vf-step-3" hidden aria-labelledby="vf-step-3-title">
+        <div class="vf-step-heading"><span class="vf-kicker">الخطوة الثالثة من ثلاث خطوات</span><h2 id="vf-step-3-title">راجع طلبك قبل التأكيد</h2><p>تأكد من صحة البيانات والمجالات التي اخترتها.</p></div>
+        <div id="vf-review-content" class="vf-review-content"></div>
+        <div class="vf-step-actions"><button type="button" class="vf-button vf-button-outline" data-wizard-back>تعديل البيانات</button><button type="button" class="vf-button vf-button-primary" id="vf-demo-submit">تأكيد الطلب للمعاينة <i class="bi bi-check2"></i></button></div>
+        <p class="vf-demo-warning"><i class="bi bi-info-circle"></i> هذه معاينة للواجهة فقط. لن يتم إرسال الطلب أو حفظه فعلياً قبل ربط الـBackend.</p>
+      </section>
+      <section class="vf-success-step" id="vf-step-success" hidden aria-live="polite">
+        <div class="vf-success-icon"><i class="bi bi-check2-circle"></i></div><h2>تم تجهيز طلبك بنجاح!</h2><p>هذه رسالة تجريبية لعرض شكل التأكيد. الطلب لم يُرسل فعلياً، وسيظل الإرسال معطلاً حتى ربط نظام الـBackend.</p><div class="vf-reference">رقم مرجعي تجريبي: <strong id="vf-demo-reference"></strong></div><button type="button" class="vf-button vf-button-outline" id="vf-edit-after-preview">العودة إلى الطلب</button>
+      </section>
 
     <section class="vf-nature-section">
       <div class="container vf-container vf-nature-inner">
@@ -145,8 +190,8 @@
             <h2>لديك مهارة تستطيع أن تصنع بها أثراً؟</h2>
             <p>تعرّف على المجالات واختر ما يناسبك، وسنعلن عن آلية التقديم فور تجهيزها.</p>
           </div>
-          <button class="vf-button vf-button-disabled" type="button" disabled aria-disabled="true">انضم إلى فريقنا التطوعي <i class="bi bi-arrow-left"></i></button>
-          <small class="vf-join-note">التقديم الإلكتروني غير مفعّل حالياً؛ لا يوجد في المشروع نموذج تسجيل متطوعين جاهز.</small>
+          <a class="vf-button vf-button-primary" href="#fields">ابدأ طلب التطوع <i class="bi bi-arrow-left"></i></a>
+          <small class="vf-join-note">يمكنك استعراض المجالات وإكمال خطوات الطلب التجريبية داخل الصفحة.</small>
         </div>
       </div>
     </section>
