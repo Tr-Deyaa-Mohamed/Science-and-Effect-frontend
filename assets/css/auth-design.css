@@ -1243,3 +1243,23 @@
  .auth-legal-footer nav{gap:9px}
  .auth-legal-footer a{font-size:11px}
 }
+
+
+/* Login language selector — brand-aligned compact control */
+.login .right .language-switcher{position:relative;display:flex;justify-content:flex-start;margin:0 0 14px;z-index:5}
+.login .right .language-switcher__trigger{display:inline-flex;align-items:center;gap:9px;min-height:40px;padding:8px 13px;border:1px solid #dce8eb;border-radius:999px;background:#fff;color:#012d5d;font:700 13px/1.2 inherit;box-shadow:0 3px 12px rgba(1,45,93,.045);transition:border-color .2s,background .2s,box-shadow .2s}
+.login .right .language-switcher__trigger:hover,.login .right .language-switcher__trigger[aria-expanded="true"]{border-color:#10a89b;background:#f5fbfa;box-shadow:0 4px 14px rgba(16,168,155,.1)}
+.login .right .language-switcher__trigger>i:first-child{color:#10a89b;font-size:16px}
+.login .right .language-switcher__chevron{font-size:10px;color:#82919d}
+.login .right .language-switcher__menu{min-width:150px;padding:6px;border:1px solid #e7eef0;border-radius:12px;box-shadow:0 12px 28px rgba(1,45,93,.12)}
+.login .right .language-switcher__menu .dropdown-item{padding:9px 11px;border-radius:8px;color:#40566b;font-size:13px;text-align:start}
+.login .right .language-switcher__menu .dropdown-item:hover{background:#eef8f6;color:#078d83}
+.login .right .language-switcher__menu .dropdown-item.active{background:#e7f6f3;color:#078d83;font-weight:800}
+.login[dir="ltr"] .right .language-switcher{justify-content:flex-end}
+html[dir="ltr"] .login .right .style-detelis,html[dir="ltr"] .login .right .style-detelis .title-form{text-align:left}
+html[dir="ltr"] .login .right .style-detelis form label{text-align:left}
+html[dir="ltr"] .login .right .style-detelis form input{text-align:left}
+html[dir="ltr"] .login .right .style-detelis .form-text{text-align:left}
+html[dir="ltr"] .login .right .style-detelis .tab-option-login{direction:ltr}
+html[dir="ltr"] .login .right .style-detelis .tools-help-login{text-align:center}
+html[dir="ltr"] .login .right .language-switcher{justify-content:flex-end}
