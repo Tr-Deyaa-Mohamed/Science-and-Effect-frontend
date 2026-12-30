@@ -156,5 +156,54 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
+
+  // Monthly volunteer spotlight: demo slide content; original photos remain the same.
+  const monthlySlides = [
+    [
+      ['عمر خالد الدسوقي','منسق تنظيم الفعاليات • 95 ساعة','رؤية الابتسامة على وجوه المستفيدين من الورش التعليمية أكبر دافع يجعلني أبذل كل طاقتي مع الفريق.','4.8','12 فعالية','⭐ متميز • إدارة الفعاليات'],
+      ['فاطمة الزهراء محمود','مجال: التصميم والجرافيك • 120 ساعة تطوعية','التطوع مش مجرد تقديم مساعدة، لكنه رحلة حقيقية لترك أثر ملموس وتطوير مهاراتي في بيئة ملهمة.','4.9','18 مبادرة منجزة','🏅 المركز الأول • متطوع الشهر'],
+      ['سارة أحمد عبدالله','كاتبة محتوى تعليمي • 88 ساعة','الكتابة لطلاب العلم شرف عظيم، وهنا وجدت المساحة الحقيقية لصناعة محتوى يثري العقول ويترك أثراً طيباً.','4.9','24 مادة علمية','⭐ متميز • صناعة المحتوى']
+    ],
+    [
+      ['أحمد محمود علي','مسؤول تنسيق الفرق • 102 ساعة','العمل بروح الفريق علّمني أن التفاصيل الصغيرة تصنع فرقاً كبيراً في نجاح أي مبادرة.','4.8','15 مهمة','⭐ متميز • التنظيم والإدارة'],
+      ['مريم حسن إبراهيم','مصممة جرافيك • 116 ساعة','كل تصميم فرصة لتوصيل فكرة نافعة وترك أثر جميل يصل إلى أشخاص أكثر.','5.0','21 تصميم','🏅 المركز الأول • متطوع الشهر'],
+      ['يوسف محمد سامي','مطور واجهات • 91 ساعة','أجمل ما في التطوع أن خبرتك تتحول إلى فرصة تعلم ونفع حقيقي للآخرين.','4.9','9 مهام تقنية','⭐ متميز • البرمجة']
+    ],
+    [
+      ['ندى أحمد مصطفى','مسؤولة تواصل • 98 ساعة','التواصل الحقيقي يبدأ بالاهتمام، وينمو بالتعاون والاحترام المتبادل.','4.9','17 متابعة','⭐ متميز • العلاقات والتواصل'],
+      ['محمد إبراهيم حسن','سفير المبادرة • 124 ساعة','فخور أن أكون حلقة وصل تنقل رسالة العلم والأثر إلى مجتمعي.','5.0','6 فعاليات','🏅 المركز الأول • متطوع الشهر'],
+      ['آية خالد محمود','صانعة محتوى • 86 ساعة','الكلمة الطيبة والمعلومة المفيدة قد تفتحان باباً جديداً لشخص يحتاج فرصة.','4.8','20 منشوراً','⭐ متميز • السوشيال ميديا']
+    ],
+    [
+      ['كريم علي حسن','مصور فعاليات • 90 ساعة','توثيق لحظات التعلم يجعل أثرها ممتداً حتى بعد انتهاء الفعالية.','4.8','11 فعالية','⭐ متميز • التصوير'],
+      ['رحمة سامح عادل','منسقة مبادرات • 119 ساعة','كل ساعة تطوع هي استثمار في مجتمع أكثر تعاوناً ووعياً.','4.9','16 مبادرة','🏅 المركز الأول • متطوع الشهر'],
+      ['زياد أحمد فوزي','مسوق رقمي • 87 ساعة','سعيد بأن أساهم في وصول فرص التعلم إلى أشخاص لم يكونوا يعرفون بوجودها.','4.7','14 حملة','⭐ متميز • التسويق']
+    ]
+  ];
+  const monthlyGrid = document.querySelector('#vf-monthly-grid');
+  const monthlyDots = [...document.querySelectorAll('[data-monthly-slide]')];
+  let monthlyIndex = 0;
+  const monthlyImages = [
+    'https://raw.githubusercontent.com/Tr-Deyaa-Mohamed/Science-and-Effect-frontend/main/assets/images/card/volun-001.jpeg',
+    'https://raw.githubusercontent.com/Tr-Deyaa-Mohamed/Science-and-Effect-frontend/main/assets/images/card/volun-002.jpeg',
+    'https://raw.githubusercontent.com/Tr-Deyaa-Mohamed/Science-and-Effect-frontend/main/assets/images/card/volun-003.jpeg'
+  ];
+  function renderMonthlySlide(index) {
+    monthlyIndex = (index + monthlySlides.length) % monthlySlides.length;
+    monthlyGrid.innerHTML = monthlySlides[monthlyIndex].map((person, i) => `
+      <article class="vf-monthly-card ${i === 1 ? 'is-featured' : ''}">
+        <div class="vf-monthly-photo"><img src="${monthlyImages[i]}" alt="صورة ${person[0]}" loading="lazy"></div>
+        <span class="vf-monthly-role">${person[5]}</span><h3>${person[0]}</h3>
+        <p class="vf-monthly-job">${person[1]}</p><blockquote>${person[2]}</blockquote>
+        <div class="vf-monthly-stats"><span>${person[3]} <i class="bi bi-star-fill"></i></span><span>${person[4]} <i class="bi bi-stars"></i></span></div>
+        ${i === 1 ? '<span class="vf-monthly-featured-cta">اقرأ قصتها كاملة <i class="bi bi-arrow-left"></i></span>' : ''}
+      </article>`).join('');
+    monthlyDots.forEach((dot, i) => dot.classList.toggle('is-active', i === monthlyIndex));
+  }
+  document.querySelector('#vf-monthly-prev')?.addEventListener('click', () => renderMonthlySlide(monthlyIndex - 1));
+  document.querySelector('#vf-monthly-next')?.addEventListener('click', () => renderMonthlySlide(monthlyIndex + 1));
+  monthlyDots.forEach(dot => dot.addEventListener('click', () => renderMonthlySlide(Number(dot.dataset.monthlySlide))));
+  renderMonthlySlide(0);
+
   showStep(1);
 });
