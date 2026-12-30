@@ -39,15 +39,16 @@
     <div class="container">
         <div class="row">
             <section class="right  col-md-6">
-                <!-- Example split danger button -->
-                <div class="btn-group">
-                    <button type="button" class="btn btn-danger"><i class="bi bi-globe-americas"></i> اللغة </button>
-                    <button type="button" class="btn btn-danger dropdown-toggle dropdown-toggle-split" data-bs-toggle="dropdown" aria-expanded="false">
-                        <span class="visually-hidden">Toggle Dropdown</span>
+                <div class="dropdown language-switcher">
+                    <button class="language-switcher__trigger" type="button" id="loginLanguageMenu"
+                            data-bs-toggle="dropdown" aria-expanded="false" aria-label="اختيار اللغة">
+                        <i class="bi bi-globe2" aria-hidden="true"></i>
+                        <span data-current-language>العربية</span>
+                        <i class="bi bi-chevron-down language-switcher__chevron" aria-hidden="true"></i>
                     </button>
-                    <ul class="dropdown-menu">
-                        <li><a class="dropdown-item" href="#">العربية</a></li>
-                        <li><a class="dropdown-item" href="#">الانجليزية</a></li>
+                    <ul class="dropdown-menu language-switcher__menu" aria-labelledby="loginLanguageMenu">
+                        <li><button class="dropdown-item active" type="button" data-language-option="ar" lang="ar">العربية</button></li>
+                        <li><button class="dropdown-item" type="button" data-language-option="en" lang="en">English</button></li>
                     </ul>
                 </div>
                 <div class="style-detelis">
@@ -164,5 +165,6 @@
     <script src="../assets/js/bootstrap.bundle.min.js"></script>
     <!-- ملفات الجافاسكريبت الخاصة بك -->
     <script src="../assets/js/main.js"></script>
+    <script src="../assets/js/auth-language.js"></script>
 </body>
 </html>
