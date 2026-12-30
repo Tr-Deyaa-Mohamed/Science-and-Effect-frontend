@@ -121,3 +121,19 @@
  .other-instructor-courses__track{scroll-behavior:auto}
  .other-instructor-course-card{transition:none}
 }
+
+/* Final alignment refinements to match the approved reference */
+.course-details>.container-fluid>.row{direction:ltr}
+.course-details-right,.course-details-left{direction:rtl}
+.course-details .course-sidebar{direction:rtl}
+.course-details .course-hero{direction:rtl}
+.course-details .hero-content{direction:rtl}
+.other-instructor-courses__track{direction:ltr}
+.other-instructor-course-card{direction:rtl;text-align:right}
+.other-instructor-courses__heading{direction:rtl}
+.course-details .course-tabs{direction:rtl}
+.course-details .tab-content-wrapper{direction:rtl}
+@media(max-width:991.98px){
+ .course-details>.container-fluid>.row{direction:rtl}
+ .course-details-right,.course-details-left{direction:rtl}
+}
