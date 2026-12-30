@@ -184,3 +184,20 @@
  .volunteer-page .vf-step-actions{flex-direction:column-reverse}
  .volunteer-page .vf-step-actions .vf-button{width:100%}
 }
+
+
+/* Volunteer benefits section — isolated additions */
+.volunteer-page .vf-benefits-section{padding:72px 0 78px;background:linear-gradient(180deg,#f6fbfa 0%,#fff 100%);border-top:1px solid #e9f1ef;border-bottom:1px solid #edf2f1}
+.volunteer-page .vf-benefits-heading{max-width:690px;margin:0 auto 36px;text-align:center}
+.volunteer-page .vf-benefits-heading h2{margin:9px 0 10px;color:#012d5d;font-size:clamp(27px,3vw,35px);font-weight:850}
+.volunteer-page .vf-benefits-heading p{margin:0;color:#5d7180;font-size:16px;line-height:1.9}
+.volunteer-page .vf-benefits-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.volunteer-page .vf-benefit-card{position:relative;min-width:0;padding:27px 25px 25px;border:1px solid #e3eeec;border-radius:17px;background:#fff;box-shadow:0 7px 22px rgba(1,45,93,.045);transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease}
+.volunteer-page .vf-benefit-card:hover{transform:translateY(-4px);border-color:#b7ded8;box-shadow:0 14px 29px rgba(1,45,93,.085)}
+.volunteer-page .vf-benefit-icon{display:grid;place-items:center;width:52px;height:52px;margin-bottom:18px;border-radius:15px;background:#e9f7f5;color:#0b9489}
+.volunteer-page .vf-benefit-icon i{font-size:25px;line-height:1}
+.volunteer-page .vf-benefit-card h3{margin:0 0 10px;color:#012d5d;font-size:17px;font-weight:850;line-height:1.65}
+.volunteer-page .vf-benefit-card p{margin:0;color:#637484;font-size:13px;line-height:1.95}
+@media(max-width:991.98px){.volunteer-page .vf-benefits-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.volunteer-page .vf-benefits-section{padding:60px 0 64px}}
+@media(max-width:575.98px){.volunteer-page .vf-benefits-grid{grid-template-columns:1fr;gap:13px}.volunteer-page .vf-benefit-card{padding:22px 20px}.volunteer-page .vf-benefits-heading{margin-bottom:27px}.volunteer-page .vf-benefits-heading p{font-size:14px}}
+@media(prefers-reduced-motion:reduce){.volunteer-page .vf-benefit-card{transition:none}}
