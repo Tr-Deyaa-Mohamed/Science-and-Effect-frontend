@@ -201,3 +201,35 @@
 @media(max-width:991.98px){.volunteer-page .vf-benefits-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.volunteer-page .vf-benefits-section{padding:60px 0 64px}}
 @media(max-width:575.98px){.volunteer-page .vf-benefits-grid{grid-template-columns:1fr;gap:13px}.volunteer-page .vf-benefit-card{padding:22px 20px}.volunteer-page .vf-benefits-heading{margin-bottom:27px}.volunteer-page .vf-benefits-heading p{font-size:14px}}
 @media(prefers-reduced-motion:reduce){.volunteer-page .vf-benefit-card{transition:none}}
+
+
+/* Monthly volunteer spotlight carousel */
+.volunteer-page .vf-monthly-section{position:relative;isolation:isolate;overflow:hidden;padding:76px 0 70px;background:linear-gradient(135deg,#f7fbfa 0%,#edf8f6 100%);border-top:1px solid #e5efed}
+.volunteer-page .vf-monthly-heading{max-width:720px;margin:0 auto 24px;text-align:center}
+.volunteer-page .vf-monthly-eyebrow{display:inline-flex;align-items:center;gap:7px;padding:9px 17px;border:1px solid #d8e9e5;border-radius:12px;background:#fff;color:#14584f;font-size:13px;font-weight:800;box-shadow:0 5px 16px rgba(1,45,93,.05)}
+.volunteer-page .vf-monthly-heading h2{margin:12px 0 7px;color:#102e49;font-size:clamp(28px,3.2vw,40px);font-weight:900}
+.volunteer-page .vf-monthly-heading p{max-width:600px;margin:0 auto;color:#43545c;font-size:15px;line-height:1.9}
+.volunteer-page .vf-monthly-toolbar{display:flex;align-items:center;justify-content:space-between;max-width:1120px;margin:0 auto 12px}
+.volunteer-page .vf-monthly-date{padding:7px 12px;border:1px solid #d4e5e1;border-radius:22px;background:#f5fbf9;color:#284a50;font-size:12px}
+.volunteer-page .vf-monthly-controls{display:flex;gap:9px}
+.volunteer-page .vf-monthly-arrow{display:grid;place-items:center;width:42px;height:42px;border:1.5px solid #163d56;border-radius:50%;background:#f8fcfb;color:#163d56;font-size:18px;transition:.2s}
+.volunteer-page .vf-monthly-arrow:hover{background:#012d5d;color:#fff}
+.volunteer-page .vf-monthly-arrow:last-child{border-color:#b59233;color:#a17c20}
+.volunteer-page .vf-monthly-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:center;gap:22px;max-width:1120px;margin:0 auto}
+.volunteer-page .vf-monthly-card{min-width:0;padding:13px 13px 17px;border:1px solid #e1eae8;border-radius:23px;background:rgba(255,255,255,.92);box-shadow:0 9px 24px rgba(20,53,65,.11);text-align:center;transition:transform .25s,border-color .25s,box-shadow .25s}
+.volunteer-page .vf-monthly-card.is-featured{padding:15px 15px 19px;border:2px solid #399486;outline:2px solid rgba(181,146,51,.7);outline-offset:3px;box-shadow:0 13px 30px rgba(16,91,82,.15);transform:translateY(-7px)}
+.volunteer-page .vf-monthly-photo{height:174px;overflow:hidden;border-radius:14px;background:#e9f1ef}
+.volunteer-page .vf-monthly-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+.volunteer-page .vf-monthly-role{display:inline-block;position:relative;margin-top:-15px;padding:6px 12px;border:1px solid #dce8e5;border-radius:18px;background:#f5fbf9;color:#27434b;font-size:11px;font-weight:800}
+.volunteer-page .vf-monthly-card h3{margin:11px 0 3px;color:#102d48;font-size:19px;font-weight:900}
+.volunteer-page .vf-monthly-job{margin:0 0 10px;color:#465c64;font-size:12px}
+.volunteer-page .vf-monthly-card blockquote{position:relative;min-height:68px;margin:0;padding:11px 12px;border:1px solid #d5e4e0;border-radius:12px;background:#f1f8f6;color:#293f45;font-size:12px;line-height:1.8}
+.volunteer-page .vf-monthly-stats{display:flex;justify-content:center;gap:18px;margin-top:11px;color:#263c43;font-size:12px}
+.volunteer-page .vf-monthly-stats i{color:#b59233}
+.volunteer-page .vf-monthly-featured-cta{display:inline-block;margin-top:12px;padding:7px 15px;border:1px solid #b59233;border-radius:9px;background:#0b8179;color:#fff;font-size:12px;font-weight:800;box-shadow:0 3px 8px rgba(1,45,93,.13)}
+.volunteer-page .vf-monthly-dots{display:flex;justify-content:center;gap:9px;margin-top:26px}
+.volunteer-page .vf-monthly-dots button{width:10px;height:10px;padding:0;border:0;border-radius:50%;background:#b7d5d0}
+.volunteer-page .vf-monthly-dots button.is-active{background:#0b8179;box-shadow:0 0 0 3px rgba(11,129,121,.13)}
+.volunteer-page .vf-monthly-decoration{position:absolute;z-index:-1;color:rgba(16,112,101,.2);font-size:76px;transform:rotate(-25deg)}
+.volunteer-page .vf-monthly-decoration-one{top:48px;left:5%}.volunteer-page .vf-monthly-decoration-two{right:5%;bottom:30px}
+@media(max-width:767.98px){.volunteer-page .vf-monthly-section{padding:55px 0}.volunteer-page .vf-monthly-grid{grid-template-columns:1fr;max-width:430px}.volunteer-page .vf-monthly-card:not(.is-featured){display:none}.volunteer-page .vf-monthly-card.is-featured{transform:none}.volunteer-page .vf-monthly-photo{height:210px}.volunteer-page .vf-monthly-toolbar{margin-bottom:15px}.volunteer-page .vf-monthly-heading p{font-size:13px}}
