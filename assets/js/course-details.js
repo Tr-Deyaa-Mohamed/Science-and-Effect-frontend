@@ -84,7 +84,7 @@
 
       const instructor = document.createElement("p");
       instructor.className = "other-instructor-course-card__instructor";
-      instructor.textContent = course.instructorName || "أ. ضياء محمد";
+      instructor.textContent = course.instructorName || "";
 
       const meta = document.createElement("div");
       meta.className = "other-instructor-course-card__meta";
