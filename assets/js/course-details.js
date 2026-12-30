@@ -3,34 +3,6 @@
 (() => {
   "use strict";
 
-  const DEMO_COURSE_DATA = {
-    currentCourseId: "ai-beginners-01",
-    instructorId: "instructor-deyaa-01",
-    otherCourses: [
-      {
-        id: "photoshop-basics-02", instructorId: "instructor-deyaa-01",
-        status: "published", available: true,
-        title: "الفوتوشوب للمبتدئين", instructorName: "أ. ضياء محمد",
-        priceLabel: "209 جنيه", rating: "4.8",
-        image: "/assets/images/card/1.jpg", url: "course-details.html?course=photoshop-basics-02"
-      },
-      {
-        id: "excel-practical-03", instructorId: "instructor-deyaa-01",
-        status: "published", available: true,
-        title: "إكسيل من الصفر", instructorName: "أ. ضياء محمد",
-        priceLabel: "159 جنيه", rating: "4.9",
-        image: "/assets/images/card/2.jpg", url: "course-details.html?course=excel-practical-03"
-      },
-      {
-        id: "web-development-04", instructorId: "instructor-deyaa-01",
-        status: "published", available: true,
-        title: "تصميم وتطوير المواقع", instructorName: "أ. ضياء محمد",
-        priceLabel: "179 جنيه", rating: "4.7",
-        image: "/assets/images/card/3.png", url: "course-details.html?course=web-development-04"
-      }
-    ]
-  };
-
   document.addEventListener("DOMContentLoaded", () => {
     initCourseTabs();
     initInstructorCourses();
@@ -70,10 +42,10 @@
     const next = section.querySelector("[data-course-next]");
 
     // API payload can replace this temporary dataset without changing the UI.
-    const payload = window.courseDetailsData || DEMO_COURSE_DATA;
-    const currentId = String(payload.currentCourseId ?? "");
-    const instructorId = String(payload.instructorId ?? "");
-    const courses = Array.isArray(payload.otherCourses) ? payload.otherCourses : [];
+    const payload = window.courseDetailsData;
+    const currentId = payload && payload.currentCourseId != null ? String(payload.currentCourseId) : "";
+    const instructorId = payload && payload.instructorId != null ? String(payload.instructorId) : "";
+    const courses = Array.isArray(payload && payload.otherCourses) ? payload.otherCourses : [];
 
     const validCourses = courses.filter((course) =>
       course &&
