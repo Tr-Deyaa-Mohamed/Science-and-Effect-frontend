@@ -26,7 +26,7 @@
     <link rel="stylesheet" href="/assets/css/components.css">
     <link rel="stylesheet" href="/assets/css/responsive.css">
     <link rel="stylesheet" href="/assets/css/main.css">
-    <link rel="stylesheet" href="../assets/css/pages.css">
+    <link rel="stylesheet" href="../assets/css/pages.css">\n    <link rel="stylesheet" href="/assets/css/book-library.css">
     
 </head>
 <body>
@@ -34,27 +34,26 @@
 <div id="navbar-include"></div>
 
 
-<div class="book">
+<main class="book book-library-page">
 
     <div class=" container-fluid  container-size">
-        <!-- الترويسة العلوية لعنوان الصفحة -->
-        <div class="d-flex title-wishlist align-items-center mb-4 bg-white p-4  ">
-            <div class="bg-light p-3 icon-wishlist rounded-circle text-teal fs-3 d-flex align-items-center justify-content-center" style="width: 60px; height: 60px;">
-                <i class="bi bi-book"></i>
-            </div>
-            <div>
-                <h2 class="fw-bold mb-1">  الكتب </h2>
-            </div>
-        </div>
-        <!-- البانر العلوي الترحيبي الكبير -->
-        <div class="hero-banner text-center p-5 mb-5 rounded-4 position-relative overflow-hidden">
-            <!-- <div class="position-absolute top-50 start-0 translate-middle-y ms-5 d-none d-lg-block">
-                <img src="https://icons8.com" alt="book-icon" style="width: 150px; opacity: 0.8;">
-            </div> -->
-            <h1 class="fw-bold text-dark mb-3">اكتشف عالماً من المعرفة</h1>
-            <p class="text-secondary fs-5 mb-4">كتب مختارة بعناية لتطوير مهاراتك وتوسيع آفاقك</p>
-            <button class="btn btn-teal px-4 py-2 text-white fw-bold shadow-sm">تصفح جميع الكتب <i class="bi bi-chevron-left"></i></button>
-        </div>
+        <!-- Knowledge library hero -->
+        <section class="library-hero mb-4" aria-labelledby="libraryHeroTitle">
+          <div class="library-hero__art" aria-hidden="true"><span class="library-hero__book library-hero__book--one"><i class="bi bi-journal-bookmark-fill"></i></span><span class="library-hero__book library-hero__book--two"><i class="bi bi-book-half"></i></span><span class="library-hero__spark">✦</span></div>
+          <div class="library-hero__content">
+            <span class="library-hero__eyebrow"><i class="bi bi-stars"></i> مكتبة علماً وأثر</span>
+            <h1 id="libraryHeroTitle">اكتشف عالماً من المعرفة والأثر</h1>
+            <p>تصفّح الكتب والمراجع، واختر ما يساعدك على التعلم وتطوير مهاراتك.</p>
+            <form class="library-hero__search" id="bookHeroSearchForm" role="search">
+              <label class="visually-hidden" for="bookHeroSearch">ابحث عن كتاب</label>
+              <i class="bi bi-search"></i>
+              <input id="bookHeroSearch" type="search" placeholder="ابحث عن كتاب، مؤلف، أو موضوع..." autocomplete="off">
+              <select id="bookHeroCategory" aria-label="تصنيف البحث"><option value="">جميع التصنيفات</option><option value="برمجة">البرمجة</option><option value="تصميم">التصميم</option><option value="تطوير الذات">تطوير الذات</option><option value="إدارة الأعمال">إدارة الأعمال</option></select>
+              <button type="submit"><i class="bi bi-search"></i><span>ابحث الآن</span></button>
+            </form>
+            <div class="library-hero__quick"><span>ابدأ من هنا:</span><button type="button" data-book-quick="HTML">HTML &amp; CSS</button><button type="button" data-book-quick="JavaScript">JavaScript</button><button type="button" data-book-quick="React">React</button><button type="button" data-book-quick="Photoshop">Photoshop</button></div>
+          </div>
+        </section>
 
         <!-- شبكة المحتوى الرئيسي -->
         <div class="row g-4">
@@ -69,7 +68,7 @@
                     <!-- مربع البحث الداخلي -->
                     <div class="input-group input-group-sm mb-4">
                         <span class="input-group-text bg-light border-end-0 text-muted"><i class="bi bi-search"></i></span>
-                        <input type="text" class="form-control bg-light border-start-0 text-end" placeholder="ابحث في الكتب...">
+                        <input id="bookSidebarSearch" type="search" class="form-control bg-light border-start-0 text-end" placeholder="ابحث في الكتب..." autocomplete="off">
                     </div>
 
                     <!-- فلتر التصنيفات -->
@@ -87,7 +86,7 @@
                     <!-- فلتر السعر -->
                     <div class="filter-group mb-4">
                         <h6 class="fw-bold text-dark mb-2">السعر</h6>
-                        <input type="range" class="form-range custom-range" min="50" max="500" value="500">
+                        <input id="bookPriceRange" type="range" class="form-range custom-range" min="50" max="500" value="500">
                         <div class="d-flex justify-content-between x-small text-muted mt-1">
                             <span>50 ج.م</span>
                             <span>500 ج.م</span>
@@ -118,7 +117,7 @@
                 
                 <!-- شريط الترتيب والتحكم العلوي للشبكة -->
                 <div class="d-flex justify-content-between align-items-center mb-4 bg-white p-3 rounded-4 shadow-sm border border-light flex-wrap gap-2">
-                    <span class="text-muted small fw-bold">عرض 1-12 من 48 كتاب</span>
+                    <span class="text-muted small fw-bold" id="booksResultCount" aria-live="polite">الكتب المعروضة</span>
                     <div class="d-flex gap-3 align-items-center">
                         <div class="d-flex align-items-center gap-2">
                             <span class="x-small text-muted fw-bold text-nowrap">ترتيب حسب:</span>
@@ -134,7 +133,7 @@
                 </div>
 
                 <!-- شبكة كروت الكتب (3 كروت في السطر) -->
-                <div class="row row-cols-1 row-cols-md-2 row-cols-xl-4 g-4" id="booksGrid">
+                <div class="row row-cols-1 row-cols-md-2 row-cols-xl-4 g-3" id="booksGrid" data-view="grid">
                     <!-- كتاب 1: HTML & CSS -->
                     <div class="col">
                         <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden book-card">
