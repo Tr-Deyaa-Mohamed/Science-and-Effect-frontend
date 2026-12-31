@@ -18,15 +18,7 @@ function loadFooter() {
         .catch(error => console.error('خطأ في تحميل الـ Footer:', error));
 }
 
-
-function loadSiteLanguageController() {
-    if (document.querySelector('script[data-site-language-controller]')) return;
-    const script = document.createElement('script');
-    script.src = '/assets/js/site-language.js';
-    script.dataset.siteLanguageController = 'true';
-    document.body.appendChild(script);
-}
-\n// زر الصعود لأعلى — يظهر بعد تجاوز جزء من الصفحة
+// زر الصعود لأعلى — يظهر بعد تجاوز جزء من الصفحة
 function initBackToTop() {
     if (document.getElementById('se-back-to-top')) return;
 
@@ -53,6 +45,6 @@ function initBackToTop() {
 
 window.addEventListener('DOMContentLoaded', () => {
     loadNavbar();
-    loadFooter();\n    loadSiteLanguageController();
+    loadFooter();
     initBackToTop();
 });
