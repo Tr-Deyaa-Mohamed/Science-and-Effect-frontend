@@ -127,6 +127,19 @@
     updateButtons();
   }
 
+  function initLearningLinks() {
+    const previewUrl = () => {
+      const payload = window.courseDetailsData || {};
+      const id = payload.currentCourseId ?? document.body.dataset.courseId ?? "";
+      const url = new URL("/pages/course-learning.html", window.location.origin);
+      if (id !== "") url.searchParams.set("courseId", String(id));
+      return url.pathname + url.search;
+    };
+    document.querySelectorAll(".btn-preview, .play-btn").forEach((button) => {
+      button.addEventListener("click", () => { window.location.href = previewUrl(); });
+    });
+  }
+
   function initShareLinks() {
     const shareUrl = encodeURIComponent(window.location.href);
     const shareText = encodeURIComponent(document.querySelector(".hero-title")?.textContent || "كورس من علماً وأثر");
@@ -144,4 +157,6 @@
       if (link.href.startsWith("https://")) { link.target = "_blank"; link.rel = "noopener noreferrer"; }
     });
   }
+
+  document.addEventListener("DOMContentLoaded", initLearningLinks);
 })();
