@@ -43,6 +43,9 @@
     const option=event.target.closest("[data-site-language],[data-language-option]");
     if(option){event.preventDefault();setLanguage(option.dataset.siteLanguage||option.dataset.languageOption);}
   });
-  document.addEventListener("DOMContentLoaded",()=>{let saved="ar";try{saved=localStorage.getItem(key)||"ar";}catch(_){}setLanguage(saved);});
+  document.addEventListener("DOMContentLoaded",()=>{let saved="ar";try{saved=localStorage.getItem(key)||"ar";}catch(_){}setLanguage(saved);
+    const observer = new MutationObserver(records => records.forEach(record => record.addedNodes.forEach(node => { if(node.nodeType===Node.ELEMENT_NODE) translate(node); })));
+    observer.observe(document.body,{childList:true,subtree:true});
+  });
   window.SiteLanguage={set:setLanguage,get:()=>current};
 })();
