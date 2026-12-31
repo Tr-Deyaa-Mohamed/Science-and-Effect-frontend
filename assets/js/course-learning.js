@@ -173,7 +173,7 @@
     if (prev) prev.disabled = index <= 0;
     if (next) next.disabled = index < 0 || index >= lessons.length - 1;
     const complete = $("[data-complete]");
-    if (complete) complete.disabled = lesson.completed === true || !(window.courseLearningActions && typeof window.courseLearningActions.completeLesson === "function");
+    if (complete) complete.disabled = lesson.completed === true || (!state.data.demoMode && !(window.courseLearningActions && typeof window.courseLearningActions.completeLesson === "function"));
   }
 
   function activateTab(name) {
@@ -205,14 +205,18 @@
     const complete = $("[data-complete]");
     if (complete) complete.addEventListener("click", async () => {
       const action = window.courseLearningActions && window.courseLearningActions.completeLesson;
-      if (!state.activeLesson || typeof action !== "function") return;
+      if (!state.activeLesson) return;
       complete.disabled = true;
       try {
-        await action({ lessonId: state.activeLesson.id, courseId: state.data.courseId });
+        if (!state.data.demoMode) {
+          if (typeof action !== "function") throw new Error("إجراء إكمال الدرس غير مربوط");
+          await action({ lessonId: state.activeLesson.id, courseId: state.data.courseId });
+        }
         state.activeLesson.completed = true;
-        const match = getLessons().find(item => lessonId(item) === lessonId(state.activeLesson));
-        if (match) match.completed = true;
-        renderUnits(); renderProgress(); complete.textContent = "تم إكمال الدرس";
+        renderUnits();
+        renderProgress();
+        complete.textContent = "تم إكمال الدرس";
+        moveLesson(1);
       } catch (error) {
         complete.disabled = false;
         console.error("تعذر تسجيل إكمال الدرس:", error);
