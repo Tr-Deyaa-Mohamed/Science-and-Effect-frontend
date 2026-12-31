@@ -81,21 +81,3 @@
 .learning-player-empty strong{font-size:18px}
 .learning-player-empty p{font-size:12px}
 .learning-resource[aria-disabled=true]{opacity:.8;cursor:default}
-
-/* Shared site chrome */
-.course-learning-page .se-navbar{position:relative;z-index:20}
-.course-learning-page .se-navbar__language{display:flex;align-items:center;margin-inline-end:10px}
-.course-learning-page .se-language-toggle{display:inline-flex;align-items:center;gap:7px;min-height:36px;padding:0 11px;border:1px solid #dce5e9;border-radius:9px;background:#fff;color:#17334d;font:inherit;font-size:11px;font-weight:750}
-.course-learning-page .se-language-toggle:hover{border-color:#10a89b;color:#078f83;background:#f2fbf9}
-.course-learning-page .se-navbar__actions{gap:10px}
-.course-learning-page .se-footer{margin-top:40px}
-.course-learning-page.site-language-en .learning-topbar,
-.course-learning-page.site-language-en .learning-layout{direction:ltr}
-.course-learning-page.site-language-en .learning-breadcrumb,
-.course-learning-page.site-language-en .learning-lesson-heading,
-.course-learning-page.site-language-en .learning-tab-panel,
-.course-learning-page.site-language-en .learning-sidebar,
-.course-learning-page.site-language-en .learning-unit__toggle,
-.course-learning-page.site-language-en .learning-lesson{text-align:left}
-.course-learning-page.site-language-en .learning-lesson.is-current{border-inline-start:0;border-inline-end:3px solid #10a89b}
-@media(max-width:991px){.course-learning-page .se-navbar__language{margin:8px 0}}
