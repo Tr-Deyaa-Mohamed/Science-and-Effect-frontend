@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="تابع دروسك وتقدمك في الكورس من خلال مساحة التعلم في منصة علماً وأثر.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="علماً وأثر">
+  <meta property="og:title" content="مشاهدة الكورس | علماً وأثر">
+  <meta property="og:description" content="تابع دروسك وتقدمك في الكورس من خلال مساحة التعلم في منصة علماً وأثر.">
+  <meta property="og:image" content="https://science-and-effect-frontend.vercel.app/assets/images/logo.png">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
+  <link rel="icon" type="image/png" href="/assets/images/logo.png">
+  <link rel="apple-touch-icon" href="/assets/images/logo.png">
+  <title>مشاهدة الكورس | علماً وأثر</title>
+  <link rel="stylesheet" href="/assets/css/bootstrap.rtl.min.css">
+  <link rel="stylesheet" href="/assets/css/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/responsive.css">
+  <link rel="stylesheet" href="/assets/css/main.css">
+  <link rel="stylesheet" href="/assets/css/course-learning.css">
+</head>
+<body class="course-learning-page">
+  <header class="learning-topbar">
+    <div class="learning-topbar__actions">
+      <a class="learning-back-link" href="student-dash.html"><i class="bi bi-arrow-right"></i><span>العودة للوحة التحكم</span></a>
+      <button class="learning-bookmark" type="button" data-bookmark aria-label="حفظ الكورس" aria-pressed="false"><i class="bi bi-bookmark"></i></button>
+    </div>
+    <nav class="learning-breadcrumb" aria-label="مسار الكورس">
+      <a href="courses.html">مسار كورس: <span data-course-title>—</span></a>
+      <i class="bi bi-chevron-left"></i>
+      <span data-unit-title>الوحدة الحالية</span>
+      <i class="bi bi-chevron-left"></i>
+      <strong data-lesson-title>الدرس الحالي</strong>
+      <span class="learning-lesson-count" data-lesson-count>الدرس —</span>
+    </nav>
+  </header>
+
+  <main class="learning-layout">
+    <section class="learning-main" aria-label="مشغل ومعلومات الدرس">
+      <section class="learning-player-card">
+        <div class="learning-player" data-player-shell>
+          <video class="learning-video" data-video controls playsinline preload="metadata" aria-label="مشغل درس الكورس"></video>
+          <div class="learning-player-empty" data-player-empty>
+            <span class="learning-player-empty__icon"><i class="bi bi-play-circle"></i></span>
+            <strong>مشغل الدرس</strong>
+            <p>سيظهر فيديو الدرس هنا عند توفير رابط الفيديو من بيانات الكورس.</p>
+          </div>
+          <div class="learning-player-overlay" data-player-overlay hidden>
+            <button type="button" class="learning-big-play" data-play aria-label="تشغيل الدرس"><i class="bi bi-play-fill"></i></button>
+          </div>
+        </div>
+        <div class="learning-progress-panel">
+          <div class="learning-progress-heading">
+            <span><i class="bi bi-activity"></i> تقدمك في الكورس</span>
+            <strong data-progress-label>لا توجد بيانات تقدم بعد</strong>
+          </div>
+          <div class="learning-progress-track" role="progressbar" aria-label="تقدم مشاهدة الكورس" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" data-progressbar>
+            <span data-progress-fill></span>
+          </div>
+          <div class="learning-milestones" data-milestones>
+            <span class="learning-milestone is-muted">المقدمة</span>
+            <span class="learning-milestone is-muted">الدروس الأساسية</span>
+            <span class="learning-milestone is-muted">المراجعة</span>
+            <span class="learning-milestone is-muted">الاختبار الأخير</span>
+          </div>
+          <p class="learning-progress-note" data-progress-note>سيتم تحديث تقدمك عند تحميل بيانات الدروس ومشاهداتك.</p>
+        </div>
+      </section>
+
+      <section class="learning-lesson-card">
+        <div class="learning-lesson-heading">
+          <div>
+            <span class="learning-eyebrow">الدرس الحالي</span>
+            <h1 data-current-lesson-heading>عنوان الدرس</h1>
+            <p class="learning-lesson-meta"><span data-instructor-name>المدرب</span><span data-lesson-duration>المدة غير متاحة</span><span data-lesson-level>المستوى غير محدد</span></p>
+          </div>
+        </div>
+        <div class="learning-tabs" role="tablist" aria-label="معلومات الدرس">
+          <button class="learning-tab is-active" type="button" role="tab" aria-selected="true" data-tab="about"><i class="bi bi-info-circle"></i> عن الدرس</button>
+          <button class="learning-tab" type="button" role="tab" aria-selected="false" data-tab="resources"><i class="bi bi-paperclip"></i> الملفات والمصادر <span data-resource-count>(0)</span></button>
+          <button class="learning-tab" type="button" role="tab" aria-selected="false" data-tab="questions"><i class="bi bi-chat-dots"></i> الأسئلة والاستفسارات <span data-question-count>(0)</span></button>
+          <button class="learning-tab" type="button" role="tab" aria-selected="false" data-tab="notes"><i class="bi bi-journal-text"></i> ملاحظاتي الشخصية</button>
+        </div>
+        <div class="learning-tab-panel is-active" role="tabpanel" data-panel="about">
+          <h2>وصف الدرس</h2><p data-lesson-description>سيظهر وصف الدرس هنا عند تحميل بيانات الكورس.</p>
+        </div>
+        <div class="learning-tab-panel" role="tabpanel" data-panel="resources" hidden>
+          <h2>الملفات والمصادر</h2><div class="learning-resource-list" data-resources><p class="learning-empty-copy">لا توجد ملفات مرفقة لهذا الدرس حالياً.</p></div>
+        </div>
+        <div class="learning-tab-panel" role="tabpanel" data-panel="questions" hidden>
+          <h2>الأسئلة والاستفسارات</h2><div data-questions><p class="learning-empty-copy">لا توجد استفسارات معروضة حالياً.</p></div>
+        </div>
+        <div class="learning-tab-panel" role="tabpanel" data-panel="notes" hidden>
+          <h2>ملاحظاتي الشخصية</h2>
+          <label class="visually-hidden" for="lesson-notes">ملاحظات الدرس</label>
+          <textarea id="lesson-notes" class="learning-notes" rows="5" placeholder="اكتب ملاحظاتك حول هذا الدرس..."></textarea>
+          <p class="learning-empty-copy">حفظ الملاحظات يحتاج إلى ربط حساب الطالب بواجهة البيانات.</p>
+        </div>
+        <div class="learning-lesson-footer">
+          <button class="learning-complete-btn" type="button" data-complete disabled><i class="bi bi-check2"></i> إكمال الدرس والانتقال للتالي</button>
+          <div class="learning-navigation">
+            <button type="button" class="learning-nav-btn" data-prev disabled><i class="bi bi-arrow-right"></i> الدرس السابق</button>
+            <button type="button" class="learning-nav-btn" data-next disabled>الدرس التالي <i class="bi bi-arrow-left"></i></button>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <aside class="learning-sidebar" aria-label="محتوى الدورة ومسار التعلم">
+      <div class="learning-sidebar-heading">
+        <div><span class="learning-eyebrow">رحلتك التعليمية</span><h2>محتوى الدورة ومسار التعلم</h2></div>
+        <div class="learning-course-summary"><span data-total-lessons>— درس</span><span data-total-duration>المدة غير متاحة</span><span data-course-progress>—% منجز</span></div>
+      </div>
+      <label class="learning-search"><i class="bi bi-search"></i><input type="search" placeholder="ابحث في محتوى الدروس..." data-lesson-search aria-label="ابحث في محتوى الدروس"></label>
+      <div class="learning-units" data-units>
+        <div class="learning-empty-state"><i class="bi bi-journals"></i><strong>محتوى الدورة سيظهر هنا</strong><p>لم يتم تحميل الوحدات والدروس بعد. ستظهر القائمة عند ربط بيانات الكورس.</p></div>
+      </div>
+    </aside>
+  </main>
+  <script src="/assets/js/bootstrap.bundle.min.js"></script>
+  <script src="/assets/js/course-learning.js"></script>
+</body>
+</html>
