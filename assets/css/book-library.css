@@ -60,3 +60,8 @@
 @media(max-width:991.98px){.book-library-page .sticky-sidebar{position:static}.library-hero__art{inset-inline-start:0;opacity:.32}.library-hero__content{max-width:100%}}
 @media(max-width:767.98px){.book-library-page{padding:15px 0 42px}.book-library-page .library-hero{padding:23px 18px;min-height:0;border-radius:15px}.library-hero__art{transform:translateY(-50%) scale(.8);inset-inline-start:-45px;opacity:.2}.library-hero__search{flex-wrap:wrap}.library-hero__search input{flex-basis:calc(100% - 50px)}.library-hero__search select{flex:1;max-width:none;border-inline-start:0;border-top:1px solid #edf1f3}.library-hero__search button{flex:1}.book-library-page .row.g-4{--bs-gutter-x:12px;--bs-gutter-y:13px}.book-library-page .sticky-sidebar{padding:16px!important}.book-library-page .library-toolbar{align-items:stretch!important;flex-direction:column}.book-library-page #booksGrid[data-view="list"] .card-thumb-wrapper{width:115px;min-width:115px;height:112px;min-height:112px}}
 @media(max-width:420px){.book-library-page .library-hero h1{font-size:25px}.book-library-page .card-thumb-wrapper{height:130px;min-height:130px}}
+/* Subtle individual cover palettes while preserving each existing book record */
+.book-library-page #booksGrid>.col:nth-child(4n+2) .card-thumb-wrapper{background:linear-gradient(135deg,#d9b62c,#f2d94d)!important}
+.book-library-page #booksGrid>.col:nth-child(4n+3) .card-thumb-wrapper{background:linear-gradient(135deg,#132d42,#087b88)!important}
+.book-library-page #booksGrid>.col:nth-child(4n+4) .card-thumb-wrapper{background:linear-gradient(135deg,#0c477e,#123e78)!important}
+.book-library-page #booksGrid>.col:nth-child(4n) .book-cover-title{color:#d7f8ff}
