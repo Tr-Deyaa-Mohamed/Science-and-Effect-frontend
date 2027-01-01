@@ -1,0 +1,71 @@
+/* FAQ page — aligned with the approved Alama w Athar notifications visual system */
+.questions{font-family:'Tajawal',sans-serif;color:#18344d;background:linear-gradient(180deg,#f7fafb 0%,#fff 62%);padding:28px 0 64px}
+.questions .container-size{max-width:1240px}
+.questions .head-questions{position:relative;overflow:hidden;min-height:0;margin:0 0 26px;padding:42px 44px;border:1px solid rgba(255,255,255,.16);border-radius:22px;background:linear-gradient(115deg,#012d5d 0%,#06486a 58%,#10a89b 120%);box-shadow:0 14px 34px rgba(1,45,93,.12)}
+.questions .head-questions:before{content:"";position:absolute;width:260px;height:260px;border:1px solid rgba(255,255,255,.13);border-radius:50%;inset-inline-start:-90px;top:-145px;box-shadow:0 0 0 28px rgba(255,255,255,.035),0 0 0 58px rgba(255,255,255,.025);pointer-events:none}
+.questions .head-questions>.row{position:relative;z-index:1;min-height:120px;align-items:center}
+.questions .head-questions .contant-courses{width:100%;max-width:760px;margin-inline-start:auto}
+.questions .head-questions .contant-courses .top-contant-courses{margin:0;text-align:right}
+.questions .head-questions .contant-courses .top-contant-courses h3{font-size:clamp(27px,3vw,36px);font-weight:900;line-height:1.35;color:#fff;margin:0 0 10px}
+.questions .head-questions .contant-courses .top-contant-courses h3 span{color:#e4ca83}
+.questions .head-questions .contant-courses .top-contant-courses h5{font-size:17px;font-weight:700;color:#bcece5;margin:0 0 8px}
+.questions .head-questions .contant-courses .top-contant-courses p{max-width:680px;font-size:15px;line-height:1.9;color:rgba(255,255,255,.84);margin:0;text-align:right}
+.questions .faq-page-container{display:grid;grid-template-columns:minmax(0,1fr) 310px;gap:22px;padding:0;background:transparent;font-family:'Tajawal',sans-serif;align-items:start}
+.questions .faq-main-content{gap:18px;min-width:0}
+.questions .faq-group{gap:12px;padding:20px 22px;background:#fff;border:1px solid #e9eff2;border-radius:18px;box-shadow:0 8px 28px rgba(1,45,93,.045)}
+.questions .group-header{gap:12px}
+.questions .group-header h2{font-size:18px;font-weight:900;line-height:1.5;color:#123b5e}
+.questions .group-header h2:after{height:2px;background:#b59233;bottom:-5px}
+.questions .group-icon{width:40px;height:40px;border-radius:13px;font-size:17px}
+.questions .icon-blue{background:#e8f6f4;color:#078b80}
+.questions .icon-navy{background:#eaf1f8;color:#123b5e}
+.questions .icon-orange{background:#fbf4e5;color:#a47b25}
+.questions .faq-accordion{margin-top:2px;gap:9px}
+.questions .faq-accordion .accordion{display:flex;flex-direction:column;gap:9px}
+.questions .faq-accordion .accordion-item{border:1px solid #edf1f3!important;border-radius:13px!important;background:#fff;overflow:hidden;transition:border-color .2s,box-shadow .2s}
+.questions .faq-accordion .accordion-item:has(.accordion-button:not(.collapsed)){border-color:#cce8e3!important;box-shadow:0 4px 14px rgba(16,168,155,.07)}
+.questions .faq-accordion .accordion-button{display:flex;align-items:center;gap:12px;padding:15px 17px;background:#fff;color:#173b59;font-family:'Tajawal',sans-serif;font-size:14px;font-weight:800;line-height:1.65;box-shadow:none}
+.questions .faq-accordion .accordion-button:not(.collapsed){background:#f5fbfa;color:#087f76}
+.questions .faq-accordion .accordion-button:after{margin-inline-start:auto;margin-inline-end:0;flex-shrink:0;width:13px;height:13px;background-size:13px}
+.questions .faq-accordion .accordion-button:focus{box-shadow:inset 0 0 0 2px rgba(16,168,155,.14)}
+.questions .faq-accordion .accordion-body{padding:2px 17px 17px;color:#687b8b;font-size:14px;line-height:1.95;background:#f5fbfa;text-align:right}
+.questions .faq-sidebar-cards{gap:16px}
+.questions .support-card,.questions .quote-card,.questions .slogan-card{border:1px solid #e9eff2;border-radius:18px;padding:21px;background:#fff;box-shadow:0 8px 28px rgba(1,45,93,.045)}
+.questions .support-card{text-align:right}
+.questions .support-img{display:block;width:100%;max-width:180px;height:145px;object-fit:contain;margin:0 auto 12px}
+.questions .support-card h3{font-size:18px;line-height:1.5;color:#123b5e;margin:0 0 8px;font-weight:900}
+.questions .support-card p{font-size:14px;line-height:1.85;color:#718096;margin:0 0 15px}
+.questions .contact-btn{border:0;border-radius:11px;padding:11px 15px;background:#10a89b;color:#fff;font:700 14px 'Tajawal',sans-serif;transition:background .2s,transform .2s}
+.questions .contact-btn:hover{background:#078b80;transform:translateY(-1px)}
+.questions .contact-btn i{font-size:16px}
+.questions .quote-card{position:relative;background:#f7fbfc}
+.questions .quote-icon{height:27px;font-size:38px;color:#b59233}
+.questions .quote-card p{font-size:14px;line-height:1.9;color:#536b7d;font-weight:600;text-align:right}
+.questions .slogan-card{padding:17px;background:linear-gradient(120deg,#edf8f6,#f8fbfc);border-color:#dcefeb;text-align:center}
+.questions .slogan-text{font-size:15px;color:#078b80;font-weight:900}
+@media(max-width:991.98px){
+ .questions .faq-page-container{grid-template-columns:minmax(0,1fr) 260px;gap:16px}
+ .questions .head-questions{padding:34px 30px}
+ .questions .faq-group{padding:18px}
+}
+@media(max-width:767.98px){
+ .questions{padding:18px 0 44px}
+ .questions .head-questions{padding:27px 22px;border-radius:17px;margin-bottom:18px}
+ .questions .head-questions>.row{min-height:0}
+ .questions .head-questions .contant-courses .top-contant-courses h3{font-size:27px}
+ .questions .head-questions .contant-courses .top-contant-courses h5{font-size:15px}
+ .questions .head-questions .contant-courses .top-contant-courses p{font-size:14px}
+ .questions .faq-page-container{grid-template-columns:1fr;gap:16px}
+ .questions .faq-sidebar-cards{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+ .questions .support-card{grid-row:span 2}
+ .questions .support-card,.questions .quote-card,.questions .slogan-card{padding:16px;border-radius:15px}
+ .questions .support-img{height:110px}
+}
+@media(max-width:480px){
+ .questions .faq-sidebar-cards{display:flex;flex-direction:column}
+ .questions .support-card{grid-row:auto}
+ .questions .faq-group{padding:15px 13px}
+ .questions .group-header h2{font-size:16px}
+ .questions .faq-accordion .accordion-button{padding:13px;font-size:13px}
+ .questions .faq-accordion .accordion-body{padding:0 13px 14px;font-size:13px}
+}
