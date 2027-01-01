@@ -1,62 +1,111 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="تعرّف على المقالات والموضوعات التعليمية والتطويرية وأحدث أخبار علماً وأثر.">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="مساحة علماً وأثر للمقالات والأفكار التعليمية والتقنية والتنمية وتطوير المهارات.">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="علماً وأثر">
   <meta property="og:title" content="المدونة | علماً وأثر">
-  <meta property="og:description" content="تعرّف على المقالات والموضوعات التعليمية والتطويرية وأحدث أخبار علماً وأثر.">
+  <meta property="og:description" content="مساحة علماً وأثر للمقالات والأفكار التعليمية والتقنية والتنمية وتطوير المهارات.">
   <meta property="og:image" content="https://science-and-effect-frontend.vercel.app/assets/images/logo.png">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="المدونة | علماً وأثر">
-  <meta name="twitter:description" content="تعرّف على المقالات والموضوعات التعليمية والتطويرية وأحدث أخبار علماً وأثر.">
+  <meta name="twitter:description" content="مساحة علماً وأثر للمقالات والأفكار التعليمية والتقنية والتنمية وتطوير المهارات.">
   <meta name="twitter:image" content="https://science-and-effect-frontend.vercel.app/assets/images/logo.png">
   <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
   <link rel="icon" type="image/png" href="/assets/images/logo.png">
   <link rel="apple-touch-icon" href="/assets/images/logo.png">
-    <title>المدونة | علماً وأثر</title>
-    
-    <!-- استدعاء بوتستراب أولاً ثم ملفاتك -->
-    <link rel="stylesheet" href="/assets/css/bootstrap.rtl.min.css">
-    <link rel="stylesheet" href="/assets/css/bootstrap-icons.min.css">
-    <link rel="stylesheet" href="../assets/css/animate.min.css">
-    <!-- استدعاء ملفاتك -->
-    <link rel="stylesheet" href="/assets/css/components.css">
-    <link rel="stylesheet" href="/assets/css/responsive.css">
-    <link rel="stylesheet" href="/assets/css/main.css">
-    <link rel="stylesheet" href="../assets/css/pages.css">
-    
+  <title>المدونة | علماً وأثر</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/bootstrap.rtl.min.css">
+  <link rel="stylesheet" href="/assets/css/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/responsive.css">
+  <link rel="stylesheet" href="/assets/css/main.css">
+  <link rel="stylesheet" href="/assets/css/blog.css">
 </head>
 <body>
-
 <div id="navbar-include"></div>
-
-
-<h3>Blog</h3>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+<main class="se-blog-page" dir="rtl">
+  <div class="container">
+    <section class="se-blog-hero" aria-labelledby="blogHeroTitle">
+      <div>
+        <span class="se-blog-hero__eyebrow"><i class="bi bi-journal-richtext"></i> مدونة علماً وأثر</span>
+        <h1 id="blogHeroTitle">أفكار تنوّر طريقك… ومعرفة تصنع أثراً</h1>
+        <p>اقرأ وتعلّم واكتشف موضوعات تساعدك على تطوير مهاراتك، وتوسيع رؤيتك، وتحويل المعرفة إلى خطوات عملية.</p>
+      </div>
+      <div class="se-blog-hero__visual" aria-hidden="true">
+        <span class="se-blog-hero__spark se-blog-hero__spark--one">✦</span>
+        <span class="se-blog-hero__spark se-blog-hero__spark--two">✧</span>
+        <div class="se-blog-hero__book"><i class="bi bi-book-half"></i></div>
+      </div>
+    </section>
+    <section class="se-blog-tools" aria-label="البحث في المدونة">
+      <form class="se-blog-search" id="blogSearchForm" role="search">
+        <i class="bi bi-search" aria-hidden="true"></i>
+        <label class="visually-hidden" for="blogSearchInput">ابحث في المقالات</label>
+        <input id="blogSearchInput" type="search" placeholder="ابحث عن موضوع أو مهارة..." autocomplete="off">
+        <button type="submit">بحث</button>
+      </form>
+      <div class="se-blog-categories" role="group" aria-label="تصفية المقالات حسب المجال">
+        <button type="button" class="is-active" data-blog-filter="all" aria-pressed="true">كل الموضوعات</button>
+        <button type="button" data-blog-filter="technology" aria-pressed="false">التقنية</button>
+        <button type="button" data-blog-filter="development" aria-pressed="false">التنمية</button>
+        <button type="button" data-blog-filter="learning" aria-pressed="false">التعلّم</button>
+        <button type="button" data-blog-filter="career" aria-pressed="false">المسار المهني</button>
+      </div>
+    </section>
+    <div class="se-blog-section-head">
+      <div><h2>من المدونة</h2><p>موضوعات متنوعة في المعرفة والتعلّم وتطوير المهارات.</p></div>
+      <span class="se-blog-preview-note"><i class="bi bi-info-circle"></i> نماذج محتوى للمعاينة — تُستبدل بالمقالات المعتمدة عند تجهيزها</span>
+    </div>
+    <article class="se-blog-featured" data-blog-card data-category="learning" data-search="التعلم المستمر مهارات المعرفة تطوير الذات">
+      <div class="se-blog-featured__image"><img src="/assets/images/head-courses.jpg" alt="مشهد تعليمي يرمز إلى التعلّم وتطوير المهارات" loading="lazy"></div>
+      <div class="se-blog-featured__body">
+        <span class="se-blog-tag">التعلّم والتطوير</span>
+        <h3>التعلّم المستمر: استثمارك الأهم في نفسك</h3>
+        <p>نموذج لمقال يوضح كيف يمكن للمعرفة المنتظمة والتطبيق العملي أن يساعدا على بناء مهارات جديدة خطوة بخطوة.</p>
+        <div class="se-blog-featured__meta"><span><i class="bi bi-bookmark ms-1"></i> مقال مميز</span><span><i class="bi bi-clock ms-1"></i> نموذج معاينة</span></div>
+      </div>
+    </article>
+    <div class="se-blog-section-head">
+      <div><h2>استكشف موضوعاتنا</h2><p id="blogResultsCount" aria-live="polite">6 نماذج للمعاينة</p></div>
+    </div>
+    <section class="se-blog-grid" id="blogGrid" aria-label="موضوعات المدونة">
+      <article class="se-blog-card" data-blog-card data-category="technology" data-search="البرمجة التفكير المنطقي التقنية بداية تعلم البرمجة">
+        <div class="se-blog-card__image"><img src="/assets/images/card/1.jpg" alt="صورة تعليمية مرتبطة بالتقنية" loading="lazy"></div>
+        <div class="se-blog-card__body"><span class="se-blog-tag">التقنية</span><h3>كيف تبدأ رحلتك في عالم البرمجة؟</h3><p>نموذج محتوى عن بناء أساس قوي، واختيار مسار تعلّم مناسب، والاستمرار في التطبيق.</p><div class="se-blog-card__footer"><span>موضوع تعليمي</span><span class="se-blog-card__status">نموذج معاينة</span></div></div>
+      </article>
+      <article class="se-blog-card" data-blog-card data-category="development" data-search="الثقة بالنفس تطوير الذات أهداف عادات">
+        <div class="se-blog-card__image"><img src="/assets/images/card/2.jpg" alt="صورة رمزية للتطوير الشخصي" loading="lazy"></div>
+        <div class="se-blog-card__body"><span class="se-blog-tag">التنمية</span><h3>خطوات صغيرة تصنع فرقاً كبيراً</h3><p>نموذج محتوى عن تحويل الأهداف الكبيرة إلى عادات يومية قابلة للاستمرار والقياس.</p><div class="se-blog-card__footer"><span>تطوير الذات</span><span class="se-blog-card__status">نموذج معاينة</span></div></div>
+      </article>
+      <article class="se-blog-card" data-blog-card data-category="career" data-search="المهارات سوق العمل السيرة الذاتية المسار المهني">
+        <div class="se-blog-card__image"><img src="/assets/images/card/3.png" alt="صورة تعليمية للمسار المهني" loading="lazy"></div>
+        <div class="se-blog-card__body"><span class="se-blog-tag">المسار المهني</span><h3>مهارات تساعدك على الاستعداد لسوق العمل</h3><p>نموذج محتوى عن المهارات العملية والتواصل والتعلّم المستمر في المسار المهني.</p><div class="se-blog-card__footer"><span>تطوير مهني</span><span class="se-blog-card__status">نموذج معاينة</span></div></div>
+      </article>
+      <article class="se-blog-card" data-blog-card data-category="technology" data-search="الذكاء الاصطناعي أدوات تقنية إنتاجية">
+        <div class="se-blog-card__image"><img src="/assets/images/card/4.png" alt="صورة تعليمية للتقنيات الحديثة" loading="lazy"></div>
+        <div class="se-blog-card__body"><span class="se-blog-tag">التقنية</span><h3>التقنيات الحديثة وكيفية الاستفادة منها</h3><p>نموذج محتوى للتعرّف على الأدوات الرقمية واستخدامها بوعي في التعلّم والعمل.</p><div class="se-blog-card__footer"><span>معرفة رقمية</span><span class="se-blog-card__status">نموذج معاينة</span></div></div>
+      </article>
+      <article class="se-blog-card" data-blog-card data-category="learning" data-search="التعلم الذاتي تنظيم الوقت الدراسة">
+        <div class="se-blog-card__image"><img src="/assets/images/card/5.jpg" alt="صورة رمزية للتعلّم الذاتي" loading="lazy"></div>
+        <div class="se-blog-card__body"><span class="se-blog-tag">التعلّم</span><h3>كيف تنظم رحلة التعلّم الذاتي؟</h3><p>نموذج محتوى عن تحديد الأولويات وتقسيم وقت التعلّم ومتابعة التقدم بانتظام.</p><div class="se-blog-card__footer"><span>مهارات التعلّم</span><span class="se-blog-card__status">نموذج معاينة</span></div></div>
+      </article>
+      <article class="se-blog-card" data-blog-card data-category="development" data-search="التواصل العمل الجماعي مهارات شخصية">
+        <div class="se-blog-card__image"><img src="/assets/images/card/6.png" alt="صورة رمزية للعمل الجماعي" loading="lazy"></div>
+        <div class="se-blog-card__body"><span class="se-blog-tag">التنمية</span><h3>التواصل والعمل الجماعي مهارتان تصنعان الأثر</h3><p>نموذج محتوى عن الإصغاء والتعاون وتبادل الخبرات داخل فرق العمل والتطوع.</p><div class="se-blog-card__footer"><span>مهارات شخصية</span><span class="se-blog-card__status">نموذج معاينة</span></div></div>
+      </article>
+    </section>
+    <div class="se-blog-empty" id="blogEmptyState"><i class="bi bi-search"></i><strong>لم نعثر على موضوع مطابق</strong><p class="mb-0">جرّب كلمة بحث أخرى أو اختر تصنيفاً مختلفاً.</p></div>
+  </div>
+</main>
 <div id="footer-include"></div>
-
-    <!-- استدعاء جافاسكريبت بوتستراب (Bundle تشمل Popper.js تلقائياً) -->
-    <script src="/assets/js/bootstrap.bundle.min.js"></script>
-    <!-- ملفات الجافاسكريبت الخاصة بك -->
-    <script src="/assets/js/include.js"></script>
-    <script src="/assets/js/main.js"></script>
+<script src="/assets/js/bootstrap.bundle.min.js"></script>
+<script src="/assets/js/include.js"></script>
+<script src="/assets/js/blog.js"></script>
 </body>
 </html>
