@@ -784,3 +784,51 @@ font-size: 20px;
   border-radius: 11px; font-size: 17px; cursor: default;
 }
 .se-navbar__language i { font-size: 17px; line-height: 1; }
+
+
+/* Navbar alignment and language button refinement */
+.se-navbar__container { display:flex; flex-wrap:nowrap; gap:14px; }
+.se-navbar__brand { flex:0 0 auto; margin-inline:0 10px; }
+.se-navbar__content { flex:1 1 auto; min-width:0; }
+.se-navbar__links { flex:1 1 auto; min-width:0; justify-content:center; gap:0; }
+.se-navbar__links .nav-link { padding-inline:7px; font-size:13px; }
+.se-navbar__volunteer { display:inline-flex; align-items:center; justify-content:center; padding:8px 9px; border-radius:8px; white-space:nowrap; font-size:12px; }
+.se-navbar__actions { flex:0 0 auto; display:flex; align-items:center; gap:9px; white-space:nowrap; }
+.se-navbar__icons { flex:0 0 auto; gap:6px; }
+.se-navbar__icons a { flex:0 0 36px; width:36px; height:36px; }
+.se-navbar__language {
+  box-sizing:border-box; display:inline-flex; flex:0 0 38px; width:38px; height:38px;
+  align-items:center; justify-content:center; padding:0; margin:0;
+  color:#012d5d; background:#f5f8fa; border:1px solid #e6edf1;
+  border-radius:11px; font-family:inherit; font-size:17px; line-height:1;
+  cursor:default; transition:color .2s ease,border-color .2s ease,background .2s ease;
+}
+.se-navbar__language i { display:block; font-size:17px; line-height:1; }
+.se-navbar__language:hover { color:#10a89b; border-color:#10a89b; background:#fff; }
+.se-navbar__auth { flex:0 0 auto; gap:7px; }
+.se-navbar .se-navbar__auth .se-btn { min-width:110px; min-height:40px; padding:8px 11px !important; font-size:12px !important; }
+@media (min-width:1200px) and (max-width:1399.98px) {
+  .se-navbar__brand img { max-width:150px; height:56px; }
+  .se-navbar__links .nav-link { padding-inline:5px; font-size:12px; }
+  .se-navbar__volunteer { font-size:11px; padding-inline:7px; }
+  .se-navbar__actions { gap:6px; }
+  .se-navbar__icons a { flex-basis:34px; width:34px; height:34px; }
+  .se-navbar .se-navbar__auth .se-btn { min-width:96px; padding-inline:8px !important; font-size:11px !important; }
+  .se-navbar__language { flex-basis:36px; width:36px; height:36px; }
+}
+@media (max-width:1199.98px) {
+  .se-navbar__container { min-height:70px; flex-wrap:wrap; }
+  .se-navbar__brand { margin-inline:0 auto; }
+  .se-navbar__toggler { flex:0 0 auto; }
+  .se-navbar__content { flex-basis:100%; width:100%; }
+  .se-navbar__links { align-items:stretch; }
+  .se-navbar__links .nav-link { padding:11px 10px; border-bottom:1px solid #edf1f4; }
+  .se-navbar__links .nav-link::after { display:none; }
+  .se-navbar__actions { align-items:center; flex-wrap:wrap; padding:14px 0 8px; }
+}
+@media (max-width:575.98px) {
+  .se-navbar__actions { align-items:flex-start; }
+  .se-navbar__icons { gap:6px; }
+  .se-navbar__auth { flex-wrap:wrap; }
+  .se-navbar .se-navbar__auth .se-btn { min-width:112px; }
+}
