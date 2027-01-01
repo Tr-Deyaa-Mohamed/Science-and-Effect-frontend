@@ -1263,3 +1263,19 @@ html[dir="ltr"] .login .right .style-detelis .form-text{text-align:left}
 html[dir="ltr"] .login .right .style-detelis .tab-option-login{direction:ltr}
 html[dir="ltr"] .login .right .style-detelis .tools-help-login{text-align:center}
 html[dir="ltr"] .login .right .language-switcher{justify-content:flex-end}
+
+
+/* Matching compact language icon on login and registration */
+.login .right, .register .right { position:relative; }
+.auth-language-button { margin:0 0 16px auto; }
+.login .right .auth-language-button, .register .right .auth-language-button {
+  display:inline-flex; flex:0 0 38px; width:38px; height:38px;
+  align-items:center; justify-content:center; padding:0;
+  color:#012d5d; background:#f5f8fa; border:1px solid #e6edf1;
+  border-radius:11px; font-family:inherit; font-size:17px; line-height:1;
+  box-shadow:none; cursor:default;
+}
+.login .right .auth-language-button:hover, .register .right .auth-language-button:hover {
+  color:#10a89b; background:#fff; border-color:#10a89b;
+}
+.auth-language-button i { font-size:17px; line-height:1; }
