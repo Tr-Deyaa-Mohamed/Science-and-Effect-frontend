@@ -62,3 +62,13 @@
 @media (max-width: 575.98px) {
   .se-footer__brand > a { min-height: 76px; }
 }
+
+
+/* Navbar: collapse before available horizontal space becomes tight */
+@media (max-width:1199.98px) {
+  .se-navbar__content { padding:14px 0 8px; }
+  .se-navbar__actions { flex-direction:row; }
+}
+@media (max-width:575.98px) {
+  .se-navbar__actions { flex-direction:column; }
+}
