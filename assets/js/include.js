@@ -4,6 +4,17 @@ function loadNavbar() {
         .then(data => {
             const target = document.getElementById('navbar-include');
             if (target) target.innerHTML = data;
+            document.dispatchEvent(new Event("se:navbar-ready"));
+            if (!document.querySelector("link[data-global-language-style]")) {
+                const style = document.createElement("link");
+                style.rel = "stylesheet"; style.href = "/assets/css/global-language.css";
+                style.dataset.globalLanguageStyle = "true"; document.head.appendChild(style);
+            }
+            if (!document.querySelector("script[data-global-language-script]")) {
+                const script = document.createElement("script");
+                script.src = "/assets/js/global-language.js"; script.defer = true;
+                script.dataset.globalLanguageScript = "true"; document.body.appendChild(script);
+            }
         })
         .catch(error => console.error('خطأ في تحميل الـ Navbar:', error));
 }
