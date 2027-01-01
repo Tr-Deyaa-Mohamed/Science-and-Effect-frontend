@@ -1,0 +1,8 @@
+.se-navbar__language{display:inline-flex;align-items:center;gap:5px;margin-inline-end:12px;padding:5px 9px;border:1px solid rgba(1,45,93,.14);border-radius:8px;background:#fff;white-space:nowrap}
+.se-navbar__language button{border:0;background:transparent;padding:3px 5px;color:#526273;font:700 12px/1.2 inherit;cursor:pointer}
+.se-navbar__language button.is-active{color:#10a89b}
+.se-navbar__language span{color:#c5ccd3;font-size:12px}
+html[dir="ltr"] .se-navbar__links{direction:ltr}
+html[dir="ltr"] .se-navbar__actions{direction:ltr}
+html[dir="ltr"] .se-navbar__auth{direction:ltr}
+@media(max-width:991.98px){.se-navbar__language{margin:10px 0;align-self:flex-start}}
