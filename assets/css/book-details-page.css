@@ -1,0 +1,82 @@
+/* Book details — page-scoped visual system */
+.se-book-details-page{--book-navy:#012d5d;--book-teal:#10a89b;--book-ink:#173b59;--book-muted:#718292;--book-line:#e8eef1;--book-gold:#b59233;background:linear-gradient(180deg,#f7fafb 0%,#fff 65%);padding:30px 0 64px;color:var(--book-ink);font-family:'Tajawal',sans-serif}
+.se-book-details-page .book-details{background:transparent}
+.se-book-details-page .container-size{width:min(1240px,94%);max-width:1240px;margin:0 auto;background:transparent!important;border-radius:0}
+.se-book-details-page .book-details>.container-fluid{padding:0}
+.se-book-details-page .book-details>.container-fluid>.row:first-child{--bs-gutter-x:22px;--bs-gutter-y:22px;align-items:start}
+.se-book-details-page .book-details>.container-fluid>.row:first-child>.col-lg-4{width:30%;flex:0 0 30%;order:2}
+.se-book-details-page .book-details>.container-fluid>.row:first-child>.col-lg-8{width:70%;flex:0 0 70%;order:1}
+.se-book-details-page .card{border:1px solid var(--book-line)!important;border-radius:18px!important;box-shadow:0 7px 24px rgba(1,45,93,.055)!important}
+.se-book-details-page .book-main-cover{min-width:0!important;min-height:0!important;width:min(290px,42%);flex:0 0 290px;padding:12px!important;background:linear-gradient(145deg,#eaf5f4,#f5f8fa)!important;border:1px solid #e5eeef;box-shadow:0 8px 24px rgba(1,45,93,.09)!important;overflow:hidden}
+.se-book-details-page .book-main-cover img{display:block;width:100%!important;height:auto!important;max-height:390px;aspect-ratio:3/4;object-fit:contain;object-position:center;border-radius:10px}
+.se-book-details-page .title-book{flex:1;min-width:0;padding:10px 0}
+.se-book-details-page .title-book h2{font-size:clamp(25px,2.4vw,34px);line-height:1.4;color:var(--book-navy)!important;font-weight:900}
+.se-book-details-page .title-book h5{font-size:17px;line-height:1.7;color:#6f8290!important}
+.se-book-details-page .title-book p{font-size:15px!important;line-height:2!important}
+.se-book-details-page .title-book .d-flex{justify-content:flex-start!important;gap:10px 17px!important}
+.se-book-details-page .col-lg-4>.card:first-child{position:sticky;top:18px;padding:24px!important}
+.se-book-details-page .col-lg-4>.card:first-child h2{font-size:34px;color:var(--book-teal)!important}
+.se-book-details-page .col-lg-4>.card:first-child .btn{font-size:15px!important;margin:0 0 10px!important;border-radius:12px!important}
+.se-book-details-page .col-lg-4>.card:first-child .btn-teal-dark{background:var(--book-teal)!important;border-color:var(--book-teal)!important}
+.se-book-details-page .col-lg-4>.card:first-child .btn-outline-secondary{border:1px solid #dbe5e9!important;color:var(--book-navy)!important}
+.se-book-details-page .col-lg-4>.card:first-child .border-top{line-height:1.9}
+.se-book-details-page .col-lg-4>.card:nth-child(2){padding:16px!important}
+.se-book-details-page .row.text-center.g-3.bg-white{margin:0 0 20px!important;padding:18px 10px!important;border:1px solid var(--book-line)!important;border-radius:16px!important;box-shadow:0 5px 18px rgba(1,45,93,.045)!important}
+.se-book-details-page .row.text-center.g-3.bg-white span{display:block;color:var(--book-muted);font-size:12px;line-height:1.7}
+.se-book-details-page .row.text-center.g-3.bg-white h6{font-size:13px}
+.se-book-details-page .course-tabs{gap:8px!important;padding-bottom:0!important;margin-bottom:20px!important;border-bottom:1px solid var(--book-line)!important}
+.se-book-details-page .tab-btn{white-space:nowrap;border:0;border-bottom:3px solid transparent;background:transparent;color:#687c8c;padding:13px 14px;font:700 14px 'Tajawal',sans-serif;transition:.2s}
+.se-book-details-page .tab-btn:hover,.se-book-details-page .tab-btn.active{color:var(--book-teal);border-bottom-color:var(--book-teal)}
+.se-book-details-page .tab-content-section{display:none}
+.se-book-details-page .tab-content-section.active{display:block;animation:seBookFade .22s ease}
+@keyframes seBookFade{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+.se-book-details-page .tab-content-section p,.se-book-details-page .tab-content-section li{font-size:14px;line-height:2}
+.se-book-details-page .tab-content-section h3{font-size:18px;font-weight:900;color:var(--book-navy);margin-bottom:16px}
+.se-book-details-page .tab-content-section .bg-light{background:#f5f9fa!important;border:1px solid var(--book-line)}
+.se-book-details-page .course-content-section{width:100%}
+.se-book-details-page .accordion-item{border:1px solid var(--book-line)!important;border-radius:12px!important;overflow:hidden;margin-bottom:10px}
+.se-book-details-page .accordion-button{font-family:'Tajawal',sans-serif;font-size:14px;font-weight:800;color:var(--book-ink);background:#f8fbfc;box-shadow:none!important}
+.se-book-details-page .accordion-button:not(.collapsed){color:var(--book-teal);background:#edf8f6}
+.se-book-details-page .lesson-row{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid #edf1f3;font-size:13px}
+.se-book-details-page .lesson-row:last-child{border-bottom:0}
+.se-book-details-page .reviews-section{width:100%}
+.se-book-details-page .reviews-header{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:18px}
+.se-book-details-page .reviews-header h3{margin:0}
+.se-book-details-page .btn-all-reviews{border:1px solid #dce8e8;border-radius:10px;background:#fff;color:var(--book-teal);padding:8px 13px;font:700 13px 'Tajawal',sans-serif}
+.se-book-details-page .reviews-container{display:grid;grid-template-columns:minmax(210px,.8fr) minmax(0,1.5fr);gap:20px}
+.se-book-details-page .rating-summary-box{padding:20px;border:1px solid var(--book-line);border-radius:14px;background:#f8fbfc}
+.se-book-details-page .big-rating{font-size:42px;font-weight:900;color:var(--book-navy)}
+.se-book-details-page .progress-bars{margin-top:15px}
+.se-book-details-page .bar-row{display:flex;align-items:center;gap:8px;margin:8px 0;font-size:12px;color:var(--book-muted)}
+.se-book-details-page .bar{height:7px;flex:1;border-radius:10px;background:#e8eef1;overflow:hidden}
+.se-book-details-page .bar .fill{height:100%;border-radius:10px;background:var(--book-teal)}
+.se-book-details-page .students-comments{display:grid;gap:10px}
+.se-book-details-page .comment-item{display:flex;align-items:flex-start;gap:12px;padding:14px;border:1px solid var(--book-line);border-radius:13px;background:#fff}
+.se-book-details-page .comment-item img{width:42px;height:42px;flex:0 0 42px;object-fit:cover;border-radius:50%}
+.se-book-details-page .comment-body{min-width:0;flex:1}
+.se-book-details-page .comment-body h5{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:0 0 5px;font-size:14px;font-weight:800;color:var(--book-navy)}
+.se-book-details-page .comment-body p{margin:0;color:var(--book-muted);font-size:13px;line-height:1.8}
+.se-book-details-page .comment-stars{color:var(--book-gold);white-space:nowrap}
+.se-book-details-page .book-details>.container-fluid>.row:last-child{margin-top:28px}
+.se-book-details-page .title-course-details{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:0 0 16px}
+.se-book-details-page .title-course-details h4{font-size:20px;font-weight:900;color:var(--book-navy)}
+.se-book-details-page .title-course-details a{color:var(--book-teal);font-size:13px;font-weight:800;text-decoration:none}
+.se-book-details-page #carouselExample{position:relative;padding:4px 42px 18px}
+.se-book-details-page #carouselExample.slide{height:auto!important}
+.se-book-details-page #carouselExample .carousel-inner{overflow:hidden}
+.se-book-details-page #carouselExample .carousel-item{display:none;gap:14px;align-items:stretch}
+.se-book-details-page #carouselExample .carousel-item.active{display:flex}
+.se-book-details-page #carouselExample .card{width:auto!important;min-width:0;flex:1 1 0;overflow:hidden}
+.se-book-details-page #carouselExample .card-img-top{width:100%;height:175px!important;object-fit:cover;background:#f1f5f6}
+.se-book-details-page #carouselExample .card-body{padding:14px}
+.se-book-details-page #carouselExample .card-title{font-size:14px;font-weight:900;color:var(--book-navy)}
+.se-book-details-page #carouselExample .card-text{font-size:12px;color:var(--book-muted)}
+.se-book-details-page #carouselExample .span-right,.se-book-details-page #carouselExample .span-left{font-size:12px;font-weight:800;color:var(--book-teal)}
+.se-book-details-page #carouselExample .carousel-control-prev,.se-book-details-page #carouselExample .carousel-control-next{top:40%;bottom:auto;width:34px;height:34px;border-radius:50%;background:var(--book-navy);opacity:1}
+.se-book-details-page #carouselExample .carousel-control-prev{right:0;left:auto}
+.se-book-details-page #carouselExample .carousel-control-next{left:0;right:auto}
+.se-book-details-page #carouselExample .carousel-control-prev-icon,.se-book-details-page #carouselExample .carousel-control-next-icon{width:14px;height:14px}
+.se-book-details-page .text-teal{color:var(--book-teal)!important}
+@media(max-width:991.98px){.se-book-details-page .book-details>.container-fluid>.row:first-child>.col-lg-4,.se-book-details-page .book-details>.container-fluid>.row:first-child>.col-lg-8{width:100%;flex:0 0 100%}.se-book-details-page .col-lg-4>.card:first-child{position:static}.se-book-details-page .col-lg-4{order:2}.se-book-details-page .col-lg-8{order:1}}
+@media(max-width:767.98px){.se-book-details-page{padding:20px 0 42px}.se-book-details-page .container-size{width:94%}.se-book-details-page .book-details>.container-fluid>.row:first-child{margin-bottom:24px!important}.se-book-details-page .book-details>.container-fluid>.row:first-child>.col-lg-8>.d-flex{margin:0 0 20px!important;flex-direction:column;align-items:stretch!important}.se-book-details-page .book-main-cover{width:100%;max-width:260px;flex-basis:auto;margin:0 auto}.se-book-details-page .book-main-cover img{max-height:330px}.se-book-details-page .title-book{text-align:center}.se-book-details-page .title-book .d-flex{justify-content:center!important}.se-book-details-page .course-tabs{overflow-x:auto;flex-wrap:nowrap}.se-book-details-page .tab-btn{padding:12px 10px;font-size:13px}.se-book-details-page .reviews-container{grid-template-columns:1fr}.se-book-details-page #carouselExample{padding-inline:34px}.se-book-details-page #carouselExample .carousel-item{flex-wrap:nowrap;overflow:hidden}.se-book-details-page #carouselExample .card{flex:0 0 calc(50% - 7px)}.se-book-details-page #carouselExample .card-img-top{height:130px!important}.se-book-details-page .row.text-center.g-3.bg-white>div{padding:12px 5px}}
+@media(max-width:480px){.se-book-details-page #carouselExample .card{flex-basis:100%}.se-book-details-page #carouselExample .card:nth-child(n+2){display:none}.se-book-details-page .col-lg-4>.card:first-child{padding:18px!important}.se-book-details-page .title-course-details h4{font-size:18px}}
